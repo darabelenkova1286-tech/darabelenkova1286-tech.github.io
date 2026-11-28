@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-11-28T02:42:39+00:00",
+  "updated_at": "2026-11-28T11:47:58+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmn805gex3g1o",
+      "title": "No 10 posers, petitioners and (occasional) policymakers",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49730-smartfony-samsung-galaxy-s25-mogut-byt-zaprescheny-k-prodazhe-v-ssha",
+      "title": "Смартфоны Samsung Galaxy S25 могут быть запрещены к продаже в США",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49729-telegram-rassylaet-ios-pol-zovatelyam-uvedomleniya-s-prizyvom-obnovit-sya-do-posledney-versii-os",
+      "title": "Telegram рассылает iOS-пользователям уведомления с призывом обновиться до последней версии ОС",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1701",
+      "title": "ИИ-гаджет без экрана, новый браузерный движок и тачпад на коже руки — в регулярной подборке новостей 🧘 Напоминаем о самых интересных технологичных событиях за неделю. 🔴 В мире появился новый браузерный движок — впервые за много лет . Разработчики представили альфа-версию Ladybird. 🔴 Учёные нашли в мозге тормоз, который отбивает желание заниматься с",
+      "published": "2026-11-28T09:02:56+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10619",
+      "title": "Запускаем полноценный Linux прямо во вкладке браузера — безумец создал проект unkernel 🫨 Автор скомпилировал настоящее ядро Linux в WebAssembly. Внутри можно устанавливать пакеты, запускать Python, Node.js, графические приложения, ИИ-агентов и даже Chrome внутри самого Chrome. Всё работает локально на вашем устройстве, а файлы и изменения сохраняют",
+      "published": "2026-11-28T08:58:04+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
       "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
@@ -37419,7 +37499,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 43,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "theverge",
@@ -37427,14 +37507,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 65,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "futurism",
@@ -37442,7 +37522,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "bbc",
@@ -37450,7 +37530,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 18,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "addmeto",
@@ -37458,7 +37538,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "xor_journal",
@@ -37466,7 +37546,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "alfa_trends",
@@ -37474,7 +37554,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "antiinfosec",
@@ -37482,7 +37562,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "antidigital",
@@ -37490,7 +37570,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "anti_agi",
@@ -37498,7 +37578,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -37506,7 +37586,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -37514,22 +37594,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "checked_at": "2026-11-28T11:47:58+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-11-28T02:42:39+00:00"
+      "found": 15,
+      "checked_at": "2026-11-28T11:47:58+00:00"
     }
   ]
 }
