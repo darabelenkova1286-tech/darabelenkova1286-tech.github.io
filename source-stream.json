@@ -1,6 +1,366 @@
 {
-  "updated_at": "2026-11-28T11:47:58+00:00",
+  "updated_at": "2026-11-28T20:05:40+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
+      "title": "Here’s how to make that new Black Friday TV look its best",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1011950/vibe-coded-3d-printed-gun-ai-generated-cody-wilson",
+      "title": "The first vibe-coded gun is here",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "title": "People are pissed about Shrek 5’s new look",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1045202/this-plugin-transcribes-your-lyrics-and-applies-effects-to-individual-words-and-phrases",
+      "title": "This plugin transcribes your lyrics and applies effects to individual words and phrases.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1045127/productred-homepod-mini-2-caught-on-a-store-shelf-early",
+      "title": "Product(Red) HomePod mini 2 caught on a store shelf early.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/donald-trump-crypto-fans-coin-dinner-gala-rain",
+      "title": "Trump Fan Goes to Trump’s Meme Coin Dinner, Ends Up Sorrowful in the Pouring Rain",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/north-korea-chatbot-fountain-of-wisdom",
+      "title": "North Korea Deploys Its Own AI Chatbot, and We Are Terrified for Whoever Is Responsible for It Not Saying Anything Bad About Kim Jong Un",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6pw47q19kngo",
+      "title": "Human tutors beat AI at difficult maths teaching",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo",
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49732-kolonka-homepod-mini-2-v-cvete-product-red-poyavilas-v-apple-store",
+      "title": "Колонка HomePod mini 2 в цвете (PRODUCT) RED появилась в Apple Store",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49736-novyy-tizer-pyatoy-chasti-shreka",
+      "title": "Новый тизер пятой части «Шрека»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49735-v-beta-versii-whatsapp-poyavilis-stikery-so-zvukom",
+      "title": "В бета-версии WhatsApp* появились стикеры со звуком",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49734-gta-vi-pridetsya-podvinut-sya-treyler-winx-club-moonlight-quest",
+      "title": "GTA VI придётся подвинуться — трейлер Winx Club: Moonlight Quest",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49731-novyy-huawei-mate-x8-takzhe-podderzhivaet-vneshnyuyu-kameru-i-eto-vyglyadit-stranno",
+      "title": "Новый Huawei Mate X8 также поддерживает внешнюю камеру, и это выглядит... странно",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "published": "2026-11-28T17:46:47+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13027",
+      "title": "Два решения в год В идеале руководитель должен принимать одно-два решения в год, а остальное делегировать, считает глава Т-Технологий Станислав Близнюк . Правда, сам пока работает с утра до вечера. С интересом послушали вчерашнюю сессию Альянса в сфере ИИ на AI Journey : руководители Сбера, Т-Технологий, Альфы, VK и Яндекса в дружеской обстановке о",
+      "published": "2026-11-28T17:14:28+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "published": "2026-11-28T16:43:39+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10625",
+      "title": "Ожидается бум Клодов и Клаудий 😁 @xor_journal",
+      "published": "2026-11-28T16:30:00+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10624",
+      "title": "Уже 29 ноября отмечаем День матери — время поделиться с мамой тем, что редко звучит в привычных разговорах. Когда для самых сильных чувств не хватает слов, их проводником становятся цветы. Яндекс Цветы помогут подобрать ту самую композицию, которая бережно дополнит ваши личные пожелания и передаст искреннюю признательность. Переходите в приложение ",
+      "published": "2026-11-28T15:54:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10623",
+      "title": "Google выложили скилл, который помогает переписывать проекты на Rust! Агент сам анализирует код, планирует миграцию, переписывает проект, прогоняет тесты и сравнивает производительность до и после. Поддерживаются C, C++, Python, Java, Fortran и Shell. Ускоряемся 🏃‍♂️ @xor_journal",
+      "published": "2026-11-28T15:21:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10622",
+      "title": "Учим ИИ-агентов на их же ошибках — Сбер представил на AI Journey открытый фреймворк Evolution, который берёт ручную донастройку на себя. Evolution разбирает, как агент выполнял задачу и где ошибся. Дальше фреймворк сам вносит правки, проверяет результат и оставляет только те изменения, с которыми агент справляется лучше. Сбер погонял Evolution на р",
+      "published": "2026-11-28T14:58:16+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10621",
+      "title": "Из-за ИИ страдают японские храмы — воры стали массово разбирать их медные крыши на металлолом 😩 Дело в том, что бум строительства дата-центров и развитие электромобилей колоссально разогнали спрос на медь и её стоимость. И если в 2020 году в Японии зарегистрировали около 5 тысяч краж металла, то в 2024 — уже 21 тысячу. А с крыши одного из святилищ ",
+      "published": "2026-11-28T14:42:12+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2349",
+      "title": "Два решения в год В идеале руководитель должен принимать одно-два решения в год, а остальное делегировать, считает глава Т-Технологий Станислав Близнюк . Правда, сам пока работает с утра до вечера. С интересом послушали вчерашнюю сессию Альянса в сфере ИИ на AI Journey : руководители Сбера, Т-Технологий, Альфы, VK и Яндекса в дружеской обстановке о",
+      "published": "2026-11-28T14:15:32+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "published": "2026-11-28T14:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10620",
+      "title": "Работяги из России покидают DeepSeek — после урезания лимитов пользователи ищут, куда и как перенести свои рабочие проекты из синего кита. Напомним, в середине ноября китайская нейронка ввела дневную квоту, ограничила объём сообщений и начала блокировать длинные диалоги после семи дней неактивности. Чтобы не скармливать другой нейронке всю проектну",
+      "published": "2026-11-28T13:55:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/us-army-military-base-ai-data-centers",
+      "title": "US Army Declares Plan to Build Private AI Data Centers on Military Bases",
+      "published": "2026-11-28T11:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
       "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
@@ -62,6 +422,26 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/fast-food-restaurants-ai-surveillance-workers",
+      "title": "Fast Food Companies Are Turning Restaurants Into AI Surveillance Panopticons",
+      "published": "2026-11-28T10:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/advanced-transport/waymo-controlling-robotaxis-recall-highway-safety",
+      "title": "Waymo Is Having Difficulty Controlling Its Vehicles",
+      "published": "2026-11-28T09:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1701",
       "title": "ИИ-гаджет без экрана, новый браузерный движок и тачпад на коже руки — в регулярной подборке новостей 🧘 Напоминаем о самых интересных технологичных событиях за неделю. 🔴 В мире появился новый браузерный движок — впервые за много лет . Разработчики представили альфа-версию Ladybird. 🔴 Учёные нашли в мозге тормоз, который отбивает желание заниматься с",
       "published": "2026-11-28T09:02:56+00:00",
@@ -79,6 +459,26 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-11-28T11:47:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/evidence-earth-like-planet-hiding-beyond-neptune",
+      "title": "Scientists Find Evidence of Earth-Like Planet Hiding Beyond Neptune",
+      "published": "2026-11-28T08:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/human-mathematicians-cant-understand-ai-riemann",
+      "title": "Human Mathematicians Can’t Understand the AI Proof of the Riemann Hypothesis",
+      "published": "2026-11-28T07:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-11-28T20:05:40+00:00",
       "attribution": ""
     },
     {
@@ -1292,16 +1692,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years",
-      "title": "X finally gets parental controls after 20 years",
-      "published": "2026-11-26T19:31:50+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-11-27T02:12:13+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
       "title": "Waymo conquered city streets — why does it keep stumbling on freeways?",
       "published": null,
@@ -1762,26 +2152,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone",
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "published": "2026-11-26T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-11-26T19:01:55+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/26/6-kitchen-gadgets-that-make-adulting-feel-easier",
-      "title": "6 kitchen gadgets that make adulting feel easier",
-      "published": "2026-11-26T16:46:25+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-11-26T19:01:55+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/autonomy_yandex/348",
       "title": "Публикация с медиа без подписи",
       "published": "2026-11-26T16:35:55+00:00",
@@ -1817,16 +2187,6 @@
       "published": "2026-11-26T16:00:20+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-11-26T19:01:55+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
-      "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "published": "2026-11-26T16:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-11-26T19:01:55+00:00",
       "attribution": ""
@@ -2199,6 +2559,46 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-11-26T08:20:53+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years",
+      "title": "X finally gets parental controls after 20 years",
+      "published": "2026-11-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-27T02:12:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone",
+      "title": "A month with the iPhone Duo has changed how I use my phone",
+      "published": "2026-11-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-26T19:01:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/26/6-kitchen-gadgets-that-make-adulting-feel-easier",
+      "title": "6 kitchen gadgets that make adulting feel easier",
+      "published": "2026-11-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-26T19:01:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+      "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "published": "2026-11-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-26T19:01:55+00:00",
       "attribution": ""
     },
     {
@@ -37499,30 +37899,30 @@
       "status": "partial",
       "scope": "listing",
       "found": 43,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 65,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "found": 57,
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "found": 59,
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "bbc",
@@ -37530,7 +37930,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 18,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "addmeto",
@@ -37538,7 +37938,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "xor_journal",
@@ -37546,7 +37946,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "alfa_trends",
@@ -37554,7 +37954,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "antiinfosec",
@@ -37562,7 +37962,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "antidigital",
@@ -37570,7 +37970,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "anti_agi",
@@ -37578,7 +37978,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -37586,7 +37986,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -37594,22 +37994,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "checked_at": "2026-11-28T20:05:40+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-11-28T11:47:58+00:00"
+      "found": 13,
+      "checked_at": "2026-11-28T20:05:40+00:00"
     }
   ]
 }
