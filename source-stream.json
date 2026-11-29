@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-11-29T01:18:09+00:00",
+  "updated_at": "2026-11-29T10:26:30+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd3dperyo",
+      "title": "Future pilots hope RAF will still need them in the cockpit",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-29T10:26:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwdd1me5mz5qo",
+      "title": "Emergency handbook plans for floods and power cuts",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-29T10:26:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-29T10:26:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49738-chernaya-pyatnica-ot-google-kompaniya-predlagaet-gigantskie-skidki-na-pixel-11",
+      "title": "Чёрная пятница от Google — компания предлагает гигантские скидки на Pixel 11",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-29T10:26:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49737-v-velikobritanii-mozhet-poyavit-sya-nalog-na-netflix",
+      "title": "В Великобритании может появиться «налог на Netflix»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-29T10:26:30+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
       "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
@@ -37958,23 +38008,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 41,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "found": 40,
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 57,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "found": 56,
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "futurism",
@@ -37982,7 +38032,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "bbc",
@@ -37990,7 +38040,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 18,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "addmeto",
@@ -37998,7 +38048,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "xor_journal",
@@ -38006,7 +38056,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "alfa_trends",
@@ -38014,7 +38064,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "antiinfosec",
@@ -38022,7 +38072,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "antidigital",
@@ -38030,7 +38080,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "anti_agi",
@@ -38038,7 +38088,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -38046,7 +38096,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -38054,21 +38104,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "checked_at": "2026-11-29T10:26:30+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
-      "status": "unavailable",
-      "error": "TimeoutError: The read operation timed out",
-      "checked_at": "2026-11-29T01:18:09+00:00"
+      "status": "partial",
+      "scope": "listing",
+      "found": 13,
+      "checked_at": "2026-11-29T10:26:30+00:00"
     }
   ]
 }
