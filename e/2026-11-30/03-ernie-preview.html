@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baidu открыла веса промежуточной версии ERNIE 5.5 Flash Preview - dashka-wire</title>
+<meta name="description" content="The sparse model offers a one-million-token context but is explicitly an unfinished preview checkpoint.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="canonical" href="https://darabelenkova1286-tech.github.io/e/2026-11-30/03-ernie-preview.html">
+<link rel="alternate" type="application/rss+xml" title="dashka-wire" href="https://darabelenkova1286-tech.github.io/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Baidu releases weights for the intermediate ERNIE 5.5 Flash Preview", "alternativeHeadline": "Baidu открыла веса промежуточной версии ERNIE 5.5 Flash Preview", "datePublished": "2026-11-30", "inLanguage": ["ru", "en"], "isBasedOn": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview", "author": {"@type": "Organization", "name": "dashka-wire (automated)", "url": "https://darabelenkova1286-tech.github.io/"}, "publisher": {"@type": "Person", "name": "darabelenkova1286-tech", "url": "https://github.com/darabelenkova1286-tech"}, "mainEntityOfPage": "https://darabelenkova1286-tech.github.io/e/2026-11-30/03-ernie-preview.html"}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <a class="brand" href="../../index.html"><img class="logo" src="../../assets/logo.svg" alt="">DASHKA WIRE</a>
+  <nav>
+    <a href="../../archive.html" class="nav-link"><span class="lang-ru">Архив</span><span class="lang-en">Archive</span></a>
+    <a href="../../about.html" class="nav-link"><span class="lang-ru">Кухня</span><span class="lang-en">About</span></a>
+    <a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io" class="nav-link">GitHub</a>
+    <button id="langToggle" class="lang-toggle" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+<main>
+<article class="article">
+  <p class="kicker"><span class="badge"><span class="lang-ru">ИИ</span><span class="lang-en">AI</span></span> &middot; 2026-11-30 &middot; <a href="index.html"><span class="lang-ru">весь выпуск</span><span class="lang-en">full edition</span></a></p>
+  <h1><span class="lang-ru">Baidu открыла веса промежуточной версии ERNIE 5.5 Flash Preview</span><span class="lang-en">Baidu releases weights for the intermediate ERNIE 5.5 Flash Preview</span></h1>
+  <p class="dek big"><span class="lang-ru">Модель с разреженной архитектурой и контекстом до миллиона токенов опубликована как предварительный чекпойнт, а не финальный релиз.</span><span class="lang-en">The sparse model offers a one-million-token context but is explicitly an unfinished preview checkpoint.</span></p>
+  <div class="rating-widget" data-feedback-id="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview" data-feedback-title="Baidu открыла веса промежуточной версии ERNIE 5.5 Flash Preview" data-feedback-rubric="ai"></div>
+
+
+  <div class="prose lang-ru"><p>Baidu на прошлой неделе <a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview">опубликовала веса ERNIE 5.5 Flash Preview</a> в собственном репозитории Hugging Face. Это версия после дополнительного обучения на базе ранее выпущенной ERNIE 5.5 Flash Base. Компания прямо называет её промежуточным чекпойнтом: доработка продолжается, а некоторые способности могут уступать ожиданиям от финального выпуска. Поэтому название Preview здесь отражает реальный статус модели.</p>
+<p>По карточке разработчика, это текстовая модель с архитектурой Mixture of Experts: 280 млрд параметров всего и около 14 млрд активных на каждый токен. Контекстное окно заявлено до 1 048 576 токенов. Большой контекст позволяет подавать модели объёмные документы или историю работы агента, но сама длина окна не доказывает, что ответы по далёким частям текста всегда будут точными. Для такого вывода нужны отдельные проверки на конкретных задачах.</p>
+<p>Baidu предлагает несколько наборов весов. Основной репозиторий содержит экспертов в компактном формате FP4 и дополнительную головку DSpark для ускорения генерации; есть варианты FP8 и BF16. Компания рекомендует BF16 для дообучения и указывает, что на оборудовании без поддержки нужных FP4-операций разумнее использовать другой вариант. В карточке приведены инструкции для запуска через vLLM и SGLang, так что это доступные для развёртывания файлы, а не только закрытый API.</p>
+<p>Лицензию важно читать внимательно. Для весов Preview указана Apache 2.0, но Baidu отдельно отмечает, что базовая ERNIE 5.5 Flash Base остаётся под собственной лицензией. Показатели на программных и агентных тестах в карточке в значительной части получены самой компанией; их стоит проверять независимо. Опубликованные демонстрации длительной работы показывают предполагаемые сценарии, но не заменяют воспроизводимую оценку качества.</p>
+<h3>Почему это важно</h3>
+<p>Открытые веса дают исследователям и разработчикам возможность запускать и проверять модель в своей инфраструктуре. Главный вопрос теперь — насколько заявленные скорость, работа с длинным контекстом и агентные навыки сохраняются в независимых испытаниях и при доступных бюджетах на вычисления.</p></div>
+  <div class="prose lang-en"><p>Baidu <a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview">published the ERNIE 5.5 Flash Preview weights</a> in its Hugging Face repository last week. The release is a post-trained version of the earlier ERNIE 5.5 Flash Base. Baidu explicitly describes it as an intermediate checkpoint: training continues, and some capabilities may not yet meet the standard of the eventual full release. The word Preview therefore describes a meaningful limitation, not just a brand label.</p>
+<p>According to the developer's model card, this is a text-only Mixture of Experts model with 280 billion parameters overall and about 14 billion active for each token. Its advertised context length is 1,048,576 tokens. A large window makes it possible to submit substantial documents or an agent's longer work history, but the window size alone does not establish that the model will reliably retrieve or reason over every distant passage. That requires task-specific evaluation.</p>
+<p>Baidu offers several weight variants. The default repository uses compact FP4 expert weights and includes a DSpark draft head intended to accelerate decoding. FP8 and BF16 versions are also available. The company recommends BF16 for fine-tuning and points users without suitable FP4 hardware toward other variants. The model card includes deployment instructions for vLLM and SGLang, so the release consists of files developers can run rather than access to a closed API alone.</p>
+<p>Licensing deserves a careful read. The Preview weights are listed under Apache 2.0, while Baidu says the underlying ERNIE 5.5 Flash Base remains under a different, model-specific license. Many benchmark figures on the model card come from Baidu's own evaluations; independent reproduction would be useful. Long-running task demonstrations indicate intended uses, but are not a substitute for repeatable testing across applications.</p>
+<h3>Why it matters</h3>
+<p>Downloadable weights allow researchers and developers to run and inspect the model on their own infrastructure. The open question is whether its reported speed, long-context handling and agent performance hold up in independent tests and at realistic compute budgets.</p></div>
+  <p class="srcline"><span class="lang-ru">Первоисточник:</span><span class="lang-en">Primary source:</span> <a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview">https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview</a><br><span class="lang-ru">Обнаружено через:</span><span class="lang-en">Found via:</span> <a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview">https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview</a></p>
+</article>
+</main>
+<footer>
+  <p class="lang-ru">Автор проекта: <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>. Утренний выпуск собирается из проверенных источников.</p>
+  <p class="lang-en">A morning edition by <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>, grounded in verified sources.</p>
+  <p><a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io">DASHKA WIRE</a> &middot; <a href="https://github.com/ADanMan/frontier-wire">Основа: Frontier Wire</a> &middot; MIT</p>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

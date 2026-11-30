@@ -2,6 +2,160 @@
 
 
 
+===== EDITION 9 — 2026-11-30 =====
+
+## От редакции
+
+Сегодня Яндекс обновил корпоративную Алису AI, а индийская Astrobase привлекла $75 млн на разработку возвращаемой ракеты. Также разбираем опубликованные на прошлой неделе веса ERNIE 5.5 Flash Preview. Сверяем заявления компаний с доступными первоисточниками и не выдаём планы за готовую технологию.
+
+## Editorial
+
+Today Yandex expanded its business AI assistant, and India's Astrobase announced $75 million for a reusable rocket project. We also examine the ERNIE 5.5 Flash Preview weights released last week. Company plans are kept distinct from working, independently demonstrated technology.
+
+
+----- 01-yandex-alice-business (yandex) — primary: https://ir.yandex.ru/press-releases?id=30-11-2026-01&year=2026 -----
+
+## Русская версия
+
+Яндекс [объявил 30 ноября](https://ir.yandex.ru/press-releases?id=30-11-2026-01&year=2026) об обновлении Алисы AI для бизнеса. Главная идея — ассистент получает контекст из корпоративных сервисов прямо там, где сотрудник уже работает. Компания перечисляет три сценария: операции с файлами в Диске, подготовку ответа в Почте и поиск по чатам и конспектам встреч в Телемосте. Это выпущенное обновление, а не обещание когда-нибудь соединить продукты.
+
+В Диске появился виджет ассистента. Пользователь может попросить найти старые документы и переместить их в архив, создать папки или выявить дубликаты. Яндекс также описывает работу с содержимым: дополнение одного документа сведениями из другого и создание нового файла на основе нескольких источников. Изменения отображаются в интерфейсе Диска. Для таких действий особенно важны права доступа: по заявлению компании, ассистент видит только данные, доступные конкретному сотруднику, а администратор может запретить ему редактирование или удаление файлов.
+
+В Почте Алиса учитывает открытое письмо и предыдущую переписку, когда готовит черновик ответа. Копировать текст письма в отдельный запрос не нужно. Однако ассистент не отправляет ответ сам: пользователь должен сделать это вручную. Это существенная граница между предложением текста и автономным действием, особенно в деловой переписке.
+
+Плагин Телемоста добавляет поиск по рабочим чатам и конспектам видеовстреч. По описанию Яндекса, ассистент может найти запись встречи, собрать договорённости и выделить задачи из переписки. Компания не приводит в релизе независимых измерений точности поиска или данных о том, сколько времени сэкономили реальные команды. Поэтому заявленное ускорение работы пока следует считать ожиданием производителя.
+
+### Почему это важно
+
+Корпоративный ассистент становится полезнее, когда ему доступен контекст рабочего процесса и когда действия ограничены правами сотрудника. Здесь стоит наблюдать за качеством ответов, понятностью разрешений и возможностью проверить каждое изменение файла перед использованием в работе.
+
+## English version
+
+Yandex [announced an update on November 30](https://ir.yandex.ru/press-releases?id=30-11-2026-01&year=2026) to Alice AI for business. The assistant now draws context from the company's workplace products while an employee is using them. The release describes three areas: file operations in Disk, reply drafting in Mail, and searching chats and meeting notes in Telemost. Yandex presents these as available product changes, not a distant integration plan.
+
+A new Disk widget lets a user ask the assistant to find old documents and move them to an archive, create folders, or identify duplicates. Yandex also says it can use information from one document to update another and create a document from several sources. The changes appear in the Disk interface. Permissions matter here: according to the company, the assistant can access only what the employee can access, and administrators can forbid editing or deleting files. Those controls are a product claim that organizations should verify in their own deployments.
+
+In Mail, Alice can take the currently open message and earlier correspondence into account when preparing a draft response. The employee no longer has to paste the message into a separate prompt. But the assistant cannot send the email on its own; the user does that. The distinction matters because suggesting a reply carries a different operational risk from sending one without review.
+
+Telemost now has a plugin that lets the assistant work with workplace chats and summaries of video meetings. Yandex gives examples such as finding a meeting record, extracting assigned tasks from project discussions and summarizing agreements. The release does not provide independent measurements of search accuracy or observed time savings for actual teams. Claims that the tools will speed up work should therefore be read as the company's expectation.
+
+### Why it matters
+
+Workplace assistants become more useful when they can see the context of a task and operate within an employee's permissions. The next practical questions are how accurately Alice retrieves that context, how clearly permissions are shown, and how easily a user can inspect file changes before relying on them.
+
+
+----- 02-astrobase-funding (business) — primary: https://in.linkedin.com/company/peakxvpartners -----
+
+## Русская версия
+
+Индийский космический стартап Astrobase привлёк $75 млн в раунде Series A. Об этом 29 ноября сообщил TechCrunch, а инвестор Peak XV [подтвердил сумму и своё лидерство в раунде](https://in.linkedin.com/company/peakxvpartners) в публикации от 30 ноября. Для компании, которая ещё разрабатывает ракету, это финансирование следующих этапов, а не подтверждение готовой услуги запуска.
+
+Astrobase основана в 2024 году Нираджем Кханделвалом и бывшим инженером двигательных установок индийского космического агентства Девакумаром Тхаммисетти. Компания хочет построить ракету среднего класса с возвращаемой первой ступенью. Peak XV называет это своим крупнейшим вложением в индийскую космическую отрасль и формулирует цель стартапа как повторное использование ракеты частной индийской компанией. Это именно амбиция инвестора и команды: факта успешного возвращения ступени пока нет.
+
+TechCrunch приводит технические планы проекта: метаново-кислородный двигатель Everest с полнопоточной схемой ступенчатого сгорания, корпус из нержавеющей стали и разные варианты грузоподъёмности в зависимости от возвращения ступени. Издание сообщает, что отдельные компоненты и крупные подсистемы испытывались, но полного интегрированного огневого испытания двигателя ещё не было. Указанные характеристики ракеты — проектные, а не результаты состоявшегося орбитального полёта.
+
+Сделка важна и для рынка запусков Индии. Частные компании получают капитал для разработки собственных ракет, но технический путь от стендовых испытаний до регулярных запусков длинный. В этой истории сумма раунда подтверждена самим ведущим инвестором; подробности конструкции и сроков известны главным образом из интервью стартапа отраслевому изданию. Поэтому прогнозы по первому полёту лучше оценивать после демонстрации двигателя и ракеты, а не принимать как расписание.
+
+### Почему это важно
+
+Возвращаемая ступень может изменить экономику запусков, если её удастся безопасно и многократно использовать. Пока проверяемая новость — инвестиция в такую разработку. Следующие реальные вехи: полное испытание двигателя, лётный прототип и независимое подтверждение повторного использования.
+
+## English version
+
+Indian space startup Astrobase has raised $75 million in a Series A round. TechCrunch reported the deal on November 29, and lead investor Peak XV [confirmed the amount and its role](https://in.linkedin.com/company/peakxvpartners) in a company post on November 30. The funding supports a rocket still in development; it does not mean a reusable launch service is already operating.
+
+Astrobase was founded in 2024 by Neeraj Khandelwal and Devakumar Thammisetty, a former propulsion scientist at India's space agency. It aims to build a medium-lift rocket with a recoverable first stage. Peak XV describes the deal as its largest Indian space investment and says the company aspires to become the first private Indian business to reuse a rocket. That is a goal expressed by the investor and founders, not a completed recovery or reflown vehicle.
+
+TechCrunch describes the project's technical ambitions: the methane-and-oxygen Everest engine using full-flow staged combustion, a stainless-steel vehicle and different planned payload capacities depending on whether the first stage is recovered. The report says individual engine components and major subassemblies have been tested, but an integrated full-scale engine hot-fire test has not yet happened. The performance numbers are design targets, rather than measurements from an orbital mission.
+
+The deal also matters for India's launch market. Private firms are securing capital to develop domestic launch vehicles, but the route from engine tests to regular orbital service is long. In this case the investment amount has first-party confirmation from Peak XV. Most details about vehicle design and schedules come from the startup's interview with TechCrunch. A projected launch date is best treated as a target until the engine and vehicle have passed their next public milestones.
+
+### Why it matters
+
+A reusable first stage could change launch economics if the company can recover and fly it safely more than once. The verified development today is the financing. Integrated engine testing, a flight vehicle and demonstrated reuse are the milestones that would turn the ambition into a proven capability.
+
+
+----- 03-ernie-preview (ai) — primary: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview -----
+
+## Русская версия
+
+Baidu на прошлой неделе [опубликовала веса ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) в собственном репозитории Hugging Face. Это версия после дополнительного обучения на базе ранее выпущенной ERNIE 5.5 Flash Base. Компания прямо называет её промежуточным чекпойнтом: доработка продолжается, а некоторые способности могут уступать ожиданиям от финального выпуска. Поэтому название Preview здесь отражает реальный статус модели.
+
+По карточке разработчика, это текстовая модель с архитектурой Mixture of Experts: 280 млрд параметров всего и около 14 млрд активных на каждый токен. Контекстное окно заявлено до 1 048 576 токенов. Большой контекст позволяет подавать модели объёмные документы или историю работы агента, но сама длина окна не доказывает, что ответы по далёким частям текста всегда будут точными. Для такого вывода нужны отдельные проверки на конкретных задачах.
+
+Baidu предлагает несколько наборов весов. Основной репозиторий содержит экспертов в компактном формате FP4 и дополнительную головку DSpark для ускорения генерации; есть варианты FP8 и BF16. Компания рекомендует BF16 для дообучения и указывает, что на оборудовании без поддержки нужных FP4-операций разумнее использовать другой вариант. В карточке приведены инструкции для запуска через vLLM и SGLang, так что это доступные для развёртывания файлы, а не только закрытый API.
+
+Лицензию важно читать внимательно. Для весов Preview указана Apache 2.0, но Baidu отдельно отмечает, что базовая ERNIE 5.5 Flash Base остаётся под собственной лицензией. Показатели на программных и агентных тестах в карточке в значительной части получены самой компанией; их стоит проверять независимо. Опубликованные демонстрации длительной работы показывают предполагаемые сценарии, но не заменяют воспроизводимую оценку качества.
+
+### Почему это важно
+
+Открытые веса дают исследователям и разработчикам возможность запускать и проверять модель в своей инфраструктуре. Главный вопрос теперь — насколько заявленные скорость, работа с длинным контекстом и агентные навыки сохраняются в независимых испытаниях и при доступных бюджетах на вычисления.
+
+## English version
+
+Baidu [published the ERNIE 5.5 Flash Preview weights](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) in its Hugging Face repository last week. The release is a post-trained version of the earlier ERNIE 5.5 Flash Base. Baidu explicitly describes it as an intermediate checkpoint: training continues, and some capabilities may not yet meet the standard of the eventual full release. The word Preview therefore describes a meaningful limitation, not just a brand label.
+
+According to the developer's model card, this is a text-only Mixture of Experts model with 280 billion parameters overall and about 14 billion active for each token. Its advertised context length is 1,048,576 tokens. A large window makes it possible to submit substantial documents or an agent's longer work history, but the window size alone does not establish that the model will reliably retrieve or reason over every distant passage. That requires task-specific evaluation.
+
+Baidu offers several weight variants. The default repository uses compact FP4 expert weights and includes a DSpark draft head intended to accelerate decoding. FP8 and BF16 versions are also available. The company recommends BF16 for fine-tuning and points users without suitable FP4 hardware toward other variants. The model card includes deployment instructions for vLLM and SGLang, so the release consists of files developers can run rather than access to a closed API alone.
+
+Licensing deserves a careful read. The Preview weights are listed under Apache 2.0, while Baidu says the underlying ERNIE 5.5 Flash Base remains under a different, model-specific license. Many benchmark figures on the model card come from Baidu's own evaluations; independent reproduction would be useful. Long-running task demonstrations indicate intended uses, but are not a substitute for repeatable testing across applications.
+
+### Why it matters
+
+Downloadable weights allow researchers and developers to run and inspect the model on their own infrastructure. The open question is whether its reported speed, long-context handling and agent performance hold up in independent tests and at realistic compute budgets.
+
+
+----- openai-daybreak-plugin-2026-11-30 (security) — primary: https://openai.com/daybreak/ -----
+
+OpenAI предлагает плагин Daybreak для проверки кода в Codex
+
+Повод замечен 30 ноября в xor_journal. Официальная страница OpenAI подтверждает доступность плагина для поиска уязвимостей, приоритизации результатов и подготовки исправлений в Codex. Дата первого появления плагина на странице не указана, поэтому мы не называем его сегодняшним запуском.
+OpenAI offers a Daybreak plugin for code security reviews in Codex
+
+Spotted in xor_journal on November 30. OpenAI's product page confirms a Codex plugin for finding vulnerabilities, prioritizing findings and reviewing proposed fixes. The page does not date the plugin's original release, so this is not presented as a launch today.
+
+
+----- yandex-samara-rovers-2026-11-26 (yandex) — primary: https://autonomy.yandex.ru/blog/samara-vstrechaj-roverov -----
+
+Роверы Яндекса начали доставлять заказы Лавки в Самаре
+
+Официальный блог Яндекса от 26 ноября подтверждает доставку в Октябрьском и Ленинском районах. Впервые для нового города Лавки рободоставка стала доступна с первого дня работы сервиса. Telegram-канал и блог описывают один запуск.
+Yandex delivery robots begin serving Lavka orders in Samara
+
+Yandex's November 26 blog confirms service in the Oktyabrsky and Leninsky districts. For the first time in a new Lavka city, robot delivery was available from the service's first day. The Telegram post and blog describe the same launch.
+
+
+----- yandex-datalens-agents-2026-11-26 (yandex) — primary: https://ir.yandex.ru/press-releases?id=26-11-2026-01&year=2026 -----
+
+DataLens открыла агентам подготовку данных и сборку дашбордов
+
+Релиз Яндекса от 26 ноября описывает встроенного Нейроаналитика, поддержку внешних агентов через SDK, MCP и API, а также ранний доступ более чем для 50 компаний. Общедоступный SaaS-релиз запланирован на декабрь; оценка сокращения ручной работы в 2–3 раза принадлежит компании.
+DataLens adds agent workflows for preparing data and building dashboards
+
+Yandex's November 26 release describes a built-in analyst, external agents via SDK, MCP and API, and early access for more than 50 companies. General SaaS availability is planned for December; the estimate of a two- to threefold reduction in manual work is the company's own.
+
+
+----- yandex-pin-announced-2026-11-24 (hardware) — primary: https://ir.yandex.ru/press-releases?id=24-11-2026-01&year=2026 -----
+
+Яндекс анонсировал носимый Пин с Алисой AI
+
+Анонс от 24 ноября описывает носимое устройство для записи и суммаризации встреч и голосовых поручений агенту. По словам Яндекса, продажа начнётся до конца года. Это анонс, не начало поставок.
+Yandex announces a wearable Alice AI Pin
+
+The November 24 announcement describes a wearable device for recording and summarizing meetings and assigning voice tasks to an agent. Yandex says sales will start before year-end; this is an announcement, not evidence of shipments.
+
+
+----- human-ai-tutoring-study-2026-11-13 (ai) — primary: https://bera-journals.onlinelibrary.wiley.com/doi/full/10.1111/bjet.70100 -----
+
+В эксперименте живой репетитор лучше помогал школьникам справляться со сложной математикой
+
+Исследование Cambridge в British Journal of Educational Technology впервые опубликовано 13 ноября и замечено 30 ноября в ТГ Альфы. Среди участников 16–18 лет группа с преподавателем в целом пробовала решить больше задач и оценивала их как менее трудные, чем группа с ИИ-репетитором. Авторы не делают вывода, что любой ИИ-репетитор бесполезен; результаты относятся к проверенному инструменту и условиям опыта.
+Human tutoring helped students navigate difficult mathematics in a controlled study
+
+The Cambridge study in the British Journal of Educational Technology was first published November 13 and spotted in Alfa's Telegram channel November 30. Students aged 16–18 with a human tutor generally attempted more questions and perceived them as less difficult than students with the tested AI tutor. The result concerns this tool and experiment, not every AI tutor.
+
+
 ===== EDITION 8 — 2026-11-26 =====
 
 ## От редакции
