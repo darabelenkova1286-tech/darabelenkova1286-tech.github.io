@@ -1,6 +1,286 @@
 {
-  "updated_at": "2026-11-30T01:25:21+00:00",
+  "updated_at": "2026-11-30T11:37:40+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
+      "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1046207/samsung-axes-its-free-foldable-screen-protector-replacements",
+      "title": "Samsung axes its free foldable screen protector replacements.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1046205/motorolas-signature-27-may-be-out-now-but-grapheneos-support-is-coming-next-year",
+      "title": "Motorola’s Signature 27 may be out now, but GrapheneOS support is coming next year.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1026643/motorola-signature-27-price-specs-availability",
+      "title": "$1,600 flagship",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/983714/grapheneos-motorola-razr-fold-ultra-support-pixel-11",
+      "title": "original timetable",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "title": "US county court is now paper-only following cybersecurity incident",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1046174/google-is-significantly-expanding-sms-verification-for-account-recovery",
+      "title": "Google is “significantly expanding” SMS verification for account recovery.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm7421g4j917o",
+      "title": "Health firm completes security boost after breach",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqevr2m1gv89o",
+      "title": "Young Londoners' careers 'highly exposed' to AI",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw772d2617vxo",
+      "title": "How VR is tackling violence against women and girls",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49746-youtube-raskatyvaet-novyy-dizayn-glavnoy-lenty-na-ios-i-android-bol-she-shorts-i-drugogo-kontenta",
+      "title": "YouTube раскатывает новый дизайн главной ленты на iOS и Android: больше Shorts и другого контента",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49748-gta-vi-smogli-zapustit-na-android-smartfone-na-red-magic-11-pro",
+      "title": "GTA VI смогли запустить на Android-смартфоне — на Red Magic 11 Pro",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49755-novyy-subbrend-huawei-ne-vzletel-kompaniya-prodala-4700-smartfonov-osta-za-nedelyu",
+      "title": "Новый суббренд Huawei не взлетел — компания продала 4700 смартфонов OSTA за неделю",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49754-na-vzlomannoy-ps5-smogli-poluchit-120-kadrov-v-gta-vi",
+      "title": "На взломанной PS5 смогли получить 120 кадров в GTA VI",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49752-edgar-rayt-i-saymon-pegg-rabotayut-nad-chetvertym-sovmestnym-fil-mom",
+      "title": "Эдгар Райт и Саймон Пегг работают над четвёртым совместным фильмом",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49751-v-seti-nashli-bazu-dannyh-s-2-mlrd-zapisey-s-parolyami-ot-google-amazon-netflix-i-ne-tol-ko",
+      "title": "В сети нашли базу данных с 2 млрд записей с паролями от Google, Amazon, Netflix и не только",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49750-novaya-chast-znakomstva-s-fakerami-horosho-startovala-v-prokate-61-mln-dollarov-za-vyhodnye",
+      "title": "Новая часть «Знакомства с Факерами» хорошо стартовала в мировом прокате",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49747-doom-zapustili-na-elektronnom-cennike-v-magazine",
+      "title": "DOOM запустили на электронном ценнике в магазине",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49745-android-authority-v-one-ui-poyavitsya-vozmozhnost-menyat-rakurs-uzhe-gotovyh-foto",
+      "title": "Android Authority: в One UI появится возможность менять ракурс уже готовых фото",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10630",
+      "title": "Вундеркинда Леопольда Ашенбреннера два месяца назад уволили из OpenAi за предполагаемую утечку информации. А сегодня он опубликовал документ на целых 165 страниц с инсайтами о будущем ИИ на ближайшие 10 лет. Ключевые моменты: 🟢 По его прогнозам, доходы от… ИИ обесценит золото, квартиры и даже целые мегаполисы — в сеть утекли безумные прогнозы 25-ле",
+      "published": "2026-11-30T11:18:43+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13031",
+      "title": "Шор приблизился Закрытый опрос ведущих мировых криптографов и квантовых физиков в ежегодном исследовании Quantum Threat Timeline Report от канадского института Global Risk Institute зафиксировал неприятный для финансового сектора сдвиг консенсуса: сроки появления машины, способной запустить алгоритм Шора и вскрыть современные стандарты шифрования R",
+      "published": "2026-11-30T10:42:34+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2351",
+      "title": "🤖 AID — AI-дайджест от @anti_agi Техдиректор Google DeepMind Корай Кавукчуоглу объяснил прорыв четырёх новых моделей Gemini 4 ( Argon , Carbon , Hydrogen и Neon ) рекурсивным самоулучшением. ИИ-агенты уже пишут до 75% кода и управляют частью кластеров при обучении следующих поколений, помогая оправдать план капвложений Alphabet на $205 млрд в 2026 ",
+      "published": "2026-11-30T10:13:53+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10629",
+      "title": "Искать уязвимости в коде теперь станет проще — OpenAI выпустила Daybreak в виде плагина для Codex. Напомню, что раньше для проверки репозиториев через Daybreak требовалось получать специальный доступ к Blue или Red. Теперь для стандартного поиска уязвимостей достаточно установить плагин. Понедельник начался с подарков 🍆",
+      "published": "2026-11-30T09:40:07+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13030",
+      "title": "В Омске планируют обогревать небоскреб теплом от ЦОДа 40-этажное здание с гостиницей, аквапарком, деловым центром, ЦОДом на подземном уровне, планируют отапливать и подогревать бассейны водой, которая использовалась для охлаждения серверных стоек. На подземном уровне в монолитном бетонном корпусе планируется разместить около 4 200 стоек. Система ре",
+      "published": "2026-11-30T09:30:00+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1703",
+      "title": "GTA VI запустили на Android. Но дальше главного меню не дошли 🔥 Китайский энтузиаст смог запустить игру на игровом смартфоне RedMagic 11 Pro. Для этого он использовал эмулятор Winlator , с помощью которого можно запускать windows-программы на android-устройствах. В отличие от истории с запуском на калькуляторе , на этот раз игра работала прямо на с",
+      "published": "2026-11-30T09:16:58+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/antidigital/13029",
+      "title": "Доброе утро! ❤️ 1️⃣ Отзывы иностранных SSL-сертификатов затронули сайты российских компаний в странах СНГ. С 1 июня по 24 ноября отозвали 220 сертификатов для 113 доменов 29 организаций в восьми доменных зонах. Больше всего случаев пришлось на Беларусь — 166. 2️⃣ Минпромторг предложил ввести два уровня локализации российских печатных плат. Для перв",
+      "published": "2026-11-30T08:02:21+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-11-30T11:37:40+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
@@ -38428,23 +38708,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 41,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "found": 40,
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 53,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "found": 56,
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "futurism",
@@ -38452,15 +38732,15 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "found": 20,
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "addmeto",
@@ -38468,7 +38748,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "xor_journal",
@@ -38476,7 +38756,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "alfa_trends",
@@ -38484,7 +38764,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "antiinfosec",
@@ -38492,7 +38772,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "antidigital",
@@ -38500,7 +38780,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "anti_agi",
@@ -38508,7 +38788,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -38516,7 +38796,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -38524,22 +38804,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "checked_at": "2026-11-30T11:37:40+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 13,
-      "checked_at": "2026-11-30T01:25:21+00:00"
+      "found": 15,
+      "checked_at": "2026-11-30T11:37:40+00:00"
     }
   ]
 }
