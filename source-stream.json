@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-11-29T19:15:10+00:00",
+  "updated_at": "2026-11-30T01:25:21+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "published": "2026-11-29T21:54:57+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10628",
+      "title": "Оставляем мир без интернета — энтузиаст с помощью Gemini 4 Neon навайбкодил симулятор подводных интернет-кабелей. На интерактивную карту нанесли 714 реально существующих кабелей. Можно прямо в браузере перерезать их и посмотреть, как перестраиваются маршруты интернет-трафика и меняются задержки передачи данных. Устраиваем цифровой хаос 😈 @xor_journ",
+      "published": "2026-11-29T21:40:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "published": "2026-11-29T21:29:31+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+      "title": "Is the newsletter business slowing down?",
+      "published": "2026-11-29T20:20:12+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "published": "2026-11-29T19:46:59+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-11-30T01:25:21+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
       "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
@@ -38298,8 +38428,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 39,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "found": 41,
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "theverge",
@@ -38307,14 +38437,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 53,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "futurism",
@@ -38322,7 +38452,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "bbc",
@@ -38330,7 +38460,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "addmeto",
@@ -38338,7 +38468,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "xor_journal",
@@ -38346,7 +38476,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "alfa_trends",
@@ -38354,7 +38484,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "antiinfosec",
@@ -38362,7 +38492,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "antidigital",
@@ -38370,7 +38500,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "anti_agi",
@@ -38378,7 +38508,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -38386,7 +38516,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -38394,14 +38524,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     },
     {
       "id": "rozetked",
@@ -38409,7 +38539,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 13,
-      "checked_at": "2026-11-29T19:15:10+00:00"
+      "checked_at": "2026-11-30T01:25:21+00:00"
     }
   ]
 }
