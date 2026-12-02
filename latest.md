@@ -1,25 +1,23 @@
-# dashka-wire — latest edition №9 (2026-11-30)
+# dashka-wire — latest edition №10 (2026-12-02)
 
-## Yandex's business Alice AI gains context from Mail, Disk and Telemost / Алиса AI для бизнеса получила доступ к контексту Почты, Диска и Телемоста
-rubric: yandex · primary: https://ir.yandex.ru/press-releases?id=30-11-2026-01&year=2026 · via: https://ir.yandex.ru/press-releases?id=30-11-2026-01&year=2026
-markdown: https://darabelenkova1286-tech.github.io/e/2026-11-30/01-yandex-alice-business.md
+## Motional moves its Las Vegas robotaxis to driverless rides / Motional переводит роботакси в Лас-Вегасе на поездки без водителя
+rubric: physical_ai · primary: https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/ · via: https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-02/01-motional-driverless.md
 
-## India's Astrobase raises $75 million for a reusable rocket project / Индийская Astrobase привлекла $75 млн для разработки возвращаемой ракеты
-rubric: business · primary: https://in.linkedin.com/company/peakxvpartners · via: https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
-markdown: https://darabelenkova1286-tech.github.io/e/2026-11-30/02-astrobase-funding.md
+## Yandex opens its Do It agent to all Alice AI users / Яндекс открыл доступ к агенту «Действуй!» всем пользователям Алисы AI
+rubric: yandex · primary: https://ir.yandex.ru/press-releases?id=02-12-2026-01&year=2026 · via: https://ir.yandex.ru/press-releases?id=02-12-2026-01&year=2026
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-02/02-yandex-do-it.md
 
-## Baidu releases weights for the intermediate ERNIE 5.5 Flash Preview / Baidu открыла веса промежуточной версии ERNIE 5.5 Flash Preview
-rubric: ai · primary: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview · via: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
-markdown: https://darabelenkova1286-tech.github.io/e/2026-11-30/03-ernie-preview.md
+## Amazon releases Ergo open weights for coding and agents / Amazon выпустила открытые веса модели Ergo для программирования и агентов
+rubric: ai · primary: https://huggingface.co/Amazon-FMR/Ergo · via: https://t.me/anti_agi/2359
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-02/03-amazon-ergo.md
 
 ## More in the wire
-- OpenAI предлагает плагин Daybreak для проверки кода в Codex / OpenAI offers a Daybreak plugin for code security reviews in Codex · 2026-11-30
-  primary: https://openai.com/daybreak/ · via: https://t.me/xor_journal/10629
-- Роверы Яндекса начали доставлять заказы Лавки в Самаре / Yandex delivery robots begin serving Lavka orders in Samara · 2026-11-26
-  primary: https://autonomy.yandex.ru/blog/samara-vstrechaj-roverov · via: https://t.me/autonomy_yandex/346
-- DataLens открыла агентам подготовку данных и сборку дашбордов / DataLens adds agent workflows for preparing data and building dashboards · 2026-11-26
-  primary: https://ir.yandex.ru/press-releases?id=26-11-2026-01&year=2026 · via: https://ir.yandex.ru/press-releases?id=26-11-2026-01&year=2026
-- Яндекс анонсировал носимый Пин с Алисой AI / Yandex announces a wearable Alice AI Pin · 2026-11-24
-  primary: https://ir.yandex.ru/press-releases?id=24-11-2026-01&year=2026 · via: https://ir.yandex.ru/press-releases?id=24-11-2026-01&year=2026
-- В эксперименте живой репетитор лучше помогал школьникам справляться со сложной математикой / Human tutoring helped students navigate difficult mathematics in a controlled study · 2026-11-13
-  primary: https://bera-journals.onlinelibrary.wiley.com/doi/full/10.1111/bjet.70100 · via: https://t.me/alfa_trends/1704
+- LEGO впервые предложит SMART Brick отдельно от тематических наборов / LEGO will sell its SMART Brick outside themed sets for the first time · 2026-12-02
+  primary: https://www.lego.com/en-us/aboutus/news/2026/december/lego-smart-play-activator · via: https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator
+- JetBrains предложила сотрудникам добровольный уход с компенсацией / JetBrains offers eligible staff a voluntary departure package · 2026-12-01
+  primary: https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/ · via: https://t.me/xor_journal/10644
+- Google объединяет предпочтительные источники в Поиске и Discover в «Избранном» / Google unifies preferred sources across Search and Discover as Favorites · 2026-12-01
+  primary: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/ · via: https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries
+- Декабрьское обновление Android добавляет передачу касанием и распознавание жестового языка / Android's December Drop adds tap-to-share and sign-to-text · 2026-12-01
+  primary: https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/ · via: https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/

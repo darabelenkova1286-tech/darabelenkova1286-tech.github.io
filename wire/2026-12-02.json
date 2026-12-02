@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "lego-smart-brick-standalone-2026-12-02",
+      "published": "2026-12-02",
+      "rubric": "hardware",
+      "title_ru": "LEGO впервые предложит SMART Brick отдельно от тематических наборов",
+      "title_en": "LEGO will sell its SMART Brick outside themed sets for the first time",
+      "summary_ru": "Анонс замечен в The Verge и проверен по пресс-релизу LEGO от 2 декабря. Набор All-in-One Activator можно предзаказать сейчас, продажи начнутся 1 января 2027 года; отдельный SMART Brick за $29,99 ожидается только в апреле. Пока это анонс, не начало отдельных поставок.",
+      "summary_en": "Spotted at The Verge and checked against LEGO's December 2 release. The All-in-One Activator is available for preorder, with sales beginning January 1, 2027; the $29.99 standalone SMART Brick is due in April. This is an announcement, not a standalone shipment today.",
+      "source": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+      "primary_source": "https://www.lego.com/en-us/aboutus/news/2026/december/lego-smart-play-activator",
+      "primary_verified": true
+    },
+    {
+      "id": "google-android-december-drop-2026-12-01",
+      "published": "2026-12-01",
+      "rubric": "hardware",
+      "title_ru": "Декабрьское обновление Android добавляет передачу касанием и распознавание жестового языка",
+      "title_en": "Android's December Drop adds tap-to-share and sign-to-text",
+      "summary_ru": "Повод проверен по официальному объявлению Google от 1 декабря. Передача фото касанием расширяется на совместимые устройства, а Gboard преобразует американский жестовый язык в текст на отдельных телефонах Motorola, Samsung и Pixel с Android 17. Функции доступны не на каждом Android-устройстве.",
+      "summary_en": "Checked against Google's official December 1 announcement. Tap-to-share is expanding to supported phones, and Gboard converts American Sign Language to text on select Motorola, Samsung and Pixel devices with Android 17. Availability is device-dependent.",
+      "source": "https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/",
+      "primary_source": "https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/",
+      "primary_verified": true
+    },
+    {
+      "id": "google-search-favorites-2026-12-01",
+      "published": "2026-12-01",
+      "rubric": "ai",
+      "title_ru": "Google объединяет предпочтительные источники в Поиске и Discover в «Избранном»",
+      "title_en": "Google unifies preferred sources across Search and Discover as Favorites",
+      "summary_ru": "Новость обнаружена в The Verge и сверена с сообщением Google от 1 декабря. Избранный сайт должен чаще появляться в Top Stories, Discover и ИИ-функциях Поиска; прежние настройки источников и подписки переносятся автоматически. Данные об увеличении переходов приводит сама Google.",
+      "summary_en": "Spotted at The Verge and verified against Google's December 1 post. A favorited site is meant to appear more often in Top Stories, Discover and AI Search; existing source preferences migrate automatically. The reported click-through gains are Google's own figures.",
+      "source": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "primary_source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "primary_verified": true
+    },
+    {
+      "id": "jetbrains-voluntary-departure-2026-12-01",
+      "published": "2026-12-01",
+      "rubric": "business",
+      "title_ru": "JetBrains предложила сотрудникам добровольный уход с компенсацией",
+      "title_en": "JetBrains offers eligible staff a voluntary departure package",
+      "summary_ru": "Повод замечен в xor_journal и проверен по обращению руководителя JetBrains от 1 декабря. Компания ожидает уменьшения команды на фоне изменений разработки ПО из-за ИИ, но не назвала число участников программы. Это добровольное предложение для подходящих сотрудников, а не объявление об увольнении каждого из них.",
+      "summary_en": "Spotted in xor_journal and verified against JetBrains' December 1 leadership statement. The company expects a smaller team as AI changes software development but gave no headcount. This is a voluntary offer to eligible employees, not a claim that everyone offered it is being laid off.",
+      "source": "https://t.me/xor_journal/10644",
+      "primary_source": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "primary_verified": true
+    }
+  ]
+}

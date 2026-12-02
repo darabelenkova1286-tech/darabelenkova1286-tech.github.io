@@ -2,6 +2,150 @@
 
 
 
+===== EDITION 10 — 2026-12-02 =====
+
+## От редакции
+
+В сегодняшнем выпуске — переход Motional к поездкам без водителя в Лас-Вегасе, расширение доступа к агенту «Действуй!» и новая открытая модель Amazon Ergo. В каждой истории отделяем подтверждённый запуск от заявленных характеристик и планов компаний.
+
+## Editorial
+
+Today's edition covers Motional's move to driverless rides in Las Vegas, wider access to Yandex's Do It agent, and Amazon's new open-weight Ergo model. Each story distinguishes a verified announcement from company performance claims and future plans.
+
+
+----- 01-motional-driverless (physical_ai) — primary: https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/ -----
+
+## Русская версия
+
+Motional объявила о переходе своих роботакси Hyundai Ioniq 5 в Лас-Вегасе к коммерческим поездкам без человека за рулём 2 декабря. О запуске [сообщил TechCrunch](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/) после прямого разговора с генеральным директором компании Лорой Мейджор. Это первичное интервью о сегодняшнем этапе сервиса: официальный мартовский анонс Uber описывал ещё поездки с оператором безопасности и только планировал убрать его до конца года.
+
+Пассажиры Uber в некоторых районах Лас-Вегаса могут получить Motional при заказе UberX, Comfort или электрических вариантов поездки. Согласиться на роботакси необязательно: приложение позволяет выбрать автомобиль с водителем. По описанию TechCrunch, роботакси открывается через Uber, а внутри можно управлять климатом и обратиться к человеку за помощью. Самостоятельное приложение Motional пассажиру не требуется.
+
+Зона работы пока включает отдельные точки посадки на Стрипе, центр города и торговый район Town Square. До аэропорта эти машины сейчас не едут. Компания начинает с небольшого парка и собирается увеличивать его и территорию обслуживания, но это план, а не уже достигнутый масштаб. Новость состоит именно в переходе существующего сервиса Uber–Motional от поездок с оператором к поездкам без него. Само партнёрство и вызов машины через Uber появились ещё в марте.
+
+В Лас-Вегасе уже работает другой беспилотный партнёр Uber — Zoox. TechCrunch отмечает, что город становится первым в США, где через одно приложение можно получить машины двух полностью беспилотных операторов. Это сравнение относится к способу вызова, а не к первому роботакси в стране или городе. Результаты реальной эксплуатации и показатели безопасности сегодняшнего режима ещё предстоит наблюдать.
+
+### Почему это важно
+
+Для автономного транспорта главный рубеж — не демонстрационный заезд, а повторяемые поездки обычных пассажиров с ясной зоной работы и доступной поддержкой. Отдельно стоит следить за надёжностью подач, расширением зоны и публичными данными об инцидентах.
+
+## English version
+
+Motional says it is moving its Hyundai Ioniq 5 robotaxis in Las Vegas to commercial rides without a human behind the wheel on December 2. [TechCrunch reported the step](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/) after interviewing CEO Laura Major directly. That first-hand interview concerns today's transition. Uber's original March announcement described rides with a safety operator and only anticipated a driverless phase before year-end.
+
+Uber riders in selected parts of Las Vegas may be matched with a Motional vehicle when requesting UberX, Comfort or their electric variants. They do not have to accept a robotaxi; the app offers a human-driven alternative. According to the TechCrunch account, riders unlock the vehicle through Uber, can adjust cabin settings and can contact a person for assistance. They do not need a separate Motional app.
+
+The initial operating area includes designated pickup points on the Strip, Downtown and the Town Square shopping district. The vehicles are not serving the airport. Motional is starting with a small fleet and intends to expand both the fleet and its coverage, but those are plans rather than current scale. The development here is the move from a supervised Uber–Motional service to one without an onboard operator. The partnership and Uber booking option themselves began in March.
+
+Another driverless Uber partner, Zoox, already operates in Las Vegas. TechCrunch says that makes it the first US city where riders can reach two fully driverless operators through the same app. The distinction concerns the booking platform; it does not mean this is the country's or the city's first robotaxi. Operating results and safety performance for Motional's new phase remain to be seen.
+
+### Why it matters
+
+The meaningful test for autonomous transport is repeatable service for ordinary passengers, with a defined operating area and accessible support. Pickup reliability, expansion beyond the initial zone and public evidence about incidents will matter more than the launch announcement alone.
+
+
+----- 02-yandex-do-it (yandex) — primary: https://ir.yandex.ru/press-releases?id=02-12-2026-01&year=2026 -----
+
+## Русская версия
+
+Яндекс [сообщил 2 декабря](https://ir.yandex.ru/press-releases?id=02-12-2026-01&year=2026), что персональный агент «Действуй!» теперь доступен всем пользователям Алисы AI через опцию «Алиса Плюс». Ранее сервис несколько недель проходил бета-тестирование. Формулировка «всем» относится к возможности подключить платную опцию или пробный период, а не к тому, что агент стал бесплатным для каждого владельца аккаунта.
+
+«Действуй!» работает с сервисами из каталога плагинов, который пользователь подключает сам. В примерах компании агент ищет специалистов через Профи.ру, сравнивает поездки и отели, изучает сайты в браузере или звонит, чтобы уточнить условия. Информация собирается в чате Алисы, где можно посмотреть ход работы и остановить задачу. Для каждого пользователя, по заявлению Яндекса, создаётся отдельный удалённый сервер для работы с сайтами и файлами.
+
+Обновление также добавляет повторяющиеся задачи. Пользователь может один раз попросить агента по будням читать почту и календарь и формировать утреннюю сводку. Яндекс сообщает и о создании кода по описанию, например небольшого учебного приложения, которое затем можно скачать. Это широкий набор возможностей, но компания не публикует в релизе независимые измерения того, сколько многошаговых задач агент доводит до конца без ошибок.
+
+Границы автономности обозначены отдельно: пользователь выбирает доступные плагины и сам подтверждает покупки, заказы и бронирования. По данным Яндекса, в бета-тестировании участвовали более девяти тысяч человек, отправивших свыше 600 тысяч запросов. Это метрика использования от разработчика, а не показатель успешного выполнения запросов. В течение двух недель подписчикам обещаны повышенные лимиты; тем, кто ранее не использовал опцию, доступен 30-дневный пробный период.
+
+### Почему это важно
+
+Агент становится потребительской функцией, когда может соединять приложения и выполнять длинную задачу в одном чате. Практическую ценность определят прозрачность разрешений, качество результата и то, насколько легко человеку проверить действие до покупки или отправки данных.
+
+## English version
+
+Yandex [announced on December 2](https://ir.yandex.ru/press-releases?id=02-12-2026-01&year=2026) that its personal Do It agent is now available to all Alice AI users through the Alice Plus option. It had been in beta testing for several weeks. In this context, “all users” means people can obtain access through the paid option or an eligible trial; it does not mean every account receives the agent free of charge.
+
+Do It works with services from a plugin catalog that each user chooses to connect. Yandex gives examples including finding a specialist through Profi.ru, comparing travel offers, examining websites in a browser and making calls to clarify terms. The agent brings the information back into the Alice chat, where a user can inspect progress or stop a task. Yandex says a separate remote server is created for each user to handle websites and files.
+
+The release also describes recurring work. A user can ask the agent once to review email and calendar on weekdays and prepare a morning summary. Yandex says it can write code from a description, such as a small learning application that can then be downloaded. These are broad capabilities, but the announcement provides no independent measurement of how often the agent completes complex, multistep tasks correctly.
+
+Yandex names boundaries on autonomy. Users choose their plugins and must confirm purchases, orders and bookings themselves. The company says more than 9,000 people submitted over 600,000 requests during beta testing. Those are usage figures supplied by the maker, not a success rate. Subscribers receive higher limits for two weeks, and people new to the option can try a 30-day trial.
+
+### Why it matters
+
+An agent becomes a consumer feature when it can coordinate apps and carry out a longer task in one conversation. Its value will depend on clear permissions, reliable results and a person's ability to review consequential actions before a purchase or data submission.
+
+
+----- 03-amazon-ergo (ai) — primary: https://huggingface.co/Amazon-FMR/Ergo -----
+
+## Русская версия
+
+Amazon 1 декабря выпустила Ergo — модель для программирования и длительных агентных задач. Повод появился в anti_agi; наличие весов и характеристики мы сверили с [официальной карточкой Amazon на Hugging Face](https://huggingface.co/Amazon-FMR/Ergo) и объявлением AWS о доступности в Bedrock. Модель можно вызывать через облачный сервис или разворачивать самостоятельно, поэтому речь не только о новом закрытом API.
+
+Ergo использует разреженную архитектуру Mixture of Experts. Amazon указывает 1,1 трлн параметров всего и 55 млрд активных на токен, контекстное окно до миллиона токенов и максимальный вывод до 128 тысяч токенов. Большое число параметров не означает, что весь объём участвует в каждом ответе: именно выбор активных экспертов помогает ограничивать вычисления. Но длинный контекст и высокая скорость сами по себе не гарантируют качество ответа на реальной задаче.
+
+Практическое ограничение открытых весов — размер. Основной вариант MXFP4 требует загрузить около 626 ГБ; версии MXFP8 и BF16 занимают ещё больше. Это существенно сложнее обычной установки небольшой локальной модели. Amazon приводит инструкции для SGLang и vLLM, а Bedrock предлагает управляемый запуск с заявленной скоростью свыше 400 выходных токенов в секунду. Режим Turbo с заявленными 2200 токенами пока находится в ограниченном предварительном доступе, поэтому его не стоит считать доступным каждому клиенту.
+
+На карточке перечислены результаты тестов по разработке ПО. Это собственные оценки Amazon, а часть тестов внутренняя; их нужно сопоставлять с независимыми запусками и стоимостью полного решения задачи, включая повторные попытки агента. Лицензия весов называется Amazon Ergo Open Weight License и разрешает коммерческое применение при соблюдении политики допустимого использования. Она отличается от стандартной Apache 2.0, поэтому условия стоит прочесть перед интеграцией.
+
+### Почему это важно
+
+Доступ к весам даёт командам выбор между облаком и собственной инфраструктурой. Реальная конкуренция будет идти не по числу параметров, а по проверяемому качеству кода, скорости на доступном оборудовании и полной цене успешно законченной работы.
+
+## English version
+
+Amazon released Ergo on December 1 as a model for software engineering and long-running agent tasks. We spotted the story in anti_agi and checked the weights and specifications against [Amazon's official Hugging Face model card](https://huggingface.co/Amazon-FMR/Ergo) and AWS's Bedrock availability notice. Developers can call the managed service or deploy the weights themselves; this is more than a new closed API endpoint.
+
+Ergo uses a sparse Mixture of Experts architecture. Amazon lists 1.1 trillion parameters overall, with 55 billion active per token, a context window of up to one million tokens and a maximum output of 128,000 tokens. The full parameter count is not used for every response: routing to active experts is part of how the model controls computation. A large context and fast generation do not by themselves establish answer quality on a real task.
+
+The practical constraint of open weights is their size. The default MXFP4 download is about 626 GB; MXFP8 and BF16 variants are larger. That makes self-hosting a substantially more demanding proposition than installing a small local model. Amazon provides SGLang and vLLM deployment instructions. Bedrock offers a managed option that the company says exceeds 400 output tokens per second. A claimed 2,200-token Turbo mode is still in limited preview, so it should not be treated as generally available.
+
+Amazon's model card reports results on software engineering benchmarks. These are company evaluations, and some tests are internal. Independent runs and the full cost of a completed task, including agent retries, are needed for a useful comparison. The weights use the Amazon Ergo Open Weight License, which permits commercial use subject to an acceptable-use policy. It is not the standard Apache 2.0 license, so adopters should read its terms before integration.
+
+### Why it matters
+
+Downloadable weights give teams a choice between managed cloud inference and their own infrastructure. The meaningful competition will be over reproducible coding quality, speed on available hardware and the total cost of successfully finished work, not parameter count alone.
+
+
+----- lego-smart-brick-standalone-2026-12-02 (hardware) — primary: https://www.lego.com/en-us/aboutus/news/2026/december/lego-smart-play-activator -----
+
+LEGO впервые предложит SMART Brick отдельно от тематических наборов
+
+Анонс замечен в The Verge и проверен по пресс-релизу LEGO от 2 декабря. Набор All-in-One Activator можно предзаказать сейчас, продажи начнутся 1 января 2027 года; отдельный SMART Brick за $29,99 ожидается только в апреле. Пока это анонс, не начало отдельных поставок.
+LEGO will sell its SMART Brick outside themed sets for the first time
+
+Spotted at The Verge and checked against LEGO's December 2 release. The All-in-One Activator is available for preorder, with sales beginning January 1, 2027; the $29.99 standalone SMART Brick is due in April. This is an announcement, not a standalone shipment today.
+
+
+----- jetbrains-voluntary-departure-2026-12-01 (business) — primary: https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/ -----
+
+JetBrains предложила сотрудникам добровольный уход с компенсацией
+
+Повод замечен в xor_journal и проверен по обращению руководителя JetBrains от 1 декабря. Компания ожидает уменьшения команды на фоне изменений разработки ПО из-за ИИ, но не назвала число участников программы. Это добровольное предложение для подходящих сотрудников, а не объявление об увольнении каждого из них.
+JetBrains offers eligible staff a voluntary departure package
+
+Spotted in xor_journal and verified against JetBrains' December 1 leadership statement. The company expects a smaller team as AI changes software development but gave no headcount. This is a voluntary offer to eligible employees, not a claim that everyone offered it is being laid off.
+
+
+----- google-search-favorites-2026-12-01 (ai) — primary: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/ -----
+
+Google объединяет предпочтительные источники в Поиске и Discover в «Избранном»
+
+Новость обнаружена в The Verge и сверена с сообщением Google от 1 декабря. Избранный сайт должен чаще появляться в Top Stories, Discover и ИИ-функциях Поиска; прежние настройки источников и подписки переносятся автоматически. Данные об увеличении переходов приводит сама Google.
+Google unifies preferred sources across Search and Discover as Favorites
+
+Spotted at The Verge and verified against Google's December 1 post. A favorited site is meant to appear more often in Top Stories, Discover and AI Search; existing source preferences migrate automatically. The reported click-through gains are Google's own figures.
+
+
+----- google-android-december-drop-2026-12-01 (hardware) — primary: https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/ -----
+
+Декабрьское обновление Android добавляет передачу касанием и распознавание жестового языка
+
+Повод проверен по официальному объявлению Google от 1 декабря. Передача фото касанием расширяется на совместимые устройства, а Gboard преобразует американский жестовый язык в текст на отдельных телефонах Motorola, Samsung и Pixel с Android 17. Функции доступны не на каждом Android-устройстве.
+Android's December Drop adds tap-to-share and sign-to-text
+
+Checked against Google's official December 1 announcement. Tap-to-share is expanding to supported phones, and Gboard converts American Sign Language to text on select Motorola, Samsung and Pixel devices with Android 17. Availability is device-dependent.
+
+
 ===== EDITION 9 — 2026-11-30 =====
 
 ## От редакции
