@@ -1,6 +1,316 @@
 {
-  "updated_at": "2026-12-02T13:58:29+00:00",
+  "updated_at": "2026-12-02T16:08:12+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+      "title": "The latest iPads deals have erased their price increases",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+      "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "title": "The tech that defined 2026, according to Verge Staff",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1048702/that-didnt-take-long",
+      "title": "That didn’t take long.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/956389/grand-theft-auto-6-gta-digital-code-in-box-physical-games",
+      "title": "GTA isn’t quite a traditional physical release",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1048682/apples-homepage-is-dedicated-to-warren-buffett",
+      "title": "Apple’s homepage is dedicated to Warren Buffett.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048617/amazon-gets-in-on-the-open-weights-ai-game",
+      "title": "Amazon gets in on the open-weights AI game.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048616/grand-theft-auto-vi-hyperlapse-timelapse-videos",
+      "title": "GTA VI looks even more beautiful in hyperlapse videos shot using the in-game phone.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1048630/pokopia-expansion-dazzling-decorations",
+      "title": "Drone cameras are coming to Pokopia for fashion week.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/992057/new-pokemon-are-coming-to-pokopia",
+      "title": "Pokopia’s second expansion",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1048614/nvidia-general-counsel-tim-teter-arrives-on-capitol-hill",
+      "title": "Nvidia general counsel Tim Teter arrives on Capitol Hill.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+      "title": "The Kindle Scribe will clean up your handwriting with a new update",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/former-openai-researcher-gold-worthless",
+      "title": "Former OpenAI Researcher Says Superintelligent AI Is About to Make Gold Worthless",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china",
+      "title": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/49795-pravda-li-chto-sdavat-smartfon-v-treyd-in-nevygodno-schitaem-na-primerah",
+      "title": "Правда ли, что сдавать смартфон в трейд-ин невыгодно? Считаем на примерах",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49808-openai-otkryla-dostup-k-ii-agentu-dots-dlya-podpischikov-chatgpt-plus",
+      "title": "OpenAI открыла доступ к ИИ-агенту Dots для подписчиков ChatGPT Plus",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49807-dzhensen-huang-priznal-chto-video-karty-nvidia-nezakonno-popadali-v-kitay",
+      "title": "Дженсен Хуанг признал, что видеокарты Nvidia незаконно попадали в Китай",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49806-spotify-vypustila-wrapped-2026-personal-nye-muzykal-nye-itogi-goda",
+      "title": "Spotify выпустила Wrapped 2026 — персональные музыкальные итоги года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49794-sber-predstavit-novye-ii-servisy-i-gadzhety-4-dekabrya",
+      "title": "«Сбер» представит новые ИИ-сервисы и гаджеты 4 декабря",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49801-yandeks-predstavil-avtomobil-nyy-mayak-i-drugie-novinki-na-yac-2026",
+      "title": "«Яндекс» представил автомобильный «Маяк» и другие новинки на YaC 2026",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13057",
+      "title": "👨‍👩‍👧‍👦 «Киберсемья» Билайна получила премию «Киберпризнание»: ИИ-боты принимают около 500 тысяч звонков в день Проект Билайна «Киберсемья» стал победителем национальной премии «Киберпризнание» от «Кибердома» в номинации «Проект года. Крупный бизнес» 🦾 Мы уже рассказывали о «Киберсемье» — системе голосовых ИИ-агентов, которые принимают потенциально",
+      "published": "2026-12-02T15:34:46+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10646",
+      "title": "Заводим себе цифрового сотрудника за $20 в месяц — OpenAI раскатала Dots на подписчиков ChatGPT Plus. Это автономные агенты со своим облачным компьютером, которым можно поручить практически всю цифровую рутину: от поиска багов в проектах до мониторинга скидок и разбора почты. А еще они сами проявляют инициативу и выполняют задачи, даже когда вас не",
+      "published": "2026-12-02T15:32:58+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "published": "2026-12-02T14:50:26+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "published": "2026-12-02T14:35:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13056",
+      "title": "Дуров представил ленту новостей в Telegram Раздел «Новости» появился на нижней панели приложения. Внутри него две ленты: раздел с рекомендациями каналов и постов и публикации из каналов, на которые пользователь уже подписан. Сейчас функция доступна только с подпиской Telgram-premium. Функцию презентовали на конференции Blockchain Life 2026. По слов",
+      "published": "2026-12-02T14:32:33+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2363",
+      "title": "Халапеньо на 300 мегаватт OpenAI обсуждает с SB Energy установку собственных ИИ-ускорителей Jalapeño в дата-центре под Остином. Под них хотят отвести около 300 МВт . Вся техасская площадка Stargate рассчитана на 1,2 ГВт. Jalapeño разработали вместе с Broadcom для инференса. В замерах самой OpenAI на InferenceX на DeepSeek R1 чип на пике выдавал в 1",
+      "published": "2026-12-02T14:27:26+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antiinfosec/323",
+      "title": "Comet помнит все Двое жителей Калифорнии, Шон Либиран из Сан-Диего и Меган Мартин из Айванхо, подали против Perplexity коллективный иск. Истцы утверждают, что браузер Comet передавал компании адреса всех открываемых страниц даже после выключения настройки, которая должна это останавливать. Речь о настройке Browsing History Access Setting (BHAS), «д",
+      "published": "2026-12-02T14:26:59+00:00",
+      "source_id": "antiinfosec",
+      "source_name": "antiinfosec",
+      "tier": "russia",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13055",
+      "title": "Софта для проектирования и BIM за два года стало почти вдвое больше (44 продукта против 26), а решений для работы с документацией и закупками — кратно прибавилось. Коллеги из @anti_bim препарировали свежую «Карту цифровизации девелопмента 2026» и сравнили ее с 2024 годом. Получилась отличная выжимка: какие ниши выросли, где появились ИИ-ассистенты ",
+      "published": "2026-12-02T14:11:36+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
       "title": "Will Congress hunt Jensen Huang for sport?",
@@ -759,6 +1069,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-02T13:58:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-02T16:08:12+00:00",
       "attribution": ""
     },
     {
@@ -41768,23 +42098,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 67,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "found": 64,
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 70,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "found": 71,
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "futurism",
@@ -41792,15 +42122,15 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 22,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "found": 21,
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "addmeto",
@@ -41808,7 +42138,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "xor_journal",
@@ -41816,7 +42146,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "alfa_trends",
@@ -41824,7 +42154,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "antiinfosec",
@@ -41832,7 +42162,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "antidigital",
@@ -41840,7 +42170,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "anti_agi",
@@ -41848,7 +42178,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -41856,7 +42186,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -41864,14 +42194,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     },
     {
       "id": "rozetked",
@@ -41879,7 +42209,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-02T13:58:29+00:00"
+      "checked_at": "2026-12-02T16:08:12+00:00"
     }
   ]
 }
