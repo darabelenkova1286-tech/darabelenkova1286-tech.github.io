@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": "t-tech-t-decision-1-2026-12-01",
+      "published": "2026-12-01",
+      "rubric": "russia",
+      "title_ru": "Т-Технологии открыли пять моделей T-Decision-1 для задач выбора и маршрутизации",
+      "title_en": "T-Tech releases five T-Decision-1 models for classification and routing",
+      "summary_ru": "Повод обнаружен в anti_agi и проверен по публикации разработчиков от 1 декабря. Модели размеров от 0,8 до 27 млрд параметров выбирают ответ из заданных вариантов и доступны на Hugging Face под Apache 2.0. Сравнения по точности основаны на тестах самой команды; на своём наборе задач результаты могут отличаться.",
+      "summary_en": "Spotted in anti_agi and checked against the developers' December 1 post. Models from 0.8B to 27B parameters select from supplied answers and are available on Hugging Face under Apache 2.0. Accuracy comparisons come from the team's own tests and may differ on other workloads.",
+      "source": "https://t.me/anti_agi/2365",
+      "primary_source": "https://huggingface.co/blog/t-tech/t-decision-1",
+      "primary_verified": true
+    },
+    {
+      "id": "pt-swarm-ios-photos-cve-2026-113915",
+      "published": "2026-11-30",
+      "rubric": "security",
+      "title_ru": "PT SWARM описала способ обойти разрешение на доступ к фото iOS",
+      "title_en": "PT SWARM details an iOS photo-permission bypass",
+      "summary_ru": "Повод обнаружен в antiinfosec; технический разбор исследователя опубликован 30 ноября. В нём показана гонка между проверкой разрешения и чтением файла системным процессом mediaanalysisd, позволяющая приложению получить изображения, включая скрытые. В статье нет подтверждения версии исправления, поэтому статус патча здесь не утверждается.",
+      "summary_en": "Spotted in antiinfosec; the researcher's technical write-up was published November 30. It demonstrates a race between permission checking and file access in mediaanalysisd that can expose photos, including hidden ones. The post does not establish a fixed version, so patch status is left open.",
+      "source": "https://t.me/antiinfosec/324",
+      "primary_source": "https://ptswarm.com/blog/cve-2026-113915-racing-mediaanalysisd-to-exfiltrate-the-ios-photo-library/",
+      "primary_verified": true
+    }
+  ]
+}

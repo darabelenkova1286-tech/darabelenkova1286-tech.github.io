@@ -2,6 +2,126 @@
 
 
 
+===== EDITION 11 — 2026-12-03 =====
+
+## От редакции
+
+Сегодня разбираем три объявления от 2 декабря: новые голосовые модели Google, расширение доступа к автономным помощникам OpenAI и призыв АНБ США ускорить переход на постквантовую криптографию. В короткой ленте — российские открытые модели для задач классификации и исследование уязвимости фотобиблиотеки iOS. Даты самих событий указаны отдельно от даты выпуска.
+
+## Editorial
+
+Today's edition examines three December 2 announcements: Google's new real-time voice models, broader access to OpenAI's proactive assistants, and the NSA's call to accelerate post-quantum migration. The short wire covers Russian open decision models and research into an iOS photo-library vulnerability. Event dates are kept distinct from the edition date.
+
+
+----- 01-gemini-4-live (ai) — primary: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ -----
+
+## Русская версия
+
+Google [представила 2 декабря](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) две модели для общения в реальном времени: Gemini 4 Live для голосовых ассистентов и Gemini 4 Live Translate для перевода речи. Компания измеряет время до начала первого аудиоответа у Live в 0,39 секунды, более чем втрое меньше показателя предыдущей версии Gemini 3.8 Live. Это результат тестирования самой Google, поэтому он не гарантирует такую задержку в каждом приложении и на любом устройстве.
+
+Важнее одной цифры то, что модель может продолжать разговор во время многошаговой работы с инструментами. Разработчик также может выбрать уровень «размышления»: простой запрос обрабатывается быстрее, а сложному отводится больше вычислений. В Gemini Live API появилась экспериментальная возможность анализировать поток камеры или экрана и подать голосовую подсказку при изменении сцены без нового вопроса пользователя. Google описывает испытание такого сценария в приложении Aira для людей с нарушением зрения, но речь пока о прототипе для ограниченной группы.
+
+Модель Live Translate начинает перевод почти вдвое быстрее прежней версии, по заявлению компании, и поддерживает более 70 языков. Для разработчиков доступны более двух тысяч предустановленных голосов; копирование собственного голоса предусмотрено только для соответствующих требованиям проектов с проверкой согласия. Live уже доступна в приложении Gemini и Google AI Studio, а перевод распространяется в Google Translate и Meet. Доступность конкретной функции зависит от продукта и тарифа.
+
+### Почему это важно
+
+Маленькая задержка делает голосовой интерфейс полезнее для операторов и помощников, а реакция на видеопоток открывает новые сценарии доступности. Практическое качество ещё нужно оценивать на реальных разговорах, помехах и разных языках, за пределами опубликованных компанией тестов.
+
+## English version
+
+Google [announced two real-time models on December 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/): Gemini 4 Live for voice assistants and Gemini 4 Live Translate for speech translation. The company reports 0.39 seconds to the first audio response for Live, more than three times faster than its previous Gemini 3.8 Live model. This is Google's measurement, not a promise of the same delay in every application or on every device.
+
+Beyond that headline number, the model can keep a conversation moving while performing multi-step tool work. Developers can choose a thinking level, spending less time on simple requests and more computation on harder ones. A preview feature in the Gemini Live API can watch a camera or screen feed and speak when the scene changes, without another prompt. Google describes a test of this approach in Aira's app for people with impaired vision, but that example remains a prototype with limited testers.
+
+Live Translate starts translating almost twice as quickly as its predecessor, according to Google, and covers more than 70 languages. Developers can select from more than 2,000 preset voices. Replicating a custom voice is restricted to eligible projects and includes consent checks. Live is already in the Gemini app and Google AI Studio, while translation is rolling out to Google Translate and Meet. The precise feature set depends on the product and subscription.
+
+### Why it matters
+
+Lower latency makes voice interfaces more practical for operators and assistants, while video awareness could support new accessibility tools. Real-world conversation quality, noisy environments and language coverage still need assessment beyond the company's published tests.
+
+
+----- 02-openai-dots-plus (ai) — primary: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ -----
+
+## Русская версия
+
+OpenAI [объявила 2 декабря](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) о расширении доступа к dots: персональные помощники теперь входят в ChatGPT Plus по всему миру, а также доступны на тарифах Pro и Business. В Enterprise функция включена по умолчанию. Сентябрьский запуск dots уже существовал, поэтому новая новость — именно расширение аудитории и дополнительные возможности, а не первый выпуск продукта.
+
+Dot можно поручить задачу, которая требует наблюдения во времени: отслеживать изменения счёта, искать квартиру по заданным критериям или замечать конфликт в расписании. По описанию OpenAI, помощник использует только выбранные пользователем подключения, например почту, календарь и Google Drive. Он может предложить следующий шаг и показать ход выполнения в приложении. Компания также обновила мобильный интерфейс, чтобы к помощнику было проще вернуться.
+
+Для работы на сайтах помощник использует облачный компьютер. OpenAI заявляет, что вход с сохранёнными учётными данными стал удобнее, а покупку через ChatGPT Wallet можно довести до оформления после одобрения пользователя. Кошелёк на момент анонса доступен подписчикам Plus и Pro в США. Расширение доступа в Европе, Великобритании и Швейцарии отмечено отдельно; не стоит переносить американскую доступность кошелька на все эти рынки.
+
+Список примеров в анонсе — сценарии, которые предлагает компания, а не доказательство, что каждый помощник успешно выполнит любую из этих задач без контроля. Запуски Codex и ChatGPT Work, инициированные dot, учитываются в обычном лимите тарифа. Это важно для тех, кто собирается поручать ему длительную работу.
+
+### Почему это важно
+
+Переход от разового запроса к постоянному поручению меняет роль ассистента в повседневных сервисах. Для пользователя решающими будут понятные разрешения, проверка результатов и предсказуемые ограничения доступа и тарифа.
+
+## English version
+
+OpenAI [announced on December 2](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) that its dots personal assistants are now included with ChatGPT Plus worldwide and available across Pro and Business plans. They are enabled by default in Enterprise. Dots were introduced in September, so the development is broader availability and added capabilities, rather than the product's first release.
+
+A user can assign an ongoing responsibility, such as watching for a bill increase, looking for housing that matches stated criteria, or spotting a scheduling conflict. OpenAI says a dot draws on connections the user chooses, including email, calendars and Google Drive. It can suggest next steps and display its current work in the app. A revised mobile interface is intended to make the assistant easier to reach.
+
+For websites, a dot works through a cloud computer. OpenAI says signing in with saved credentials has improved and that the assistant can complete checkout through ChatGPT Wallet once the user approves a purchase. Wallet is available to Plus and Pro customers in the United States at launch. OpenAI also lists availability expansion in Europe, the UK and Switzerland; that does not imply the US Wallet feature is offered in all those markets.
+
+The company's examples are proposed uses, not evidence that every assistant can complete every task reliably without supervision. Codex and ChatGPT Work sessions initiated by a dot count toward the usual plan allowance. That matters for long-running work.
+
+### Why it matters
+
+Ongoing assignments give an assistant a different role from answering one prompt at a time. Clear permissions, reviewable results and predictable plan limits will determine how useful this feels in practice.
+
+
+----- 03-nsa-post-quantum (security) — primary: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ -----
+
+## Русская версия
+
+Агентство национальной безопасности США [выпустило 2 декабря](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) предупреждение для владельцев, операторов и поставщиков систем национальной безопасности: переход на постквантовую криптографию нужно ускорить. Это адресное указание ведомства для инфраструктуры с долгим сроком службы, а не сообщение о том, что все современные шифры уже взломаны.
+
+В пресс-релизе говорится, что передовые компании поделились с государством новыми открытиями, влияющими на безопасность некоторых применяемых криптографических систем. Технических деталей этих открытий АНБ не приводит. Следовательно, нельзя делать вывод ни о конкретном уязвимом алгоритме, ни о практическом способе массовой расшифровки. Ведомство одновременно напоминает о давно обсуждаемой стратегии «собрать сейчас, расшифровать позже»: злоумышленник может хранить перехваченные данные до появления нужных вычислительных возможностей.
+
+Особенно сложны подписи прошивок и аппаратные корни доверия. Если алгоритм зашит в устройство на годы, обновления программы может не хватить и понадобится замена оборудования. АНБ предлагает сначала провести инвентаризацию криптографических зависимостей, затем оценить риски, составить план миграции и закладывать требования CNSA 2.0 в новые закупки. В опубликованной последовательности действий также названа криптографическая гибкость — возможность обновлять алгоритмы без полной перестройки системы.
+
+Для компаний за пределами американских систем национальной безопасности это полезный сигнал о приоритетах планирования, но не универсальный срок обязательного перехода. Оценивать архитектуру нужно по собственным данным, жизненному циклу устройств и применимым стандартам.
+
+### Почему это важно
+
+Обновить программный сервис обычно проще, чем парк устройств с неизменяемыми ключами и подписями. Ранний учёт таких зависимостей снижает риск дорогой замены позднее, даже пока подробности новых исследований остаются закрытыми.
+
+## English version
+
+The US National Security Agency [issued guidance on December 2](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) urging owners, operators and vendors of National Security Systems to accelerate migration to post-quantum cryptography. This is targeted advice for long-lived infrastructure, not an announcement that every present-day cipher has been broken.
+
+The release says frontier companies shared recent findings with the US government that affect the security of some cryptographic systems in use. The NSA provides no technical details about those findings. It would therefore be unwarranted to name a particular compromised algorithm or claim that mass decryption is now practical. The agency also points to the established risk of collecting encrypted traffic today and decrypting it later, once the necessary capabilities exist.
+
+Firmware signatures and hardware roots of trust deserve particular attention. An algorithm embedded in equipment for years may require hardware replacement rather than a software update. The NSA advises organizations to inventory cryptographic dependencies, assess risks, plan migration and specify CNSA 2.0 requirements in new purchases. Its recommended approach also calls for cryptographic agility: the ability to change algorithms without rebuilding an entire system.
+
+For organizations outside US National Security Systems, the statement is a useful planning signal, not a universal legal deadline. They should assess their own information, equipment lifetimes and applicable standards before setting priorities.
+
+### Why it matters
+
+A software service is often easier to update than a fleet of devices with embedded keys and signatures. Finding those dependencies early can reduce costly replacement later, even while the details of the new findings remain undisclosed.
+
+
+----- t-tech-t-decision-1-2026-12-01 (russia) — primary: https://huggingface.co/blog/t-tech/t-decision-1 -----
+
+Т-Технологии открыли пять моделей T-Decision-1 для задач выбора и маршрутизации
+
+Повод обнаружен в anti_agi и проверен по публикации разработчиков от 1 декабря. Модели размеров от 0,8 до 27 млрд параметров выбирают ответ из заданных вариантов и доступны на Hugging Face под Apache 2.0. Сравнения по точности основаны на тестах самой команды; на своём наборе задач результаты могут отличаться.
+T-Tech releases five T-Decision-1 models for classification and routing
+
+Spotted in anti_agi and checked against the developers' December 1 post. Models from 0.8B to 27B parameters select from supplied answers and are available on Hugging Face under Apache 2.0. Accuracy comparisons come from the team's own tests and may differ on other workloads.
+
+
+----- pt-swarm-ios-photos-cve-2026-113915 (security) — primary: https://ptswarm.com/blog/cve-2026-113915-racing-mediaanalysisd-to-exfiltrate-the-ios-photo-library/ -----
+
+PT SWARM описала способ обойти разрешение на доступ к фото iOS
+
+Повод обнаружен в antiinfosec; технический разбор исследователя опубликован 30 ноября. В нём показана гонка между проверкой разрешения и чтением файла системным процессом mediaanalysisd, позволяющая приложению получить изображения, включая скрытые. В статье нет подтверждения версии исправления, поэтому статус патча здесь не утверждается.
+PT SWARM details an iOS photo-permission bypass
+
+Spotted in antiinfosec; the researcher's technical write-up was published November 30. It demonstrates a race between permission checking and file access in mediaanalysisd that can expose photos, including hidden ones. The post does not establish a fixed version, so patch status is left open.
+
+
 ===== EDITION 10 — 2026-12-02 =====
 
 ## От редакции
