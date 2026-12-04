@@ -1,6 +1,666 @@
 {
-  "updated_at": "2026-12-03T18:11:16+00:00",
+  "updated_at": "2026-12-04T09:41:45+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "title": "Silicon Valley, is this your king?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "title": "Congress to Jensen: Seriously?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1050256/ro-khanna-is-calling-for-the-impeachment-of-commerce-secretary-howard-lutnick",
+      "title": "Ro Khanna is calling for the impeachment of Commerce Secretary Howard Lutnick.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050195/chromes-ai-powered-auto-browse-tool-is-now-more-affordable",
+      "title": "Chrome’s AI-powered “auto browse” tool is now more affordable.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/869731/google-gemini-ai-chrome-auto-browse",
+      "title": "earlier this year",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1050183/game-informer-has-officially-approached-gamestop-about-acquiring-the-game-informer-vault",
+      "title": "Game Informer has “officially approached” GameStop about acquiring the Game Informer Vault.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1050159/musk-admits-cybercab-sales-are-being-rushed-to-win-mkbhd-bet",
+      "title": "Musk admits Cybercab sales are being rushed to win MKBHD bet.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1050135/trump-signs-bipartisan-energy-infrastructure-bill-baaja",
+      "title": "Trump signed the bipartisan energy and infrastructure bill into law.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1049932/no-tesla-spacex-merger-talk-today-board-chair-says",
+      "title": "No Tesla-SpaceX merger talk today, board chair says.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1049921/watch-teslas-annual-shareholder-meeting-here",
+      "title": "the annual shareholder meeting",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1049836/keychron-f6-ultra-se-wireless-custom-mechanical-keypad-kaz-edition",
+      "title": "Keychron’s tiny wireless macro pad includes mechanical switches, a dial, and RGB lighting.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1049894/bill-gates-on-elon-musks-horrendous-lie-about-usaid-and-doge",
+      "title": "Bill Gates on Elon Musk’s “horrendous lie” about USAID and DOGE.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/949259/the-worlds-first-trillionaire-is-a-killer",
+      "title": "the suffering caused by Elon Musk’s DOGE operation",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1049874/tesla-discriminated-against-black-workers-judge-rules",
+      "title": "Tesla discriminated against Black workers, judge rules.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1049830/dinner-bell-marathon-bungie-update",
+      "title": "I love and hate that ‘dinner bells’ are now a concept in gaming.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/940214/marathon-bungie-season-two-turnaround-destiny-changes",
+      "title": "as long as Nick did",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1049734/skydance-is-reportedly-getting-ready-for-massive-job-cuts",
+      "title": "Skydance is reportedly getting ready for “massive” job cuts.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1005480/paramount-warner-bros-discovey-merger-closed",
+      "title": "closing its acquisition of Warner Bros",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1049745/google-photos-gets-a-game",
+      "title": "Google Photos gets a game.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo",
+      "title": "Starlink says it has cleared security requirements for India launch",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c8752xwerwryo",
+      "title": "Gift card fraud victim calls for sales law change",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c50md80ywyjko",
+      "title": "The high-tech city straining for a mobile signal",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2jpee742o",
+      "title": "MP launches petition for better phone signal",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+      "title": "Why people see totally different social media comments",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3422gwe4o",
+      "title": "Man jailed over £1m violent crypto robbery",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49818-sber-vernul-beskontaktnuyu-oplatu-na-apple-watch-v-rossii-kak-nastroit",
+      "title": "«Сбер» вернул бесконтактную оплату на Apple Watch в России — как настроить?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49847-sber-vypustil-prilozhenie-dlya-perevoda-russkogo-zhestovogo-yazyka-s-pomosch-yu-ii",
+      "title": "«Сбер» выпустил приложение для перевода русского жестового языка с помощью ИИ",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49846-2gis-zapustil-kartu-shtrafov-poskazki-s-mestami-na-dorogah-gde-voditelya-uzhe-shtrafovali",
+      "title": "«2ГИС» запустил «Карту штрафов»: подсказки с местами на дорогах, где водителя уже штрафовали",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49845-insayd-obnovlennyy-privacy-display-2-0-mozhet-poluchit-tol-ko-galaxy-s27-ultra-ne-s27-pro",
+      "title": "Инсайд: обновлённый Privacy Display 2.0 может стать эксклюзивом Galaxy S27 Ultra",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49844-adhoc-studio-anonsirovala-prodolzhenie-dispatch",
+      "title": "AdHoc Studio анонсировала продолжение Dispatch",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49843-sony-otkryla-predzakazy-na-vosstanovlennye-ps5-po-cene-ot-499-dollarov",
+      "title": "Sony открыла предзаказы на восстановленные PS5 — по цене от 499 долларов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49842-ilon-mask-priznal-chto-s-vypuskom-cybercab-potoropilis-chtoby-vyigrat-spor-s-mkbhd",
+      "title": "Илон Маск признал, что с выпуском Cybercab поторопились, чтобы выиграть спор с MKBHD",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49841-remastery-alien-trilogy-i-thief-the-talos-principle-3-i-divinity-chto-pokazali-na-pc-gaming-show",
+      "title": "Ремастеры Alien Trilogy и Thief, The Talos Principle 3 и Divinity — что показали на PC Gaming Show?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49840-smi-skydance-planiruet-uvolit-do-8000-sotrudnikov-eto-50-shtata-warner-bros",
+      "title": "СМИ: Skydance планирует уволить до 8000 сотрудников — это 50% штата Warner Bros.",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1721",
+      "title": "Четвероногий робот научился исследовать ледники 🥶 Четвероногий робот PUDU D5 отправился в научную экспедицию на китайский ледник. На высоте 3860 метров он бодро преодолевал скользкий лёд, камни и ледниковые морены. Робот доставлял учёным инструменты, расходники и контейнеры с образцами льда. А ещё забирался в ледяные пещеры и снимал их изнутри на в",
+      "published": "2026-12-04T09:36:12+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "published": "2026-12-04T08:50:43+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13068",
+      "title": "Доброе утро! ❤️ 1️⃣ Минцифры планирует впервые за 12 лет повысить плату за использование радиочастот. С 2027 года ставка за каждый мегагерц спектра постепенно вырастет с текущих 264 000 до 700 313 рублей к 2031 году. Так, за пять лет она увеличится в 2,7 раза. Также ведомство предлагает ввести скидки для операторов, использующих российские базовые ",
+      "published": "2026-12-04T08:42:42+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2370",
+      "title": "Ну теперь-то ИИ-пузырь точно сдувается Американская Cognition привлекла более $3 млрд при оценке $78 млрд . Ещё в мае компанию оценивали в $26 млрд. Очень убедительное охлаждение рынка. Cognition разрабатывает Devin , кодинг-агента: ему поручают задачу по проекту, он разбирается в коде, вносит изменения и запускает тесты. В прошлом году компания ещ",
+      "published": "2026-12-04T08:13:02+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10658",
+      "title": "Утро начинаем с китайских моделей : Alibaba выложила веса Qwen4-35B-A3B, которую можно запустить на одной видеокарте! Модель получила 35 млрд основных параметров, из которых около 3 млрд активных, контекст в 1 млн токенов и поддержку изображений и видео. Упор сделали на экономию токенов, работу ИИ-агентов, программирование, создание сайтов, 3D-моде",
+      "published": "2026-12-04T06:58:07+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "published": "2026-12-04T00:38:56+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "published": "2026-12-04T00:35:52+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "published": "2026-12-04T00:14:12+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "published": "2026-12-03T22:46:02+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "published": "2026-12-03T22:22:38+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "published": "2026-12-03T22:10:01+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "published": "2026-12-03T21:58:21+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "published": "2026-12-03T21:43:28+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10657",
+      "title": "В сети создали альтернативу Blender на Rust весом всего 1,7 МБ — 3D-движок Forma. Инструмент заточен специально под создание 3D-моделей ИИ-агентами. Судя по бенчам автора, он справляется с построением и экспортом моделей в 77 раз быстрее Blender в headless-режиме, потребляет до 36 раз меньше оперативки и сокращает расход выходных токенов до 15 раз.",
+      "published": "2026-12-03T21:05:32+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "published": "2026-12-03T19:59:55+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10656",
+      "title": "Капчу для защиты от роботов теперь официально разрешают проходить… роботам 🗿 Такая фича появилась в Dots от OpenAI. @xor_journal",
+      "published": "2026-12-03T19:54:51+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "published": "2026-12-03T19:52:11+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "published": "2026-12-03T19:10:41+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "published": "2026-12-03T19:02:41+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/tech-ceos-buffoons-in-trouble",
+      "title": "Tech Companies Say Their CEOs Are Irreplaceable Geniuses Until They Get in Trouble, When the Story Shifts That They’re Buffoons Who Know Nothing",
+      "published": "2026-12-03T19:02:24-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13067",
+      "title": "Любит, не любит: Китай пытается предотвратить привязанность людей к роботам Люди привязываются почти к чему угодно: дают имена комнатным растениям, умиляются роверам «Яндекса» и флиртуют с голосовыми помощниками. В 2018 году 35-летний японец Акихико Кондо вообще женился на голограмме виртуальной певицы Хацуне Мику. А в последние годы люди все чаще ",
+      "published": "2026-12-03T18:15:17+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
       "title": "2026 showed that Windows cannot be Xbox",
@@ -392,56 +1052,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols",
-      "title": "NSA Says AI Labs Have Broken Major Encryption Protocols, Tells Everyone to Drop Compromised Systems",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/flock-safety-massive-layoffs-public-backlash-spy-cameras",
-      "title": "Flock Safety Hits Staff With Massive Layoffs After Public Turns Against Its Spy Cameras",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/elon-musk-npcs-dialogue-tree-interview",
-      "title": "Elon Musk Says Common People Are Just NPCs With Limited Dialogue Trees",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-testimony-going-badly",
-      "title": "Jensen Huang’s Testimony Is Going Incredibly Badly",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/bitcoin-crashes-nsa-sparks-fears-crypto",
-      "title": "Bitcoin Crashes as NSA Sparks Fears of Crypto Apocalypse",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
       "title": "What is the threat to online security and how worried should we be?",
       "published": null,
@@ -562,6 +1172,16 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "published": "2026-12-03T18:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13066",
       "title": "Дата-центры уплывают от избирателей На ноябрьских выборах в США состоялось 41 местное голосование, касавшееся строительства дата-центров, и в 40 случаях жители выступили за ограничения или вовсе отвергли стройку. Илон Маск в ту же ночь написал, что идея размещать дата-центры в космосе стала выглядеть гораздо привлекательнее. Американский стартап Pa",
       "published": "2026-12-03T17:45:21+00:00",
@@ -602,6 +1222,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/lawmakers-frustrated-nvidia-chief-plays-dumb",
+      "title": "Congress Clearly Frustrated as Embattled Nvidia Chief Plays Dumb",
+      "published": "2026-12-03T16:54:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13065",
       "title": "Детектив за $16 В августе лондонской журналистке Анне Вулф написывал незнакомец, присылая ей подробности ее жизни, которыми она никогда ни с кем не делилась. Избавилась она от него, как рассказал WIRED, написав ему с одноразового номера и назвав его ФИО. Как утверждают исследователи, проделать такой трюк может даже ламер. Знают они это, так как сам",
       "published": "2026-12-03T16:45:22+00:00",
@@ -629,6 +1259,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/cloudflare-vagueposting-end-of-internet",
+      "title": "The CEO of Cloudflare Is “Vagueposting About the End of the Internet,” Saying He’s Been Briefed on Something Terrifying",
+      "published": "2026-12-03T16:25:52-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
       "attribution": ""
     },
     {
@@ -672,6 +1312,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/ai-agents-black-friday",
+      "title": "AI Is Supposed to be the Future of Shopping, But Basically No One Used AI Agents to Nab Deals on Black Friday, the Busiest Shopping Event of the Year",
+      "published": "2026-12-03T15:19:01-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
       "title": "Dew’s new web browser is an Arc alternative with AI agents",
       "published": "2026-12-03T15:17:42+00:00",
@@ -700,6 +1350,16 @@
       "tier": "main",
       "first_seen": "2026-12-03T18:11:16+00:00",
       "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://futurism.com/future-society/jensen-huang-employee-relationship-on-leave",
+      "title": "You Know Jensen Huang’s Employee Who He Had an Inappropriate Relationship With? She’s Been Put on Leave by Nvidia While Huang Was Reinstated",
+      "published": "2026-12-03T14:34:07-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
     },
     {
       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
@@ -732,6 +1392,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/meta-shift-unlabeled-ai-content",
+      "title": "Meta Signals Major Shift Against the Unlabeled AI-Generated Content That’s Been Choking Its Platforms",
+      "published": "2026-12-03T13:42:36-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one",
       "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
       "published": "2026-12-03T13:00:00+00:00",
@@ -748,6 +1418,16 @@
       "source_id": "antiinfosec",
       "source_name": "antiinfosec",
       "tier": "russia",
+      "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-testimony-going-badly",
+      "title": "Jensen Huang’s Testimony Is Going Incredibly Badly",
+      "published": "2026-12-03T12:46:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-03T18:11:16+00:00",
       "attribution": ""
     },
@@ -770,6 +1450,16 @@
       "tier": "main",
       "first_seen": "2026-12-03T18:11:16+00:00",
       "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://futurism.com/future-society/bitcoin-crashes-nsa-sparks-fears-crypto",
+      "title": "Bitcoin Crashes as NSA Sparks Fears of Crypto Apocalypse",
+      "published": "2026-12-03T11:18:28-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
     },
     {
       "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95",
@@ -797,6 +1487,16 @@
       "published": "2026-12-03T10:45:06+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols",
+      "title": "NSA Says AI Labs Have Broken Major Encryption Protocols, Tells Everyone to Drop Compromised Systems",
+      "published": "2026-12-03T10:22:10-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-03T18:11:16+00:00",
       "attribution": ""
@@ -1352,6 +2052,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/flock-safety-massive-layoffs-public-backlash-spy-cameras",
+      "title": "Flock Safety Hits Staff With Massive Layoffs After Public Turns Against Its Spy Cameras",
+      "published": "2026-12-03T09:12:11-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13060",
       "title": "Доброе утро! ❤️ 1️⃣ До конца года «Сбер» планирует открыть для предпринимателей социальную сеть «Связи» на базе «Сбербизнеса». Она позволит компаниям искать деловых партнеров, общаться и продвигать товары и услуги. Проект около года тестировали в закрытом режиме, доступ получили примерно 300 000 юрлиц. 2️⃣ Экспертная группа, участвующая в подготовк",
       "published": "2026-12-03T08:50:19+00:00",
@@ -1370,6 +2080,16 @@
       "tier": "main",
       "first_seen": "2026-12-03T09:21:27+00:00",
       "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://futurism.com/future-society/elon-musk-npcs-dialogue-tree-interview",
+      "title": "Elon Musk Says Common People Are Just NPCs With Limited Dialogue Trees",
+      "published": "2026-12-03T08:46:58-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
     },
     {
       "url": "https://t.me/antidigital/13059",
@@ -1429,6 +2149,36 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "published": "2026-12-03T02:10:36+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "published": "2026-12-03T01:44:59+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
       "attribution": ""
     },
     {
@@ -2762,38 +3512,8 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund",
-      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "published": "2026-12-02T07:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-02T13:58:29+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
       "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-      "published": "2026-12-02",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T09:21:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "published": "2026-12-02",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T09:21:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
       "published": "2026-12-02",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
@@ -3568,16 +4288,6 @@
       "source_id": "rozetked",
       "source_name": "Rozetked",
       "tier": "backup",
-      "first_seen": "2026-12-01T19:19:49+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "published": "2026-12-01T18:59:25+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-01T19:19:49+00:00",
       "attribution": ""
     },
@@ -4552,6 +5262,16 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund",
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "published": "2026-12-01",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-02T13:58:29+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
       "title": "AI data startup Eon raises $250M at $7B valuation",
       "published": "2026-12-01",
@@ -4559,6 +5279,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-02T13:58:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "published": "2026-12-01",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-01T19:19:49+00:00",
       "attribution": ""
     },
     {
@@ -43798,23 +44528,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 62,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "found": 66,
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 62,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "found": 69,
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "futurism",
@@ -43822,15 +44552,15 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "found": 21,
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "addmeto",
@@ -43838,7 +44568,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "xor_journal",
@@ -43846,7 +44576,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "alfa_trends",
@@ -43854,7 +44584,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "antiinfosec",
@@ -43862,7 +44592,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "antidigital",
@@ -43870,7 +44600,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "anti_agi",
@@ -43878,7 +44608,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -43886,7 +44616,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -43894,22 +44624,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "checked_at": "2026-12-04T09:41:45+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-03T18:11:16+00:00"
+      "found": 14,
+      "checked_at": "2026-12-04T09:41:45+00:00"
     }
   ]
 }
