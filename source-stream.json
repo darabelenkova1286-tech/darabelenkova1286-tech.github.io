@@ -1,6 +1,256 @@
 {
-  "updated_at": "2026-12-04T19:05:23+00:00",
+  "updated_at": "2026-12-05T01:48:37+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/entertainment/1050906/beyond-the-spiderverse-prowler-miles-g-morales",
+      "title": "There you are, Miles.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/911521/spider-man-beyond-the-spider-verse-is-still-coming-next-summer",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/975297/spider-man-brand-new-day-marvel-sony-xmen-doomsday",
+      "title": "Spider-Man: Brand New Day",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050897/the-transcript-of-jensen-huangs-house-hearing-has-been-released",
+      "title": "The transcript of Jensen Huang’s House hearing has been released.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050859/microsofts-ai-app-creation-copilot-tool-is-available-to-more-testers",
+      "title": "Microsoft’s AI app-creation tool in Copilot is now available for Windows Insiders.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1000532/microsoft-copilot-super-app-chat-coding-autopilot",
+      "title": "Copilot Code",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050826/nvidia-delayed-filing-its-quarterly-10-q-report",
+      "title": "Nvidia delayed filing its quarterly 10-Q report.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "title": "Drugs aren’t good for everyone",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports",
+      "title": "China-linked hackers may have used AI to attack FBI and CIA, NYT reports.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050688/android-18s-first-beta-is-starting-to-drop",
+      "title": "Android 18’s first beta is starting to drop.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1050631/valnet-is-rolling-out-an-ai-editorial-system-to-its-gamerant-video-game-site-and-writers-must-perform-for-extra-pay",
+      "title": "Valnet is rolling out an AI editorial system to its GameRant video game site — and writers must “perform” for extra pay.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050639/amazon-ban-ai-toys-but-not-eiliko-after-verge-expose",
+      "title": "Amazon may have cracked down on some AI toys — but it’s still selling the one from our exposé.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1010727/eiliko-robot-hack-energize-lab",
+      "title": "could spy on and mislead",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1015824/eiliko-energize-lab-statement-on-robot-hack-breach",
+      "title": "claimed it had fixed things when it hadn’t",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo",
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49864-pervyy-tizer-mul-tfil-ma-chelovek-pauk-za-predelami-vselennoy",
+      "title": "Первый тизер мультфильма «Человек-паук: За пределами Вселенной»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "published": "2026-12-04T22:22:13+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "published": "2026-12-04T22:07:35+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10663",
+      "title": "ИИ может раскопать ваши измены, найти домашний адрес и собрать досье дешевле частного детектива 😨 Исследователи создали агента, который собирает сведения о человеке из доступных онлайн-источников, включая сервисы поиска по старым утечкам. Затем 89 участников прочитали, что нейронка накопала о них самих. А накопала она достаточно. Так, агент обнаруж",
+      "published": "2026-12-04T21:20:51+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "published": "2026-12-04T21:02:42+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "published": "2026-12-04T20:51:06+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
       "title": "The Kindle is finally a great gadget",
@@ -312,56 +562,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/future-society/explosion-reported-russian-nuclear-weapons-facility",
-      "title": "Explosion Reported at Russian Nuclear Weapons Facility",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-04T19:05:23+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/bernie-sanders-stop-ai-data-centers-recession",
-      "title": "Bernie Sanders Says He Wants to Stop AI Data Centers, Even If It Causes a Brutal Recession",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-04T19:05:23+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/nvidia-stock-slaughtered-jensen-huang-disastrous-testimony",
-      "title": "Nvidia Stock Slaughtered After Jensen Huang’s Disastrous Testimony",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-04T19:05:23+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
-      "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance While Alleged Spy Affair Was Unfolding",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-04T19:05:23+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/california-lawsuit-kalshi-prediction-market-gambling",
-      "title": "California Sues Kalshi for Running an Illegal Gambling Operation",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-04T19:05:23+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "published": null,
@@ -562,6 +762,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/openai-revenue-desperate-growth",
+      "title": "OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth",
+      "published": "2026-12-04T15:49:32-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antiinfosec/327",
       "title": "Российской промышленности приготовиться В CODESYS Control, программной основе промышленных контроллеров (ПЛК) десятков производителей, нашли критическую уязвимость CVE-2026-127148 (CVSS 9.8). Злоумышленник может выполнить код на контроллере без пароля и без каких-либо действий пользователя. Единственное условие — сетевой доступ к «онлайн-сервисам» ",
       "published": "2026-12-04T15:32:27+00:00",
@@ -579,6 +789,16 @@
       "source_name": "antidigital",
       "tier": "russia",
       "first_seen": "2026-12-04T19:05:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
+      "title": "You Know the Fearsome AI Hacker That’s Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
+      "published": "2026-12-04T14:38:04-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
       "attribution": ""
     },
     {
@@ -662,6 +882,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
+      "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance While Alleged Spy Affair Was Unfolding",
+      "published": "2026-12-04T13:35:14-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T19:05:23+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13071",
       "title": "Сбер вернул оплату на Apple Watch После почти пяти лет отсутствия привычной многим возможности платить часами, Сбер вернул её через сервис «Вжух», который использует Bluetooth вместо NFC. Пока функция доступна только для карт самого банка, хотя на смартфонах технологию уже используют и некоторые банки-партнёры. Чтобы заплатить, нужно открыть прилож",
       "published": "2026-12-04T13:08:16+00:00",
@@ -682,6 +912,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/california-lawsuit-kalshi-prediction-market-gambling",
+      "title": "California Sues Kalshi for Running an Illegal Gambling Operation",
+      "published": "2026-12-04T12:48:46-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T19:05:23+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1722",
       "title": "Google запустила ИИ-платформу для вайб-кодинга игр 🎮 Google Labs представила Pillowfort — платформу на базе Gemini 4, которая генерирует игровой код и графику по текстовым запросам, рисункам и готовым ассетам. Дорабатывать игру тоже можно с помощью ИИ: достаточно выделить объект, оставить комментарий и описать, что нужно изменить . Всё это — прямо ",
       "published": "2026-12-04T12:38:25+00:00",
@@ -692,12 +932,32 @@
       "attribution": "Новости из ТГ Альфы"
     },
     {
+      "url": "https://futurism.com/future-society/explosion-reported-russian-nuclear-weapons-facility",
+      "title": "Explosion Reported at Russian Nuclear Weapons Facility",
+      "published": "2026-12-04T12:17:09-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-04T19:05:23+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13070",
       "title": "Мы оглядываясь, видим лишь руины... Прекрасное откопали коллеги из @antiecom . Пока тут сооснователь CloudFlare Мэтью Принс пугает рынок искусственным интеллектом, который скоро взломает всю криптографию в интернете, основательница Finn Flare Ксения Рясова открывает для себя «дешевого раба» — ИИ-агента которого можно запустить в бухгалтерскую систе",
       "published": "2026-12-04T11:56:41+00:00",
       "source_id": "antidigital",
       "source_name": "antidigital",
       "tier": "russia",
+      "first_seen": "2026-12-04T19:05:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/bernie-sanders-stop-ai-data-centers-recession",
+      "title": "Bernie Sanders Says He Wants to Stop AI Data Centers, Even If It Causes a Brutal Recession",
+      "published": "2026-12-04T11:40:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-04T19:05:23+00:00",
       "attribution": ""
     },
@@ -718,6 +978,16 @@
       "source_id": "antidigital",
       "source_name": "antidigital",
       "tier": "russia",
+      "first_seen": "2026-12-04T19:05:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/nvidia-stock-slaughtered-jensen-huang-disastrous-testimony",
+      "title": "Nvidia Stock Slaughtered After Jensen Huang’s Disastrous Testimony",
+      "published": "2026-12-04T10:44:48-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-04T19:05:23+00:00",
       "attribution": ""
     },
@@ -1289,6 +1559,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "published": "2026-12-04",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "published": "2026-12-04",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
       "attribution": ""
     },
     {
@@ -2952,16 +3242,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities",
-      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-      "published": "2026-12-02T21:41:32+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T09:21:27+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10651",
       "title": "Ор, айтишники платят ТЫСЯЧИ долларов, чтобы научиться разговаривать с девушками 😂 В Кремниевой долине набирают популярность коучи по знакомствам. Они водят айтишников по ТЦ, учат начинать разговор с незнакомцами и даже выдают домашние задания. Расценки на это крышесносные: от $1000 за тренировочное свидание с разбором ошибок и до $150 000 за индиви",
       "published": "2026-12-02T21:06:44+00:00",
@@ -2972,29 +3252,9 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin",
-      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-      "published": "2026-12-02T20:53:33+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T09:21:27+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "published": "2026-12-02T20:46:53+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T09:21:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff",
-      "title": "Flock to lay off 28% of its staff",
-      "published": "2026-12-02T19:39:10+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3015,16 +3275,6 @@
       "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight",
       "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
       "published": "2026-12-02T19:10:51+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T09:21:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "published": "2026-12-02T19:08:06+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -4249,6 +4499,46 @@
       "source_name": "antidigital",
       "tier": "russia",
       "first_seen": "2026-12-02T13:58:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff",
+      "title": "Flock to lay off 28% of its staff",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T09:21:27+00:00",
       "attribution": ""
     },
     {
@@ -45289,22 +45579,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 60,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 71,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "found": 76,
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "futurism",
@@ -45312,7 +45602,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 57,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "bbc",
@@ -45320,7 +45610,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "addmeto",
@@ -45328,7 +45618,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "xor_journal",
@@ -45336,7 +45626,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "alfa_trends",
@@ -45344,7 +45634,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "antiinfosec",
@@ -45352,7 +45642,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "antidigital",
@@ -45360,7 +45650,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "anti_agi",
@@ -45368,7 +45658,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -45376,7 +45666,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -45384,22 +45674,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "checked_at": "2026-12-05T01:48:37+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-04T19:05:23+00:00"
+      "found": 14,
+      "checked_at": "2026-12-05T01:48:37+00:00"
     }
   ]
 }
