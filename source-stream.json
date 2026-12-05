@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-05T01:48:37+00:00",
+  "updated_at": "2026-12-05T10:44:17+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro",
+      "title": "'I drove 4,000 miles to every club that signed me in football game'",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49867-youtube-perestanet-vyplachivat-avtoram-ii-muzyki-den-gi-s-platnyh-podpisok-pol-zovateley",
+      "title": "YouTube перестанет выплачивать авторам ИИ-музыки деньги с платных подписок пользователей",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49866-google-vypustila-android-18-beta-1-dlya-razrabotchikov-chto-novogo",
+      "title": "Google выпустила Android 18 Beta 1 для разработчиков — что нового?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13083",
+      "title": "Освоение космоса сверху вниз На фоне громких проектов по освоению Луны и Марса в космической индустрии постепенно набирает обороты менее заметное, но прикладное направление — освоение сверхнизкой околоземной орбиты (VLEO) на высоте от 100 до 400 километров. Долгое время этот эшелон считался сложным для продолжительных миссий: даже на такой высоте р",
+      "published": "2026-12-05T09:06:01+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1723",
+      "title": "ИИ против фестиваля игр, победа в Макао и почти шпионское устройство на зубе — в регулярной подборке новостей 🧘 Напоминаем о самых интересных технологичных событиях за неделю. 🔴 Google запустила ИИ-платформу для вайб-кодинга игр . Pillowfort генерирует игровую графику и код по текстовым запросам. 🔴 Valve отменила игровой фестиваль из-за искусственн",
+      "published": "2026-12-05T08:47:37+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10668",
+      "title": "Давно надо было 😁 @xor_journal",
+      "published": "2026-12-05T08:00:05+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10667",
+      "title": "Сражаемся в снежном Гик-батле и закидываем друзей снежками с помощью ФОРМУЛ ❄️ С 1 по 30 декабря Phystech.Genesis и Сбер зовут на снежную битву, где точность броска зависит от математики. Задаём траекторию формулой, огибаем ёлки, сани и другие препятствия и попадаем в соперника. Можно играть в общем мире или собрать друзей в закрытом лобби. Внутри ",
+      "published": "2026-12-05T07:25:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10664",
+      "title": "Слоп-дизайн ВСЁ: бывший разраб Anthropic бахнул Juice-1 — модель, обученную работать как профессиональный дизайнер 😱 Внутри 27 млрд параметров и дотошный упор на визуальный вкус. Так, Juice обошла Claude Opus 5.5, GPT-6.2 Astra и Gemini 4 Carbon в бенче на отсутствие слопа при создании сайтов: 92% против 67% у ближайшего конкурента. Раздаем стиля 😎",
+      "published": "2026-12-05T05:40:58+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/entertainment/1050906/beyond-the-spiderverse-prowler-miles-g-morales",
       "title": "There you are, Miles.",
@@ -45578,8 +45668,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 60,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "found": 57,
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "theverge",
@@ -45587,14 +45677,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 76,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "futurism",
@@ -45602,7 +45692,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 57,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "bbc",
@@ -45610,7 +45700,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "addmeto",
@@ -45618,15 +45708,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "found": 15,
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "alfa_trends",
@@ -45634,7 +45724,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "antiinfosec",
@@ -45642,7 +45732,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "antidigital",
@@ -45650,7 +45740,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "anti_agi",
@@ -45658,7 +45748,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -45666,7 +45756,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -45674,22 +45764,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "checked_at": "2026-12-05T10:44:17+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 14,
-      "checked_at": "2026-12-05T01:48:37+00:00"
+      "found": 15,
+      "checked_at": "2026-12-05T10:44:17+00:00"
     }
   ]
 }
