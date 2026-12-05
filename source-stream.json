@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-12-05T10:44:17+00:00",
+  "updated_at": "2026-12-05T19:16:03+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "title": "A great new app for saving almost anything",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "title": "Solitaire is having a moment",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/category/neuroscience-brain",
+      "title": "Neuroscience and Brain",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/reviews/49865-izuchaem-huawei-pura-x-view-udobno-li-pol-zovat-sya-nastol-ko-shirokim-smartfonom",
+      "title": "Изучаем Huawei Pura X View: удобно ли пользоваться настолько широким смартфоном",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49869-google-predstavila-pillowfort-ii-platformu-dlya-bystrogo-sozdaniya-igr",
+      "title": "Google представила Pillowfort — ИИ-платформу для быстрого создания игр",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49871-smi-netflix-rabotaet-nad-serialom-prikvelom-fil-ma-300-spartancev",
+      "title": "СМИ: Netflix работает над сериалом-приквелом фильма «300 спартанцев»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49870-tizer-scena-animacionnoy-adaptacii-zaychika",
+      "title": "Тизер-сцена анимационной адаптации «Зайчика»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "published": "2026-12-05T18:51:03+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "published": "2026-12-05T17:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "title": "Jensen Huang does not recall",
+      "published": "2026-12-05T16:45:11+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "published": "2026-12-05T16:15:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/mole-people-nyc",
+      "title": "Mole People in New York City Sewers Are Reportedly Searching for Precious Metal",
+      "published": "2026-12-05T13:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/lawyer-judge-ai-answers-phone-court",
+      "title": "Lawyer Caught Reading AI Answers Off His Phone Right in the Court Room",
+      "published": "2026-12-05T12:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
+      "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI",
+      "published": "2026-12-05T11:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/health-medicine/health-advice-influencers-bad",
+      "title": "Health Advice from Influencers Is So, So Bad",
+      "published": "2026-12-05T10:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -42,6 +222,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/health-medicine/weed-heals-brain",
+      "title": "Scientists Puzzled to Find Evidence That Weed Smokers Are Significantly More Mentally Sharp",
+      "published": "2026-12-05T09:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13083",
       "title": "Освоение космоса сверху вниз На фоне громких проектов по освоению Луны и Марса в космической индустрии постепенно набирает обороты менее заметное, но прикладное направление — освоение сверхнизкой околоземной орбиты (VLEO) на высоте от 100 до 400 километров. Долгое время этот эшелон считался сложным для продолжительных миссий: даже на такой высоте р",
       "published": "2026-12-05T09:06:01+00:00",
@@ -49,6 +239,16 @@
       "source_name": "antidigital",
       "tier": "russia",
       "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/local-americans-beg-iran-to-blow-up-the-data-centers-in-their-neighborhoods",
+      "title": "Local Americans Beg Iran to Blow Up the Data Centers in Their Neighborhoods",
+      "published": "2026-12-05T08:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
       "attribution": ""
     },
     {
@@ -72,6 +272,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/science-energy/donald-trump-solar-energy-record-infrastructure-installation",
+      "title": "Not Even Trump Can Stop the Tidal Wave of Solar Energy",
+      "published": "2026-12-05T07:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10667",
       "title": "Сражаемся в снежном Гик-батле и закидываем друзей снежками с помощью ФОРМУЛ ❄️ С 1 по 30 декабря Phystech.Genesis и Сбер зовут на снежную битву, где точность броска зависит от математики. Задаём траекторию формулой, огибаем ёлки, сани и другие препятствия и попадаем в соперника. Можно играть в общем мире или собрать друзей в закрытом лобби. Внутри ",
       "published": "2026-12-05T07:25:02+00:00",
@@ -79,6 +289,26 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-05T10:44:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/scientists-detect-radioactive-material-under-surface-moon",
+      "title": "Scientists Detect Cache of Radioactive Material Under Surface of Moon",
+      "published": "2026-12-05T06:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/data-ai-job-loss-automation-goldman-sachs",
+      "title": "Employment Data Now Showing Signs of AI Taking Human Jobs, Goldman Sachs Says",
+      "published": "2026-12-05T05:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
       "attribution": ""
     },
     {
@@ -289,6 +519,16 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "published": "2026-12-05",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T19:16:03+00:00",
       "attribution": ""
     },
     {
@@ -1772,16 +2012,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain",
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "published": "2026-12-03T19:02:41+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://futurism.com/future-society/tech-ceos-buffoons-in-trouble",
       "title": "Tech Companies Say Their CEOs Are Irreplaceable Geniuses Until They Get in Trouble, When the Story Shifts That They’re Buffoons Who Know Nothing",
       "published": "2026-12-03T19:02:24-05:00",
@@ -2312,16 +2542,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "published": "2026-12-03T18:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13066",
       "title": "Дата-центры уплывают от избирателей На ноябрьских выборах в США состоялось 41 местное голосование, касавшееся строительства дата-центров, и в 40 случаях жители выступили за ограничения или вовсе отвергли стройку. Илон Маск в ту же ночь написал, что идея размещать дата-центры в космосе стала выглядеть гораздо привлекательнее. Американский стартап Pa",
       "published": "2026-12-03T17:45:21+00:00",
@@ -2385,16 +2605,6 @@
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
       "published": "2026-12-03T16:40:08+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "published": "2026-12-03T16:27:49+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2505,16 +2715,6 @@
       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "published": "2026-12-03T14:20:33+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-03T18:11:16+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck",
-      "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
-      "published": "2026-12-03T14:09:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3312,6 +3512,26 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
       "title": "Inference startup Baseten raises $3B at $30B valuation",
       "published": "2026-12-03",
@@ -3319,6 +3539,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T18:11:16+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck",
+      "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-03T18:11:16+00:00",
       "attribution": ""
     },
     {
@@ -45668,31 +45908,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 57,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "found": 51,
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 76,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "found": 75,
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 57,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "found": 59,
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "bbc",
@@ -45700,7 +45940,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "addmeto",
@@ -45708,7 +45948,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "xor_journal",
@@ -45716,7 +45956,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "alfa_trends",
@@ -45724,7 +45964,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "antiinfosec",
@@ -45732,7 +45972,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "antidigital",
@@ -45740,7 +45980,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "anti_agi",
@@ -45748,7 +45988,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -45756,7 +45996,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -45764,22 +46004,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "checked_at": "2026-12-05T19:16:03+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-05T10:44:17+00:00"
+      "found": 12,
+      "checked_at": "2026-12-05T19:16:03+00:00"
     }
   ]
 }
