@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-05T19:16:03+00:00",
+  "updated_at": "2026-12-06T01:01:25+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/column/1006902/optimizer-bpc-157-gray-market-real-world-usage",
+      "title": "The scariest thing about gray-market peptides is how little we know",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10669",
+      "title": "Сделай меня миллионером и никаких ошибок — исследователи создали бенчмарк, в котором нейронки запускают свой бизнес. Результаты так себе. Andon Labs поручила Claude Fable 5.2, GPT-6.2 Astra и Gemini 4 Neon открыть по пять проектов. На каждый дали $1000 и 77 часов: придумать продукт, собрать сайт, запустить рекламу и продать это реальным людям в инт",
+      "published": "2026-12-05T21:02:04+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "published": "2026-12-05T20:22:40+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
       "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
@@ -139,6 +249,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-05T19:16:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/ai-video-society-apart",
+      "title": "This Specific AI Video Is Tearing Society Apart",
+      "published": "2026-12-05T14:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-06T01:01:25+00:00",
       "attribution": ""
     },
     {
@@ -1932,36 +2052,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "published": "2026-12-03T22:10:01+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will",
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "published": "2026-12-03T21:58:21+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "published": "2026-12-03T21:43:28+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10657",
       "title": "В сети создали альтернативу Blender на Rust весом всего 1,7 МБ — 3D-движок Forma. Инструмент заточен специально под создание 3D-моделей ИИ-агентами. Судя по бенчам автора, он справляется с построением и экспортом моделей в 77 раз быстрее Blender в headless-режиме, потребляет до 36 раз меньше оперативки и сокращает расход выходных токенов до 15 раз.",
       "published": "2026-12-03T21:05:32+00:00",
@@ -1995,16 +2085,6 @@
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
       "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
       "published": "2026-12-03T19:52:11+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7",
-      "title": "YouTube TV’s base plan price is increasing by $7",
-      "published": "2026-12-03T19:10:41+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3509,6 +3589,46 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-03T09:21:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
       "attribution": ""
     },
     {
@@ -45908,23 +46028,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 51,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "found": 46,
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 75,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "found": 73,
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "futurism",
@@ -45932,7 +46052,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "bbc",
@@ -45940,7 +46060,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "addmeto",
@@ -45948,15 +46068,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 15,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "found": 16,
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "alfa_trends",
@@ -45964,7 +46084,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "antiinfosec",
@@ -45972,7 +46092,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "antidigital",
@@ -45980,7 +46100,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "anti_agi",
@@ -45988,7 +46108,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -45996,7 +46116,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -46004,14 +46124,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     },
     {
       "id": "rozetked",
@@ -46019,7 +46139,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-05T19:16:03+00:00"
+      "checked_at": "2026-12-06T01:01:25+00:00"
     }
   ]
 }
