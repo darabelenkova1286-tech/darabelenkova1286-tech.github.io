@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-06T01:01:25+00:00",
+  "updated_at": "2026-12-06T08:53:07+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o",
+      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-06T08:53:07+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49872-treyler-seriala-vought-rising-prikvela-pacanov",
+      "title": "Трейлер сериала Vought Rising, приквела «Пацанов»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-06T08:53:07+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10670",
+      "title": "Кратко о новостях недели 🥲 @xor_journal",
+      "published": "2026-12-06T08:21:18+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-06T08:53:07+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/column/1006902/optimizer-bpc-157-gray-market-real-world-usage",
       "title": "The scariest thing about gray-market peptides is how little we know",
@@ -1982,16 +2012,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "published": "2026-12-04T00:38:56+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-04T09:41:45+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "published": "2026-12-04T00:35:52+00:00",
@@ -3592,6 +3612,16 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "published": "2026-12-03",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x",
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "published": "2026-12-03",
@@ -4712,16 +4742,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "published": "2026-12-02T13:01:50+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-02T13:58:29+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://futurism.com/artificial-intelligence/politicians-ban-companies-ai-work-email-training",
       "title": "Politicians Scrambling to Ban Companies From Training AI on Your Work Emails",
       "published": "2026-12-02T13:01:47-05:00",
@@ -5019,6 +5039,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-02T16:08:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "published": "2026-12-02",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-02T13:58:29+00:00",
       "attribution": ""
     },
     {
@@ -46028,8 +46058,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 46,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "found": 45,
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "theverge",
@@ -46037,14 +46067,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 73,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "futurism",
@@ -46052,7 +46082,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "bbc",
@@ -46060,7 +46090,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "addmeto",
@@ -46068,7 +46098,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "xor_journal",
@@ -46076,7 +46106,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "alfa_trends",
@@ -46084,7 +46114,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "antiinfosec",
@@ -46092,7 +46122,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "antidigital",
@@ -46100,7 +46130,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "anti_agi",
@@ -46108,7 +46138,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -46116,7 +46146,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -46124,14 +46154,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     },
     {
       "id": "rozetked",
@@ -46139,7 +46169,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-06T01:01:25+00:00"
+      "checked_at": "2026-12-06T08:53:07+00:00"
     }
   ]
 }
