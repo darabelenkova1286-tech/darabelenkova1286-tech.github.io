@@ -1,6 +1,376 @@
 {
-  "updated_at": "2026-12-07T08:27:23+00:00",
+  "updated_at": "2026-12-07T14:07:58+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "title": "Welcome to the age of AI paranoia",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+      "title": "Tesla and SpaceX give up on their mega merger",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
+      "title": "The biggest game of the year is made up of the tiniest details",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1051205/apple-ipad-version-history",
+      "title": "This week’s Version History: the very first iPad.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+      "title": "The New York Times is buying Letterboxd for $330 million",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
+      "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1051172/windows-xp-bliss-wallpaper-background-photographer-charles-orear-died",
+      "title": "The photographer behind one of the most viewed photos of all time has died.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
+      "title": "2026 was the make-or-break year for foldable phones",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051155/meta-muse-arrives-in-the-eu",
+      "title": "Meta Muse arrives in the EU.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051124/sam-says-uncle-sam-wants-control-over-ai-cryptography",
+      "title": "Sam says Uncle Sam wants control over AI cryptography.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1051119/lgs-battery-business-is-coming-back-online-after-a-cyber-attack",
+      "title": "LG’s battery business is coming back online after a cyber attack.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/784635/jaguar-land-rover-extends-its-cyberattack-inflicted-shutdown",
+      "title": "weeks-long shutdown that struck Jaguar Land Rover",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4dv22vngo",
+      "title": "Cyber-crime and AI 'biggest challenge' of policing",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49894-yuru-borisova-nominirovali-na-zolotoy-globus-za-fil-m-iskusstvennyy-intellekt",
+      "title": "Юру Борисова номинировали на «Золотой глобус» за фильм «Искусственный интеллект»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49891-insayd-harakteristiki-i-dizayn-zaschischennogo-hmd-xr30",
+      "title": "Инсайд: характеристики и дизайн защищённого HMD XR30",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49889-oficial-nye-yakoby-rendery-samsung-galaxy-s27-ultra",
+      "title": "Официальные (якобы) рендеры Samsung Galaxy S27 Ultra",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49888-windows-11-nauchilas-pokazyvat-imya-prilozheniya-kotoroe-meshaet-udalit-papku",
+      "title": "Windows 11 научилась показывать имя приложения, которое мешает удалить папку",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49887-v-ssha-polagayut-chto-k-2050-godu-poyavitsya-lunnaya-ekonomika-s-oborotom-v-300-mlrd-dollarov",
+      "title": "В США полагают, что к 2050 году появится лунная экономика с оборотом в ~300 млрд долларов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13094",
+      "title": "Tesla + SpaceX = ❓ Tesla и SpaceX официально прекратили переговоры об объединении — компания раскрыла это в отчете для SEC, а детали закулисья описала FT . Специальные комитеты независимых директоров двух компаний не смогли согласовать условия, и главным камнем преткновения стала оценка активов. Объединенная компания оценивалась примерно в $3,6 трл",
+      "published": "2026-12-07T14:03:58+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13093",
+      "title": "Юра Борисов посоревнуется с Томом Крузом и Райаном Гослингом Российский актер Юра Борисов номинирован на премию «Золотой глобус» за роль Ильи Суцкевера в фильме «Искусственный интеллект» в категории «Лучшая мужская роль в мюзикле или комедии». Его соперниками станут Том Круз ( «Диггер» ), Райан Гослинг ( «Проект „Конец света“» ), Джон Малкович ( «Д",
+      "published": "2026-12-07T13:40:28+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antiinfosec/328",
+      "title": "Села батарейка Южнокорейский производитель аккумуляторов LG Energy Solution (LGES) остановил производство на всех 15 площадках по всему миру после кибератаки. Внешнее вторжение в сеть зафиксировали рано утром в воскресенье, 6 декабря, и компания превентивно отключила корпоративные системы, чтобы остановить распространение. Среди клиентов LGES числя",
+      "published": "2026-12-07T13:23:14+00:00",
+      "source_id": "antiinfosec",
+      "source_name": "antiinfosec",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2377",
+      "title": "Криптовойны 2.0 На выходных OpenAI и Anthropic выкатили совместное заявление ( зеркало у Anthropic ): их ещё невыпущенные модели независимо друг от друга нащупали фундаментальные математические дыры в классическом шифровании, на котором держится текущий интернет. Никакой квантовой магии — чистая классическая математика, которая всегда лежала на пов",
+      "published": "2026-12-07T13:13:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "published": "2026-12-07T13:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1725",
+      "title": "Учёные создали съедобного робота 🍪 Каркас устройства сделан из печенья, а соединительные элементы — из желатина и глицерина. Движется он благодаря реакции лимонной кислоты и пищевой соды : при контакте с водой они выделяют углекислый газ, который толкает устройство вперёд. Энергетическая ценность конструкции — около 1075 килокалорий . Это примерно ",
+      "published": "2026-12-07T12:41:03+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/antidigital/13090",
+      "title": "Ловушка промобота Глава китайского автоконцерна XPeng Хэ Сяопэн раскрыл коммерческую стратегию запуска человекоподобного робота Iron : серийное производство на заводе в Гуанчжоу стартует в январе 2027 года, поставки клиентам начнутся во II квартале, цена превысит 300 тыс. юаней (~$45 000+) , при этом 98% первой партии уйдёт не на конвейеры, а в авт",
+      "published": "2026-12-07T12:05:58+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2376",
+      "title": "Камбэк года В первой половине 2026 года казалось, что Google проиграл гонку неолабам. После того как DeepMind не смог выполнить обещания по возвращению в лидеры благодаря апгрейду семейства Gemini на третью версию, аналитики (включая авторитетную SemiAnalysis ) фактически похоронили амбиции поискового гиганта, как фронтирной лаборатории. На рынке в",
+      "published": "2026-12-07T11:30:58+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13089",
+      "title": "Турлов и пустота В пятницу американская SEC обвинила Тимура Турлова и его Freedom Holding в мошенничестве, а в понедельник предприниматель собрал в Астане пресс-конференцию, чтобы объяснить, в чем регулятор ошибся. Любопытно, однако, что Турлов преимущественно отвечает на претензии, которых SEC ему не предъявляла. По словам Турлова, SEC не разобрал",
+      "published": "2026-12-07T11:00:11+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10675",
+      "title": "Мем: Сэм Альтман предложил просить ChatGPT экономить на подписках — так ИИ якобы сам себя окупит. И все бы хорошо, вот только нейронка посоветовала… урезать расходы на ChatGPT и оставить Claude 😭 Просчитался, но где…",
+      "published": "2026-12-07T10:34:44+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13088",
+      "title": "МТС запускает MTS-MVDI — платформу мобильных виртуальных рабочих мест для крупного бизнеса и госсектора. Решение позволяет сотрудникам работать с корпоративными приложениями и документами через смартфон или планшет, все данные остаются на защищённом сервере. В основе решения лежит концепция Zero Data on Device : рабочие приложения и документы не со",
+      "published": "2026-12-07T10:03:28+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2375",
+      "title": "🤖 AID — AI-дайджест от @anti_agi OpenAI и Anthropic выпустили совместное заявление, разъясняющее слухи, ходившие на рынке всю прошлую неделю: при тестировании ещё не опубликованных моделей исследователи обеих лабораторий независимо друг от друга обнаружили математические уязвимости в ряде криптографических алгоритмов, защищающих интернет. Компании ",
+      "published": "2026-12-07T09:32:33+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13087",
+      "title": "Похоже, у нас новый Хагги Вагги / Лабубу. Селлерам приготовиться. Японский робот-брелок Mirumi набирает популярность в нескольких странах и уже претендует на звание главной игрушки сезона \"Зима-весна 2027\". Его главная фишка - он реагирует на прикосновения и голоса, поворачивает голову и смущенно отворачивается. В общем, маленький пушистый компаньо",
+      "published": "2026-12-07T08:45:58+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1724",
+      "title": "Аналитик из Альфа-Банка ЗАБРАЛ 500 000 РУБЛЕЙ У СБЕРА 💵 На международном конкурсе по искусственному интеллекту AI Challenge 2026 от Сбера собрались 16 000 участников из 95 стран . Но главный герой этой истории — Тагир Хайрутдинов , наш продуктовый аналитик 🔥 Тагир разработал систему, которая автоматически находит ошибки и дефекты в 3D-моделях . Так",
+      "published": "2026-12-07T08:37:30+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10674",
+      "title": "Парень ушёл со стройки в ИТ, а теперь хочет обратно 🤔 Бывший прораб из Беларуси устал работать в грязи и холоде и в 2016 решил сменить профессию и войти в ИТ. Так он выучился на веб-разработчика и даже открыл свою студию. И сначала все шло даже хорошо: теплый офис, печеньки и полно заказов на фрилансе. Но со временем начались проблемы со спиной, он",
+      "published": "2026-12-07T08:31:53+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-07T14:07:58+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
       "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
@@ -6432,16 +6802,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline",
-      "title": "Meta’s next social app, IRL, is designed to get people offline",
-      "published": "2026-12-01T17:15:28+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-01T19:19:49+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13047",
       "title": "В защиту безумной гонки бюджетов Замглавы АП Максим Орешкин выступил против участия России в ИИ-гонке. Да, мы все оговорки услышали: речь о «безумной гонке бюджетов», а не гонке технологий. Но тем не менее, реальность такова, что участвовать в этой гонке без бюджетов – сродни попытке вывести на трассу Formula 1 болид из гаража народного умельца дяд",
       "published": "2026-12-01T17:01:01+00:00",
@@ -7379,6 +7739,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-02T13:58:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "published": "2026-12-01",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-01T19:19:49+00:00",
       "attribution": ""
     },
     {
@@ -46628,23 +46998,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 41,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "found": 42,
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 76,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "found": 63,
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "futurism",
@@ -46652,7 +47022,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "bbc",
@@ -46660,7 +47030,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "addmeto",
@@ -46668,15 +47038,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "found": 14,
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "alfa_trends",
@@ -46684,7 +47054,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "antiinfosec",
@@ -46692,7 +47062,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "antidigital",
@@ -46700,7 +47070,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "anti_agi",
@@ -46708,7 +47078,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -46716,7 +47086,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -46724,14 +47094,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     },
     {
       "id": "rozetked",
@@ -46739,7 +47109,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 15,
-      "checked_at": "2026-12-07T08:27:23+00:00"
+      "checked_at": "2026-12-07T14:07:58+00:00"
     }
   ]
 }
