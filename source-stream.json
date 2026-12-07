@@ -1,6 +1,196 @@
 {
-  "updated_at": "2026-12-07T00:14:50+00:00",
+  "updated_at": "2026-12-07T08:27:23+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwkgmk745xpdo",
+      "title": "Restaurant post 'goes viral' after bill mix-up",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqm2j4pm8jk0o",
+      "title": "'Hackers begged my 40,000 followers for money'",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmlyj5dk04zpo",
+      "title": "Ticket firm to pay games event after court threat",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cv8e053766z8o",
+      "title": "The tech park helping power vehicles of the future",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmrlge79klw0o",
+      "title": "MP backs controversial data centre plans",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49881-na-ios-i-android-vernulsya-primitivnyy-messendzher-yo-spustya-10-let-posle-zakrytiya",
+      "title": "На iOS и Android вернулся примитивный мессенджер Yo — спустя 10 лет после закрытия",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49885-vyshel-pervyy-treyler-mul-tfil-ma-chelovek-pauk-za-predelami-vselennoy",
+      "title": "Вышел первый трейлер мультфильма «Человек-паук: За пределами Вселенной»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49884-reuters-kiberataki-v-azii-priveli-k-ostanovke-zavodov-lg-sryvu-ipo-i-drugim-problemam",
+      "title": "Reuters: кибератаки в Азии привели к остановке заводов LG, срыву IPO и другим проблемам",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49883-pervyy-vzglyad-na-novyy-interfeys-android-auto-so-svetloy-temoy-i-bystrymi-nastroykami",
+      "title": "Первый взгляд на новый интерфейс Android Auto со светлой темой и быстрыми настройками",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49882-chelovek-pauk-novyy-den-vernulsya-v-top-5-po-kassovym-sboram-iz-za-povtornyh-pokazov",
+      "title": "«Человек-паук: Новый день» вернулся в топ-5 по кассовым сборам — из-за повторных показов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49880-bloomberg-apple-obsuzhdaet-zapusk-app-store-dlya-ii-agentov",
+      "title": "Bloomberg: Apple может запустить App Store для ИИ-агентов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49879-prezentaciya-xiaomi-18-10-dekabrya",
+      "title": "Презентация Xiaomi 18 — 10 декабря",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49878-u-minyusta-ssha-poka-net-dokazatel-stv-togo-chto-dzhensen-huang-i-nvidia-sovershili-prestuplenie",
+      "title": "У Минюста США пока нет доказательств того, что Дженсен Хуанг и Nvidia нарушили закон",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13086",
+      "title": "Доброе утро! ❤️ 1️⃣ Российский рынок ИИ замедляет рост — с 37% в 2025 г. до 15–20% в 2026 г. из-за дефицита оборудования, удорожания серверов и сложностей масштабирования пилотных проектов, подсчитали в J'son & Partners Consulting. В 2025 г. покупки ИИ-продуктов и услуг составили 122 млрд руб. (менее 5% IT-рынка России и 0,3% мирового рынка ИИ). Ож",
+      "published": "2026-12-07T08:25:35+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2374",
+      "title": "Звонок из Конгресса Помните бледного мальчика из американского «Звонка», который посмотрел проклятую видеокассету? Мальчик вырос и теперь допрашивает Дженсена Хуанга. Выяснилось, что несколько часов из тех одиннадцати, которые глава Nvidia провёл на прошлой неделе за закрытыми дверями Конгресса, его расспрашивал бывший голливудский актёр Дэвид Дорф",
+      "published": "2026-12-07T07:35:22+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10673",
+      "title": "❤️ Смотрите лучшие моменты YaC Live — прямого эфира с командами Яндекса, где вы спрашивали актуальные вопросы, а мы отвечали без склеек и монтажа. Про восстановление Пэй, Диска и Такси, сбои навигации в Картах и Навигаторе, качество ответов Алисы AI, цены в Лавке и многое другое. Онлайн длился почти пять часов, а это — двухчасовая выжимка самых инт",
+      "published": "2026-12-07T07:30:00+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10672",
+      "title": "Работа в последние недели 2026 😁 @xor_journal",
+      "published": "2026-12-07T06:56:53+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-07T08:27:23+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1051101/do-weekend-verge-readers-know-about-our-gadget-giveaway",
       "title": "Do weekend Verge readers know about our gadget giveaway?",
@@ -46438,23 +46628,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 42,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "found": 41,
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 77,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "found": 76,
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "futurism",
@@ -46462,7 +46652,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "bbc",
@@ -46470,7 +46660,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "addmeto",
@@ -46478,7 +46668,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "xor_journal",
@@ -46486,7 +46676,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "alfa_trends",
@@ -46494,7 +46684,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "antiinfosec",
@@ -46502,7 +46692,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "antidigital",
@@ -46510,7 +46700,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "anti_agi",
@@ -46518,7 +46708,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -46526,7 +46716,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -46534,22 +46724,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "checked_at": "2026-12-07T08:27:23+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-07T00:14:50+00:00"
+      "found": 15,
+      "checked_at": "2026-12-07T08:27:23+00:00"
     }
   ]
 }
