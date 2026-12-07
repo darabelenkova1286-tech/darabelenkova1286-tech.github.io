@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "anything-app-builder-closes-2026-12-06",
+      "published": "2026-12-06",
+      "rubric": "business",
+      "title_ru": "Anything закрывает конструктор ИИ-приложений и хостинг",
+      "title_en": "Anything is winding down its AI app builder and hosting",
+      "summary_ru": "Новость обнаружена в TechCrunch и сверена с инструкцией самой Anything. Редактор отключат 11 декабря, опубликованные приложения перестанут работать 4 января 2027 года; проекты можно экспортировать до 4 марта. Причину закрытия компания в этой инструкции не объясняет.",
+      "summary_en": "Spotted at TechCrunch and checked against Anything's own closure guide. The editor shuts down December 11, hosted apps go offline January 4, 2027, and projects can be exported until March 4. The guide does not explain the reason for the closure.",
+      "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "primary_source": "https://www.anything.com/docs/closure",
+      "primary_verified": true
+    }
+  ]
+}

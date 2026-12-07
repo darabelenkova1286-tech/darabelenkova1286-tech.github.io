@@ -2,6 +2,120 @@
 
 
 
+===== EDITION 12 — 2026-12-07 =====
+
+## От редакции
+
+В выпуске — исследовательский прототип робота из пищевых материалов и два разных способа создавать игры с помощью ИИ. Съедобный робот пока проходит лабораторные испытания; новые игровые инструменты тоже находятся на ранней стадии. Даты исходных публикаций указаны в статьях, чтобы не выдавать их за события сегодняшнего дня.
+
+## Editorial
+
+This edition covers a research robot made from edible materials and two different approaches to making games with AI. The robot remains a laboratory prototype, and both game-building tools are early releases. Each article gives the original publication date rather than presenting it as today's event.
+
+
+----- 01-edible-robot (physical_ai) — primary: https://www.nature.com/articles/s41467-026-79994-5_reference.pdf -----
+
+## Русская версия
+
+Исследователи из Китая, Гонконга и Японии [опубликовали 2 декабря в Nature Communications](https://www.nature.com/articles/s41467-026-79994-5_reference.pdf) работу о роботе, корпус которого может служить пищей. Жёсткие распорки сделаны из печенья, гибкие части — из желатина с глицерином. Вместо аккумулятора и электромотора используются лимонная кислота, бикарбонат натрия и клапан: реакция создаёт углекислый газ, мембрана расширяется, центр тяжести смещается и конструкция перекатывается.
+
+Авторы описывают четыре последовательных шага со средней скоростью около четырёх сантиметров в секунду и общей дистанцией примерно 16 сантиметров. Это убедительная демонстрация самого принципа движения, но ещё не автономная доставка на большие расстояния. Исследователи проверили повторяемость на трёх изготовленных образцах. Система начинает работать после внешнего механического воздействия; роботу не приписывается самостоятельная навигация, распознавание окружающей среды или ИИ.
+
+Проверка съедобности тоже ограничена. Материал прошёл моделирование пищеварения в лаборатории; затем учёные наблюдали мышей, получавших его в качестве источника энергии в течение недели. По данным работы, у животных не обнаружили значимых изменений массы тела или повреждений слизистой желудка. Эти результаты нельзя автоматически переносить на людей или на все возможные длительные применения.
+
+Авторы рассматривают возможные сценарии доставки корма или вакцин животным и помощи в чрезвычайных ситуациях. Это пока направления для дальнейших исследований, а не работающий сервис. Съедобные роботы уже изучались раньше, поэтому объявлять весь класс устройств впервые созданным было бы неверно.
+
+### Почему это важно
+
+Обычно робот несёт полезную нагрузку, а сам корпус после миссии остаётся отходом. Здесь корпус одновременно может быть частью груза. Следующий инженерный вопрос — как увеличить дальность и надёжность движения, сохранив проверенную безопасность материалов.
+
+## English version
+
+Researchers in China, Hong Kong and Japan [published a Nature Communications paper on December 2](https://www.nature.com/articles/s41467-026-79994-5_reference.pdf) describing a robot whose body can also serve as food. Cookie struts form the rigid frame, while gelatin and glycerol provide flexible parts. Instead of a battery and motor, it uses citric acid, sodium bicarbonate and a valve. The reaction produces carbon dioxide, a membrane expands, the center of mass shifts and the structure rolls.
+
+The team reports four successive steps at an average speed of about four centimeters per second, covering roughly 16 centimeters in total. That demonstrates the movement mechanism, but it does not establish long-distance autonomous delivery. The researchers tested repeatability with three fabricated robots. Operation begins after an external mechanical trigger; the device is not described as navigating, sensing its environment or using AI.
+
+The edibility evidence has limits too. The materials underwent simulated digestion in the lab, followed by a week-long mouse feeding study. The authors report no significant body-weight changes or damage to the stomach lining in that experiment. Those findings cannot be assumed to prove safety for people or every possible long-term use.
+
+Potential uses discussed in the paper include carrying food or vaccines for wildlife and supporting emergency relief. These are research directions, not an operating service. Edible robots have been studied before, so it would be misleading to call this the first edible robot of any kind.
+
+### Why it matters
+
+A conventional robot carries a payload while its body may remain as waste after a mission. Here the body itself could become part of the useful load. The next engineering challenge is to extend range and reliability while retaining evidence of material safety.
+
+
+----- 02-game-anything (ai) — primary: https://github.com/HKUDS/Game-Anything -----
+
+## Русская версия
+
+Команда HKUDS [опубликовала Game-Anything 6 декабря](https://github.com/HKUDS/Game-Anything) как открытый набор инструментов для создания учебных браузерных игр. Идея проекта: вместо обычного теста ученик принимает решения внутри симуляции и сразу видит последствия. В примерах репозитория алгоритмы сортировки становятся задачей о складах, а теория музыки — игрой про сочетание аккордов. Код распространяется по лицензии MIT.
+
+Пользователь описывает учебную цель своему ИИ-помощнику, затем уточняет правила, внешний вид и действия игрока. Проект предоставляет командный инструмент для запуска и проверки игры, шаблоны, API для агентов и площадку GameHub, где можно пробовать чужие работы. На старте команда перечисляет 16 игр из десяти областей. Это не означает, что любое описание автоматически превращается в хорошую обучающую игру: качество правил и обратной связи нужно проверять во время игры.
+
+В README отдельно описан цикл разработки: быстро собрать версию, сыграть в первые минуты, исправить непонятные механики и только затем предлагать игру сообществу. 7 декабря авторы добавили возможность делать модификации для уже существующих игр; поддерживаются шесть игр, указанных на GameHub. Это развитие вчерашнего запуска, а не самостоятельный новый продукт.
+
+Платформа также позволяет ИИ-агентам играть по тем же правилам, чтобы исследовать стратегии и обучение с подкреплением. Для локального запуска требуются инструменты разработки; это не равнозначно готовой игре в один клик для любого устройства. Наличие репозитория и демонстраций подтверждает выпуск, но не эффективность обучения в сравнении с традиционными уроками.
+
+### Почему это важно
+
+Сильная сторона подхода — возможность проверить знание через действие и последствие, а не запоминание ответа. Исследования с учащимися ещё нужны, чтобы выяснить, когда такая форма действительно помогает и сколько ручной работы требует от автора.
+
+## English version
+
+HKUDS [released Game-Anything on December 6](https://github.com/HKUDS/Game-Anything) as an open toolkit for creating educational browser games. Its premise is that a learner makes decisions inside a simulation and immediately sees their consequences instead of completing a conventional quiz. Repository examples turn sorting algorithms into a warehouse challenge and music theory into a game about choosing chords. The code is available under an MIT license.
+
+A creator describes a learning goal to an AI coding assistant, then refines the rules, visual style and player actions. The project includes a command-line tool to run and check a game, templates, an agent API and GameHub, where people can try community work. Its initial catalogue lists 16 games across ten fields. That does not mean any prompt automatically yields an effective lesson: the rules and feedback still need playtesting.
+
+The README proposes a development loop: build an early version, play the opening minutes, repair confusing mechanics and only then submit the game to the community. On December 7 the authors added a way to make modifications for existing games; six supported titles are listed on GameHub. This is an update to the preceding day's release, rather than a separate new product.
+
+AI agents can also play under the same rules to explore strategies and reinforcement learning. A local build requires development tools; the repository is not a one-click game for every device. The public code and demos establish that the toolkit exists, but they do not measure learning outcomes against ordinary teaching.
+
+### Why it matters
+
+The approach lets students apply a concept and observe its effects instead of recalling an answer. Studies with learners are still needed to show when that improves understanding and how much work it takes a creator to make a useful game.
+
+
+----- 03-google-pillowfort (ai) — primary: https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ -----
+
+## Русская версия
+
+Google Labs [представила Pillowfort 3 декабря](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/) — экспериментальную веб-площадку для создания двухмерных и трёхмерных игр. Инструмент построен на моделях семейства Gemini 4. Начать можно с текстовой идеи, собственного эскиза или копии игры из галереи. Сервис берёт на себя часть настройки, генерации кода и ресурсов, а автор затем проверяет механику и меняет результат.
+
+Особенность Pillowfort — редактирование прямо во время игры. Можно остановить сцену, обвести проблемную область, нарисовать изменение или оставить комментарий на экране и объяснить его словами. Это конкретнее обычного запроса «сделай лучше» в чате: автор указывает место и желаемое действие. Готовую работу можно открыть по ссылке для игры или ремикса, а также выгрузить файлы проекта в ZIP. Публикацию напрямую в более широкую платформу Google Playground компания только планирует на ближайшие месяцы.
+
+На старте доступ открыт людям старше 18 лет с личным аккаунтом Google в США, Индии, Японии, Мексике, Нигерии, Пакистане и на Филиппинах. В других странах предлагается очередь ожидания. Поэтому сообщение об анонсе не следует понимать как глобальный запуск. Сама Google называет Pillowfort ранним экспериментом и предупреждает, что ИИ может ошибаться. В бесплатной предварительной версии действуют недельные и сеансовые ограничения на генерацию.
+
+В галерее уже есть игры от студий и ранних тестировщиков. Их можно попробовать и взять за основу, но наличие демонстраций не доказывает, что сервис справится с любым жанром или сложной игровой механикой. Экспорт проекта важен для авторов, которым позже понадобится ручная доработка вне платформы.
+
+### Почему это важно
+
+Появляется более наглядный способ сотрудничества человека и ИИ при разработке: правка привязана к конкретному месту в работающей игре. Главный вопрос теперь — качество создаваемых правил и то, насколько удобно переносить результат в обычный процесс разработки.
+
+## English version
+
+Google Labs [introduced Pillowfort on December 3](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/), an experimental web canvas for creating two-dimensional and three-dimensional games. It uses the Gemini 4 model family. A creator can begin with a written idea, an uploaded sketch or a remix of a showcase game. The service handles some setup, code and asset generation while the creator tests the mechanics and revises the result.
+
+The distinctive feature is editing on the game screen. A creator can pause play, circle a problem, draw a change or pin a comment to the relevant spot, then explain the request in ordinary language. This gives the model a more precise reference than a generic chat instruction. Games can be shared through a hosted link for playing or remixing, and project files can be exported as a ZIP archive. Publishing directly to the broader Google Playground is a future plan, not a feature already available.
+
+Initial access is for adults using personal Google accounts in the United States, India, Japan, Mexico, Nigeria, Pakistan and the Philippines. People elsewhere can join a waitlist. The announcement therefore should not be read as a worldwide launch. Google calls Pillowfort an early experiment and notes that its AI can make mistakes. The free preview also has weekly and session limits on generation.
+
+Showcase games from studios and early testers are already available to play and remix. Those examples do not establish that the tool can handle every genre or complex mechanic. Exporting the full project matters to creators who expect to finish or maintain their work outside Google's platform.
+
+### Why it matters
+
+The product offers a more visual way for a person and an AI model to collaborate: feedback points to a specific place in a working game. The practical tests will be the quality of generated rules and how well the result fits an ordinary development workflow.
+
+
+----- anything-app-builder-closes-2026-12-06 (business) — primary: https://www.anything.com/docs/closure -----
+
+Anything закрывает конструктор ИИ-приложений и хостинг
+
+Новость обнаружена в TechCrunch и сверена с инструкцией самой Anything. Редактор отключат 11 декабря, опубликованные приложения перестанут работать 4 января 2027 года; проекты можно экспортировать до 4 марта. Причину закрытия компания в этой инструкции не объясняет.
+Anything is winding down its AI app builder and hosting
+
+Spotted at TechCrunch and checked against Anything's own closure guide. The editor shuts down December 11, hosted apps go offline January 4, 2027, and projects can be exported until March 4. The guide does not explain the reason for the closure.
+
+
 ===== EDITION 11 — 2026-12-03 =====
 
 ## От редакции
