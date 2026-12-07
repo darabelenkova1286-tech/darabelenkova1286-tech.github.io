@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-06T17:53:22+00:00",
+  "updated_at": "2026-12-07T00:14:50+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/gadgets/1051101/do-weekend-verge-readers-know-about-our-gadget-giveaway",
+      "title": "Do weekend Verge readers know about our gadget giveaway?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051097/godzilla-minus-team-wont-turn-to-generative-ai",
+      "title": "Godzilla Minus team won’t turn to generative AI.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/889973/netflix-ben-affleck-interpositive-ai",
+      "title": "heavyweights",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1051087/what-was-your-most-played-album-and-song-of-the-year",
+      "title": "What was your most-played album and song of the year?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps`",
+      "title": "Wrapped 2026: the annual app recaps are back again",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "title": "Apple could build an App Store for AI agents",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "title": "The uncredited father of the CD has died",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "published": "2026-12-06T21:42:49+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "published": "2026-12-06T21:03:40+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10671",
+      "title": "Изучаем любые темы играючи: на GitHub появился Game-Anything , который превращает всё в браузерную игру 🎮 Просто подключаете к Claude Code, Codex или Cursor и пишете, что хотите выучить. ИИ уточняет детали и делает первую версию. Дальше вы играете, говорите, что поправить, и он, проклиная вас , дорабатывает. Причем уже есть 16 готовых игр: можно ра",
+      "published": "2026-12-06T21:02:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "published": "2026-12-06T20:29:22+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
       "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
@@ -159,6 +269,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-06T17:53:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/startup-generates-elecricity-deep-sea-volcano",
+      "title": "Startup Generates Electricity From Deep Sea Volcano for the First Time",
+      "published": "2026-12-06T14:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/city-manager-chatgpt-ordinance-draft-ai-chatbot",
+      "title": "City Manager Prompts ChatGPT “Reword This Without Sound[ing] Like We Broke the Law” While Doing the Funniest Possible Thing",
+      "published": "2026-12-06T13:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
       "attribution": ""
     },
     {
@@ -932,26 +1062,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "published": "2026-12-04T22:22:13+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-05T01:48:37+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "published": "2026-12-04T22:07:35+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-05T01:48:37+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10663",
       "title": "ИИ может раскопать ваши измены, найти домашний адрес и собрать досье дешевле частного детектива 😨 Исследователи создали агента, который собирает сведения о человеке из доступных онлайн-источников, включая сервисы поиска по старым утечкам. Затем 89 участников прочитали, что нейронка накопала о них самих. А накопала она достаточно. Так, агент обнаруж",
       "published": "2026-12-04T21:20:51+00:00",
@@ -965,16 +1075,6 @@
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "published": "2026-12-04T21:02:42+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-05T01:48:37+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "published": "2026-12-04T20:51:06+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2259,6 +2359,36 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-04T09:41:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "published": "2026-12-04",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "published": "2026-12-04",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "published": "2026-12-04",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-05T01:48:37+00:00",
       "attribution": ""
     },
     {
@@ -46308,23 +46438,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 43,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "found": 42,
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 76,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "found": 77,
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "futurism",
@@ -46332,7 +46462,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "bbc",
@@ -46340,7 +46470,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "addmeto",
@@ -46348,7 +46478,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "xor_journal",
@@ -46356,7 +46486,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "alfa_trends",
@@ -46364,7 +46494,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "antiinfosec",
@@ -46372,7 +46502,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "antidigital",
@@ -46380,7 +46510,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "anti_agi",
@@ -46388,7 +46518,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -46396,7 +46526,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -46404,14 +46534,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     },
     {
       "id": "rozetked",
@@ -46419,7 +46549,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-06T17:53:22+00:00"
+      "checked_at": "2026-12-07T00:14:50+00:00"
     }
   ]
 }
