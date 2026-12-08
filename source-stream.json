@@ -1,6 +1,226 @@
 {
-  "updated_at": "2026-12-07T22:53:38+00:00",
+  "updated_at": "2026-12-08T08:13:22+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "title": "The PlayStation 5 is back in stock",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1051789/gamestop-relisted-the-game-informer-vault-on-ebay-after-it-was-pulled-last-week",
+      "title": "Gamestop relisted the “Game Informer Vault” on eBay after it was pulled last week.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1051705/now-elon-musk-says-monarchy-is-underrated",
+      "title": "Now Elon Musk says “monarchy is underrated.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1026329/elon-musk-paxton-talarico-texas-election-funding",
+      "title": "failed to secure the 2026 election cycle",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1051376/rode-nth-50-on-ear-wireless-bluetooth-headphones-mems-microphones",
+      "title": "Rode’s first wireless headphones include studio-grade microphones.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jgk77lvno",
+      "title": "The lab building AI robots to help independent living",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49912-dlya-xbox-teper-mozhno-sozdavat-akkaunty-cherez-uchetnye-zapisi-apple-i-google",
+      "title": "Для Xbox теперь можно создавать аккаунты через учётные записи Apple и Google",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49910-utechka-promomaterialy-shirokoy-raskladushki-motorola-razr-flex",
+      "title": "Утечка: промоматериалы широкой «раскладушки» Motorola razr flex",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49909-nano-banana-3-na-podhode",
+      "title": "Nano Banana 3 на подходе",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49908-na-stranice-marvel-s-iron-man-snachala-byl-russkiy-yazyk-a-potom-propal",
+      "title": "На странице Marvel's Iron Man сначала был русский язык, а потом пропал",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49907-nasa-opublikovala-pervye-snimki-sdelannye-na-teleskop-nancy-grace-roman",
+      "title": "NASA опубликовала первые снимки, сделанные на телескоп Nancy Grace Roman",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49906-na-light-phone-iii-i-light-flip-poyavilos-chto-to-vrode-magazina-prilozheniy-light-tool-library",
+      "title": "На Light Phone III и Light Flip появилось что-то вроде магазина приложений — Light Tool Library",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49905-tesla-i-spacex-ne-smogli-dogovorit-sya-o-sliyanii-sdelku-na-3-6-trln-dollarov-otmenili",
+      "title": "Tesla и SpaceX не смогли договориться о слиянии — сделку на 3,6 трлн долларов отменили",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13097",
+      "title": "Доброе утро! ❤️ 1️⃣ Объём российского корпоративного ИТ-рынка в 2026 г. вырастет на 10% и достигнет 2,72 трлн руб. на фоне завершения основной волны импортозамещения и снижения инвестиционной активности бизнеса. Главными драйверами роста становятся облачная инфраструктура и ЦОДы (на 30% до 282 млрд руб.), информационная безопасность (на 15% до 392 ",
+      "published": "2026-12-08T07:56:07+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10682",
+      "title": "Исследователь Anthropic заявил, что с помощью Claude решил сразу несколько крупнейших задач теории чисел 😳 Левент Альпёге сообщил о решении abc-гипотезы, гипотезы Войты и других проблем. По словам математика, всю основную работу сделал Claude. Если что — частичный прогресс в некоторых из этих областей ранее принёс математикам пять Филдсовских преми",
+      "published": "2026-12-08T07:07:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "published": "2026-12-07T23:21:34+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-08T08:13:22+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
       "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
@@ -312,46 +532,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/advanced-transport/elon-musk-rushing-business-youtuber-beef",
-      "title": "Elon Musk Is Rushing a Tesla Business Move in an Effort to Force a Specific YouTuber He Has Beef With to Shave His Head",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-07T22:53:38+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/data-centers-killing-hundreds-air-pollution",
-      "title": "It Turns Out AI Data Centers Are Killing Hundreds of People Per Year",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-07T22:53:38+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/billionaire-slapped",
-      "title": "Billionaire Slapped!",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-07T22:53:38+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/major-tech-company-nvidia-fires-ceo-sleeping-subordinate",
-      "title": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-07T22:53:38+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
       "title": "Seven key questions about the UK's social media ban for under-16s",
       "published": null,
@@ -552,12 +732,32 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/billionaire-slapped",
+      "title": "Billionaire Slapped!",
+      "published": "2026-12-07T17:48:04-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-07T22:53:38+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13096",
       "title": "Совет директоров «Циана» рекомендовал акционерам принять предложение «Т-Технологий» Условия сделки предусматривают покупку как минимум 50%+1 акции по цене 993,05 руб. за бумагу. В совете считают цену справедливой. Планы «Т-Технологий» относительно развития компании и будущего сотрудников в совете оценить не смогли, так как в предложении они не проп",
       "published": "2026-12-07T17:35:53+00:00",
       "source_id": "antidigital",
       "source_name": "antidigital",
       "tier": "russia",
+      "first_seen": "2026-12-07T22:53:38+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/major-tech-company-nvidia-fires-ceo-sleeping-subordinate",
+      "title": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate",
+      "published": "2026-12-07T17:15:40-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-07T22:53:38+00:00",
       "attribution": ""
     },
@@ -622,6 +822,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/advanced-transport/elon-musk-rushing-business-youtuber-beef",
+      "title": "Elon Musk Is Rushing a Tesla Business Move in an Effort to Force a Specific YouTuber He Has Beef With to Shave His Head",
+      "published": "2026-12-07T16:09:44-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-07T22:53:38+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10678",
       "title": "Даже ChatGPT больше не хочет сам работать 😂 @xor_journal",
       "published": "2026-12-07T15:58:22+00:00",
@@ -670,6 +880,16 @@
       "tier": "main",
       "first_seen": "2026-12-07T22:53:38+00:00",
       "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/data-centers-killing-hundreds-air-pollution",
+      "title": "It Turns Out AI Data Centers Are Killing Hundreds of People Per Year",
+      "published": "2026-12-07T14:36:56-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-07T22:53:38+00:00",
+      "attribution": ""
     },
     {
       "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m",
@@ -47758,23 +47978,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 44,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "found": 45,
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 66,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "found": 69,
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "futurism",
@@ -47782,15 +48002,15 @@
       "status": "partial",
       "scope": "listing",
       "found": 60,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 21,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "found": 17,
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "addmeto",
@@ -47798,7 +48018,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "xor_journal",
@@ -47806,7 +48026,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "alfa_trends",
@@ -47814,7 +48034,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "antiinfosec",
@@ -47822,15 +48042,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 18,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "found": 19,
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "anti_agi",
@@ -47838,7 +48058,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -47846,7 +48066,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -47854,22 +48074,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "checked_at": "2026-12-08T08:13:22+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-07T22:53:38+00:00"
+      "found": 16,
+      "checked_at": "2026-12-08T08:13:22+00:00"
     }
   ]
 }
