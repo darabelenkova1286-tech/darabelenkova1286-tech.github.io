@@ -1,6 +1,296 @@
 {
-  "updated_at": "2026-12-08T20:30:11+00:00",
+  "updated_at": "2026-12-09T05:49:01+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/podcast/1052662/phone-history-telephone-vergecast",
+      "title": "Today’s Vergecast: The first phone’s killer app was talking.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/910725/western-electric-500-att-version-history",
+      "title": "way more complicated",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1052490/online-casino-stake-is-winding-down-in-the-us",
+      "title": "Online casino Stake is winding down in the US.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now",
+      "title": "OpenAI’s Dots can have their own email now.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/science/1052349/laurene-powell-jobs-apple-climate-change",
+      "title": "Laurene Powell Jobs, Steve Jobs’ widow, is spending her fortune on climate action.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "title": "Apple’s robot HomeView may launch next year",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+      "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko",
+      "title": "AI revision adverts aimed at students banned after making misleading claims",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
+      "title": "A resurgence for the soap that grows on trees",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6q8lww49w8vo",
+      "title": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr62p6x5g936o",
+      "title": "University supercomputer to test new AI technology",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49911-sber-vypustil-gigachat-omni-ii-model-kotoraya-odnovremenno-analiziruet-tekst-izobrazheniya-i-zvuk",
+      "title": "«Сбер» выпустил GigaChat Omni — ИИ-модель, которая одновременно анализирует текст, изображения и звук",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49939-iz-pervyh-kosmicheskih-snimkov-nancy-grace-roman-sdelali-oboi",
+      "title": "Из первых космических снимков Nancy Grace Roman сделали обои",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49938-nothing-predstavila-ear-note-naushniki-s-ii-diktofonom-za-199-dollarov",
+      "title": "Nothing представила Ear (note) — наушники с ИИ-диктофоном за 199 долларов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49937-amazon-pokazala-pervyy-treyler-realiti-shou-po-fallout",
+      "title": "Amazon показала первый трейлер реалити-шоу по Fallout",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49936-microsoft-prizvala-pravitel-stvo-ssha-vvesti-gosudarstvennoe-regulirovanie-ii-v-2027-godu",
+      "title": "Microsoft призвала правительство США ввести государственное регулирование ИИ в 2027 году",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49934-discord-predstavil-stranicu-s-personal-nymi-itogami-goda",
+      "title": "Discord представил страницу с персональными итогами года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "published": "2026-12-08T23:54:44+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "published": "2026-12-08T22:54:27+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027",
+      "title": "Vevo is shutting down in 2027",
+      "published": "2026-12-08T21:26:35+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "published": "2026-12-08T21:20:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10693",
+      "title": "Ого, Anthropic неожиданно выпустила гайд по улучшению работы ИИ-агентов 🤩 Так, разрабы советуют избавиться от лишних инструкций, принудительного вызова субагентов и постоянных перепроверок. Последние в эксперименте увеличили расходы на 89% без роста точности. Даже слова ВАЖНО и ОБЯЗАТЕЛЬНО рекомендуют убрать из промптов, чтобы нейронка не буксовала",
+      "published": "2026-12-08T21:15:08+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "published": "2026-12-08T20:32:13+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
       "title": "Laptops in 2026 are all about the haves and the have-nots",
@@ -532,16 +822,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/future-society/trumps-truth-social-made-a-staggeringly-bad-bet-on-bitcoin",
-      "title": "Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-08T20:30:11+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cm7027el0z8no",
       "title": "'Social media ban will teach our pupils life skills'",
       "published": null,
@@ -772,6 +1052,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/robots-and-machines/startup-announces-plan-military-drones-lake-superior",
+      "title": "Startup Announces Bizarre Plan to Launch Military Attack Drones Into Lake Superior",
+      "published": "2026-12-08T17:20:38-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10689",
       "title": "⚡️ Google выпустила Nano Banana 3 — новую ЛУЧШУЮ модель для генерации и редактирования изображений с поддержкой разрешения до 8K. Главная фишка обновления : теперь нейронка умеет разбивать обычные картинки на редактируемые слои, прямо как в Photoshop. Вообще модель лучше сохраняет внешность персонажей, не портит картинку при многократных правках и ",
       "published": "2026-12-08T17:09:33+00:00",
@@ -852,6 +1142,16 @@
       "attribution": "Новости из ТГ Альфы"
     },
     {
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "published": "2026-12-08T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity",
       "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
       "published": "2026-12-08T16:00:00+00:00",
@@ -872,11 +1172,41 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "published": "2026-12-08T15:47:40+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-08T20:30:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/wealth-inequality-american-history-tech-billionaires",
+      "title": "Wealth Inequality Hits Worst Point in American History",
+      "published": "2026-12-08T15:41:24-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
       "title": "Roblox brings its AI game creation tool Build to the US",
       "published": "2026-12-08T15:41:08+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-08T20:30:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/trumps-truth-social-made-a-staggeringly-bad-bet-on-bitcoin",
+      "title": "Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin",
+      "published": "2026-12-08T15:03:37-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-08T20:30:11+00:00",
       "attribution": ""
@@ -1382,13 +1712,23 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "published": "2026-12-08",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
-      "first_seen": "2026-12-08T20:30:11+00:00",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone",
+      "title": "The Commodore Callback is the coolest and most functional flip phone",
+      "published": "2026-12-08",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
       "attribution": ""
     },
     {
@@ -2812,16 +3152,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "published": "2026-12-06T21:42:49+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-07T00:14:50+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "published": "2026-12-06T21:03:40+00:00",
@@ -3219,6 +3549,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-06T01:01:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "published": "2026-12-06",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-07T00:14:50+00:00",
       "attribution": ""
     },
     {
@@ -49178,23 +49518,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 55,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "found": 56,
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 75,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "found": 74,
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "futurism",
@@ -49202,15 +49542,15 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "found": 15,
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "addmeto",
@@ -49218,15 +49558,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "found": 15,
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "alfa_trends",
@@ -49234,7 +49574,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "antiinfosec",
@@ -49242,7 +49582,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "antidigital",
@@ -49250,7 +49590,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "anti_agi",
@@ -49258,7 +49598,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -49266,7 +49606,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -49274,22 +49614,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "checked_at": "2026-12-09T05:49:01+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-08T20:30:11+00:00"
+      "found": 15,
+      "checked_at": "2026-12-09T05:49:01+00:00"
     }
   ]
 }
