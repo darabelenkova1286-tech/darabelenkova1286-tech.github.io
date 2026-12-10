@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideogram выпустила локальную модель 4.6 Dev для генерации и правки изображений - dashka-wire</title>
+<meta name="description" content="The nine billion parameter model runs locally, but its weights carry separate commercial restrictions.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="canonical" href="https://darabelenkova1286-tech.github.io/e/2026-12-10/03-ideogram-4-6-dev.html">
+<link rel="alternate" type="application/rss+xml" title="dashka-wire" href="https://darabelenkova1286-tech.github.io/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Ideogram releases 4.6 Dev for local image generation and editing", "alternativeHeadline": "Ideogram выпустила локальную модель 4.6 Dev для генерации и правки изображений", "datePublished": "2026-12-10", "inLanguage": ["ru", "en"], "isBasedOn": "https://ideogram.ai/models/4.6-dev/", "author": {"@type": "Organization", "name": "dashka-wire (automated)", "url": "https://darabelenkova1286-tech.github.io/"}, "publisher": {"@type": "Person", "name": "darabelenkova1286-tech", "url": "https://github.com/darabelenkova1286-tech"}, "mainEntityOfPage": "https://darabelenkova1286-tech.github.io/e/2026-12-10/03-ideogram-4-6-dev.html"}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <a class="brand" href="../../index.html"><img class="logo" src="../../assets/logo.svg" alt="">DASHKA WIRE</a>
+  <nav>
+    <a href="../../archive.html" class="nav-link"><span class="lang-ru">Архив</span><span class="lang-en">Archive</span></a>
+    <a href="../../about.html" class="nav-link"><span class="lang-ru">Кухня</span><span class="lang-en">About</span></a>
+    <a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io" class="nav-link">GitHub</a>
+    <button id="langToggle" class="lang-toggle" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+<main>
+<article class="article">
+  <p class="kicker"><span class="badge"><span class="lang-ru">ИИ</span><span class="lang-en">AI</span></span> &middot; 2026-12-10 &middot; <a href="index.html"><span class="lang-ru">весь выпуск</span><span class="lang-en">full edition</span></a></p>
+  <h1><span class="lang-ru">Ideogram выпустила локальную модель 4.6 Dev для генерации и правки изображений</span><span class="lang-en">Ideogram releases 4.6 Dev for local image generation and editing</span></h1>
+  <p class="dek big"><span class="lang-ru">Девятимиллиардную модель можно запускать локально, но веса имеют отдельные коммерческие ограничения.</span><span class="lang-en">The nine billion parameter model runs locally, but its weights carry separate commercial restrictions.</span></p>
+  <div class="rating-widget" data-feedback-id="https://t.me/xor_journal/10703" data-feedback-title="Ideogram выпустила локальную модель 4.6 Dev для генерации и правки изображений" data-feedback-rubric="ai"></div>
+
+
+  <div class="prose lang-ru"><p>Ideogram <a href="https://ideogram.ai/models/4.6-dev/">представила</a> 4.6 Dev — модель для генерации и редактирования изображений, которую можно запускать на собственном оборудовании. В ней около 9,3 миллиарда параметров. Компания перечисляет работу с текстовыми запросами, референсами из нескольких изображений и правку существующей картинки. Заявленное максимальное разрешение — 4096 × 4096 пикселей. Новость заметили в xor_journal; технические характеристики и условия доступа сверены с материалами Ideogram.</p>
+<p>Требования к памяти зависят от формата весов: примерно 38 ГБ для bf16, 21 ГБ для fp8 и 14 ГБ для nf4. Поэтому квантованную версию можно разместить на видеокарте с 24 ГБ памяти, хотя скорость и качество будут зависеть от устройства и режима запуска. Код проекта <a href="https://github.com/ideogram-oss/ideogram4.6">размещён на GitHub</a>. Для получения весов на Hugging Face нужно принять условия доступа; простое наличие репозитория не означает, что любой вариант модели свободно доступен без условий.</p>
+<p>Здесь особенно важна лицензия. Код опубликован под Apache 2.0, но веса имеют отдельные правила: коммерческое применение разрешено компаниям с годовой выручкой меньше одного миллиона долларов; для остальных требуется иное соглашение. Поэтому привычное слово «открытая» описывает доступность кода и части весов, но не даёт универсального права использовать модель в любом бизнесе. Перед внедрением условия следует читать именно для весов.</p>
+<p>Некоторые сравнения, появившиеся вокруг анонса, относятся к облачному продукту Ideogram 4.6 Precise Edit. Это не тот же объект, что локальная 4.6 Dev. Нельзя переносить место облачного сервиса в тесте многошагового редактирования на только что опубликованные веса без отдельного измерения.</p>
+<h3>Почему это важно</h3>
+<p>Локальный запуск даёт студиям и разработчикам больше контроля над изображениями и данными. Но для реального выбора модели нужны собственные тесты качества, скорость на доступном оборудовании и проверка лицензии. Одного заявления о разрешении 4K для этого недостаточно.</p></div>
+  <div class="prose lang-en"><p>Ideogram <a href="https://ideogram.ai/models/4.6-dev/">introduced</a> 4.6 Dev, an image generation and editing model that can run on a user's own hardware. It has roughly 9.3 billion parameters. The company lists text prompts, references from multiple images, and edits to existing pictures among its capabilities. The stated maximum resolution is 4096 by 4096 pixels. The story appeared in xor_journal; specifications and access terms were checked against Ideogram's own materials.</p>
+<p>Memory requirements depend on the weight format: approximately 38 GB for bf16, 21 GB for fp8, and 14 GB for nf4. A quantized version can therefore fit on a 24 GB graphics card, although speed and output quality will vary with the hardware and configuration. The project <a href="https://github.com/ideogram-oss/ideogram4.6">code is on GitHub</a>. Accessing the weights on Hugging Face requires accepting its terms. A public code repository does not mean every model variant is available without conditions.</p>
+<p>The license distinction is especially important here. The code is under Apache 2.0, while the weights have separate terms: commercial use is allowed for businesses with less than one million dollars in annual revenue, and larger businesses need another agreement. Calling the release open describes access to code and certain weights, but does not confer an unrestricted right to deploy it in every commercial product. Teams should read the weight license before adoption.</p>
+<p>Some comparisons circulating with the launch concern the hosted Ideogram 4.6 Precise Edit product. That is not the same object as locally released 4.6 Dev. A ranking earned by the hosted product on a multistep editing benchmark cannot be assigned to these downloadable weights without a separate measurement.</p>
+<h3>Why it matters</h3>
+<p>Local inference gives studios and developers more control over images and data. A real purchasing or deployment decision still needs tests of quality, speed on available hardware, and license compliance. A 4K resolution claim alone cannot settle those questions.</p></div>
+  <p class="srcline"><span class="lang-ru">Первоисточник:</span><span class="lang-en">Primary source:</span> <a href="https://ideogram.ai/models/4.6-dev/">https://ideogram.ai/models/4.6-dev/</a><br><span class="lang-ru">Обнаружено через:</span><span class="lang-en">Found via:</span> <a href="https://t.me/xor_journal/10703">https://t.me/xor_journal/10703</a></p>
+</article>
+</main>
+<footer>
+  <p class="lang-ru">Автор проекта: <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>. Утренний выпуск собирается из проверенных источников.</p>
+  <p class="lang-en">A morning edition by <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>, grounded in verified sources.</p>
+  <p><a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io">DASHKA WIRE</a> &middot; <a href="https://github.com/ADanMan/frontier-wire">Основа: Frontier Wire</a> &middot; MIT</p>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

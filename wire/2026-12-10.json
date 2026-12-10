@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "moon-likho-kaspersky-2026-12-09",
+      "published": "2026-12-09",
+      "rubric": "security",
+      "title_ru": "Kaspersky описала ранние кампании группы Moon Likho",
+      "title_en": "Kaspersky details Moon Likho's earlier campaigns",
+      "summary_ru": "Обнаружено в antiinfosec; сверено с отчётом Kaspersky. Исследователи проследили активность группы с 2017 года. Первая часть разбора посвящена майнерам, распространявшимся до 2022 года через пиратские игровые торренты. Сведения о более поздней слежке будут подробно разобраны отдельно.",
+      "summary_en": "Spotted via antiinfosec and checked against Kaspersky's report. Researchers trace the group to 2017. Part one focuses on miners distributed through pirated game torrents before 2022; later surveillance activity is reserved for a subsequent report.",
+      "source": "https://t.me/antiinfosec/334",
+      "primary_source": "https://securelist.ru/tr/moon-likho-part-1-miners-and-moontitle/117968/",
+      "primary_verified": true
+    },
+    {
+      "id": "caspian-raven-checkpoint-2026-12-09",
+      "published": "2026-12-09",
+      "rubric": "security",
+      "title_ru": "Check Point исследовала кампанию Caspian Raven против энергетики и обороны",
+      "title_en": "Check Point investigates Caspian Raven targeting energy and defense",
+      "summary_ru": "Обнаружено в antiinfosec; первоисточник — исследование Check Point. Компания связывает шпионскую кампанию с целями в энергетике, обороне и авиации Кавказско-Каспийского региона; описывает туннели SSH и Cloudflare и сбор почты. Русскоязычные признаки не доказывают государственную принадлежность атакующих.",
+      "summary_en": "Spotted via antiinfosec and checked against Check Point's research. The company describes an espionage campaign targeting energy, defense, and aviation in the Caspian and Caucasus region, using SSH and Cloudflare tunnels and collecting email. Russian language indicators do not establish state attribution.",
+      "source": "https://t.me/antiinfosec/333",
+      "primary_source": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+      "primary_verified": true
+    },
+    {
+      "id": "microsoft-ai-safety-proposal-2026-12-08",
+      "published": "2026-12-08",
+      "rubric": "people",
+      "title_ru": "Microsoft предложила Конгрессу США рамку безопасности ИИ",
+      "title_en": "Microsoft asks US Congress for AI safety legislation",
+      "summary_ru": "Обнаружено в addmeto; проверено по обращению президента Microsoft Брэда Смита от 8 декабря. Компания призывает принять двухпартийный закон в первой половине 2027 года и предлагает правила оценки моделей, надзора, проверки облачных клиентов и реагирования на инциденты. Закон пока не принят.",
+      "summary_en": "Spotted via addmeto and checked against Microsoft president Brad Smith's December 8 statement. The company calls for bipartisan legislation in the first half of 2027, including model evaluation, oversight, cloud customer checks, and incident response. No such law has been passed.",
+      "source": "https://t.me/addmeto/6242",
+      "primary_source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "primary_verified": true
+    }
+  ]
+}

@@ -2,6 +2,132 @@
 
 
 
+===== EDITION 13 — 2026-12-10 =====
+
+## От редакции
+
+В выпуске — рабочие ИИ-агенты Google, открытая исследовательская модель Meta для сигналов мозга и модель Ideogram для локальной генерации изображений. У каждого анонса есть важные границы доступности или лицензии; они указаны в статьях. В короткой ленте — исследования кибератак и предложение Microsoft о регулировании ИИ.
+
+## Editorial
+
+This edition covers Google's workplace agents, Meta's research model for brain signals, and Ideogram's locally runnable image model. Each announcement comes with material availability or licensing limits, explained in the stories. The short wire covers cybersecurity research and Microsoft's proposed AI safety rules.
+
+
+----- 01-google-workspace-agents (ai) — primary: https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace -----
+
+## Русская версия
+
+Google [представила](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) Gemini agent и minis для Workspace 9 декабря. Первый превращает запрос пользователя в последовательность действий в рабочих приложениях. Вместо отдельного ответа в чате агент может подготовить материалы, обратиться к документам и выполнить части задачи в доступных ему сервисах. Google описывает это как начало распространения функции, а не как включение для каждого аккаунта одновременно. Новость обнаружена в канале «Альфа Тренды».
+
+Minis — более специализированные помощники. Командный mini задуман как отдельный участник рабочего процесса: у него может быть собственная учётная запись, почта, Drive, Calendar и облачный компьютер. Команда задаёт ему роль и пределы доступа, после чего может поручать повторяющиеся операции. Это отличается от обычного общего промпта: мини-агент сохраняет рабочий контекст и взаимодействует с приложениями от своего имени. Важная граница — доступ к частным данным не выдаётся автоматически, а действия с внешней коммуникацией требуют явного разрешения.
+
+Доступность зависит от тарифа и этапа запуска. Gemini agent начинает появляться у новых клиентов Business Standard и Business Plus, а также у части Business Starter. Для существующих клиентов включение будет поэтапным. Командные minis пока представлены в предварительном доступе; персональные minis и более широкая совместная работа заявлены на будущее. В корпоративных настройках командные minis по умолчанию выключены администратором. Поэтому формулировка «Google уже выдала каждому сотруднику ИИ-коллегу» была бы преждевременной.
+
+### Почему это важно
+
+Google перемещает ИИ из окна чата в инфраструктуру повседневной работы. Собственные аккаунты и инструменты делают агента ближе к реальному участнику команды, но повышают значение прав доступа, журналов действий и подтверждения внешних операций. Практическую пользу и безопасность можно будет оценить после расширения доступа и на конкретных рабочих сценариях.
+
+## English version
+
+Google [announced](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) Gemini agent and minis for Workspace on December 9. The agent turns a user's request into a sequence of actions across workplace apps. Rather than producing only a chat answer, it can prepare materials, consult documents, and carry out parts of a task in services it is allowed to use. Google describes a rollout, not an instant switch for every Workspace account. The story was spotted through the Alfa Trends Telegram channel.
+
+Minis are more specialized assistants. A team mini is designed to take part in a workflow under its own identity: it can have an account, email, Drive, Calendar, and a cloud computer. A team defines its role and access limits, then assigns repeated operations. That is different from sharing a prompt template, because the mini keeps a work context and interacts with apps under its own identity. The boundaries matter: it starts without access to private data, and external communications require explicit approval.
+
+Availability depends on both the subscription and the phase of release. Gemini agent is starting to reach new Business Standard and Business Plus customers, along with some Business Starter customers. Existing customers will be added in stages. Team minis are in preview; personal minis and broader collaboration are future plans. In enterprise settings, administrators have team minis disabled by default. It would therefore be misleading to say that every employee already has an AI coworker today.
+
+### Why it matters
+
+Google is moving AI from a chat window into the infrastructure of everyday work. An agent with its own account and tools looks more like an actual team participant, which makes access controls, action logs, and approval for outside communication especially consequential. Its practical value and safeguards will become clearer as access expands and teams test specific workflows.
+
+
+----- 02-meta-universal-brain (ai) — primary: https://github.com/facebookresearch/universal-brain -----
+
+## Русская версия
+
+Исследователи Meta FAIR [опубликовали](https://github.com/facebookresearch/universal-brain) код, веса и описание Universal Brain Model. Это попытка обучить одну базовую модель представлениям, полученным разными способами измерения активности мозга. В проект включены электроэнцефалография (EEG), магнитоэнцефалография (MEG), внутричерепная электрофизиология (iEEG), функциональная МРТ (fMRI) и функциональная спектроскопия ближнего инфракрасного диапазона (fNIRS). У методов разные временные и пространственные свойства, поэтому модель использует отдельные входные слои, а затем общую архитектуру.
+
+Команда сообщает о предварительном обучении на 113 тысячах часов записей. Для оценки она собрала NeuralBench: 74 задачи и сравнение с 60 моделями. По данным самих авторов, Universal Brain Model заняла первое место на каждом типе устройства в их наборе тестов. Это утверждение о конкретном исследовательском бенчмарке; оно не доказывает превосходство для всех больниц, пациентов или экспериментальных протоколов. Независимую проверку на других наборах данных ещё предстоит провести.
+
+Опубликованы контрольные точки размеров xtiny, tiny, small и base. Упомянутая в материалах большая версия на 308 миллионов параметров пока не выложена. Авторы также уточняют, что доступные веса обучались на подмножестве исследований, поэтому цифры из работы и доступный для скачивания комплект не следует считать одним и тем же результатом. Код распространяется по MIT, а веса — по CC BY-NC 4.0, то есть с ограничением на коммерческое использование. Потенциальным пользователям стоит отдельно проверить условия каждого компонента.
+
+### Почему это важно
+
+Общий подход может упростить перенос методов анализа между лабораториями, которым доступны разные приборы и объёмы данных. Но это исследовательская модель, а не диагностический инструмент. Практическая ценность будет зависеть от независимых воспроизведений, проверки на смещениях данных и применимости к конкретной задаче.
+
+## English version
+
+Meta FAIR researchers [released](https://github.com/facebookresearch/universal-brain) code, weights, and documentation for the Universal Brain Model. The project tries to train one foundation model on representations obtained through different ways of recording brain activity. It covers electroencephalography (EEG), magnetoencephalography (MEG), intracranial electrophysiology (iEEG), functional MRI (fMRI), and functional near infrared spectroscopy (fNIRS). These methods differ sharply in time and spatial resolution, so the system uses separate input layers before passing signals into a shared architecture.
+
+The team reports pretraining on 113,000 hours of recordings. It evaluates the model with NeuralBench, which contains 74 tasks and comparisons with 60 models. According to the authors, their model ranked first for every device type in that benchmark. This is a result on a particular research test suite, not evidence that the system outperforms alternatives in every hospital, patient population, or experimental protocol. Independent testing on other datasets is still needed.
+
+Checkpoints labeled xtiny, tiny, small, and base are available. A larger 308 million parameter version discussed in the project materials has not been released. The researchers also say the published checkpoints were trained on a subset of the studies. Readers should therefore avoid treating every number in the research report as a measured result for the downloadable package. The code uses the MIT license, while the weights use CC BY-NC 4.0, which restricts commercial use. Anyone deploying the model should check the terms for each component.
+
+### Why it matters
+
+A shared approach could make it easier for laboratories with different equipment and data volumes to transfer analysis methods. For now, this is a research model, not a medical diagnostic device. Its practical value depends on independent reproduction, tests for dataset bias, and performance on specific real tasks.
+
+
+----- 03-ideogram-4-6-dev (ai) — primary: https://ideogram.ai/models/4.6-dev/ -----
+
+## Русская версия
+
+Ideogram [представила](https://ideogram.ai/models/4.6-dev/) 4.6 Dev — модель для генерации и редактирования изображений, которую можно запускать на собственном оборудовании. В ней около 9,3 миллиарда параметров. Компания перечисляет работу с текстовыми запросами, референсами из нескольких изображений и правку существующей картинки. Заявленное максимальное разрешение — 4096 × 4096 пикселей. Новость заметили в xor_journal; технические характеристики и условия доступа сверены с материалами Ideogram.
+
+Требования к памяти зависят от формата весов: примерно 38 ГБ для bf16, 21 ГБ для fp8 и 14 ГБ для nf4. Поэтому квантованную версию можно разместить на видеокарте с 24 ГБ памяти, хотя скорость и качество будут зависеть от устройства и режима запуска. Код проекта [размещён на GitHub](https://github.com/ideogram-oss/ideogram4.6). Для получения весов на Hugging Face нужно принять условия доступа; простое наличие репозитория не означает, что любой вариант модели свободно доступен без условий.
+
+Здесь особенно важна лицензия. Код опубликован под Apache 2.0, но веса имеют отдельные правила: коммерческое применение разрешено компаниям с годовой выручкой меньше одного миллиона долларов; для остальных требуется иное соглашение. Поэтому привычное слово «открытая» описывает доступность кода и части весов, но не даёт универсального права использовать модель в любом бизнесе. Перед внедрением условия следует читать именно для весов.
+
+Некоторые сравнения, появившиеся вокруг анонса, относятся к облачному продукту Ideogram 4.6 Precise Edit. Это не тот же объект, что локальная 4.6 Dev. Нельзя переносить место облачного сервиса в тесте многошагового редактирования на только что опубликованные веса без отдельного измерения.
+
+### Почему это важно
+
+Локальный запуск даёт студиям и разработчикам больше контроля над изображениями и данными. Но для реального выбора модели нужны собственные тесты качества, скорость на доступном оборудовании и проверка лицензии. Одного заявления о разрешении 4K для этого недостаточно.
+
+## English version
+
+Ideogram [introduced](https://ideogram.ai/models/4.6-dev/) 4.6 Dev, an image generation and editing model that can run on a user's own hardware. It has roughly 9.3 billion parameters. The company lists text prompts, references from multiple images, and edits to existing pictures among its capabilities. The stated maximum resolution is 4096 by 4096 pixels. The story appeared in xor_journal; specifications and access terms were checked against Ideogram's own materials.
+
+Memory requirements depend on the weight format: approximately 38 GB for bf16, 21 GB for fp8, and 14 GB for nf4. A quantized version can therefore fit on a 24 GB graphics card, although speed and output quality will vary with the hardware and configuration. The project [code is on GitHub](https://github.com/ideogram-oss/ideogram4.6). Accessing the weights on Hugging Face requires accepting its terms. A public code repository does not mean every model variant is available without conditions.
+
+The license distinction is especially important here. The code is under Apache 2.0, while the weights have separate terms: commercial use is allowed for businesses with less than one million dollars in annual revenue, and larger businesses need another agreement. Calling the release open describes access to code and certain weights, but does not confer an unrestricted right to deploy it in every commercial product. Teams should read the weight license before adoption.
+
+Some comparisons circulating with the launch concern the hosted Ideogram 4.6 Precise Edit product. That is not the same object as locally released 4.6 Dev. A ranking earned by the hosted product on a multistep editing benchmark cannot be assigned to these downloadable weights without a separate measurement.
+
+### Why it matters
+
+Local inference gives studios and developers more control over images and data. A real purchasing or deployment decision still needs tests of quality, speed on available hardware, and license compliance. A 4K resolution claim alone cannot settle those questions.
+
+
+----- moon-likho-kaspersky-2026-12-09 (security) — primary: https://securelist.ru/tr/moon-likho-part-1-miners-and-moontitle/117968/ -----
+
+Kaspersky описала ранние кампании группы Moon Likho
+
+Обнаружено в antiinfosec; сверено с отчётом Kaspersky. Исследователи проследили активность группы с 2017 года. Первая часть разбора посвящена майнерам, распространявшимся до 2022 года через пиратские игровые торренты. Сведения о более поздней слежке будут подробно разобраны отдельно.
+Kaspersky details Moon Likho's earlier campaigns
+
+Spotted via antiinfosec and checked against Kaspersky's report. Researchers trace the group to 2017. Part one focuses on miners distributed through pirated game torrents before 2022; later surveillance activity is reserved for a subsequent report.
+
+
+----- caspian-raven-checkpoint-2026-12-09 (security) — primary: https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/ -----
+
+Check Point исследовала кампанию Caspian Raven против энергетики и обороны
+
+Обнаружено в antiinfosec; первоисточник — исследование Check Point. Компания связывает шпионскую кампанию с целями в энергетике, обороне и авиации Кавказско-Каспийского региона; описывает туннели SSH и Cloudflare и сбор почты. Русскоязычные признаки не доказывают государственную принадлежность атакующих.
+Check Point investigates Caspian Raven targeting energy and defense
+
+Spotted via antiinfosec and checked against Check Point's research. The company describes an espionage campaign targeting energy, defense, and aviation in the Caspian and Caucasus region, using SSH and Cloudflare tunnels and collecting email. Russian language indicators do not establish state attribution.
+
+
+----- microsoft-ai-safety-proposal-2026-12-08 (people) — primary: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ -----
+
+Microsoft предложила Конгрессу США рамку безопасности ИИ
+
+Обнаружено в addmeto; проверено по обращению президента Microsoft Брэда Смита от 8 декабря. Компания призывает принять двухпартийный закон в первой половине 2027 года и предлагает правила оценки моделей, надзора, проверки облачных клиентов и реагирования на инциденты. Закон пока не принят.
+Microsoft asks US Congress for AI safety legislation
+
+Spotted via addmeto and checked against Microsoft president Brad Smith's December 8 statement. The company calls for bipartisan legislation in the first half of 2027, including model evaluation, oversight, cloud customer checks, and incident response. No such law has been passed.
+
+
 ===== EDITION 12 — 2026-12-07 =====
 
 ## От редакции

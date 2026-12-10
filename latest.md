@@ -1,17 +1,21 @@
-# dashka-wire — latest edition №12 (2026-12-07)
+# dashka-wire — latest edition №13 (2026-12-10)
 
-## Edible robot rolls 16 centimeters without electronics / Робот из печенья и желатина проехал 16 сантиметров без электроники
-rubric: physical_ai · primary: https://www.nature.com/articles/s41467-026-79994-5_reference.pdf · via: https://t.me/alfa_trends/1725
-markdown: https://darabelenkova1286-tech.github.io/e/2026-12-07/01-edible-robot.md
+## Google introduces Gemini agent and team minis in Workspace / Google вводит агента Gemini и командные minis в Workspace
+rubric: ai · primary: https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace · via: https://t.me/alfa_trends/1737
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-10/01-google-workspace-agents.md
 
-## Game-Anything turns a learning topic into a browser game / Game-Anything превращает учебную тему в браузерную игру
-rubric: ai · primary: https://github.com/HKUDS/Game-Anything · via: https://t.me/xor_journal/10671
-markdown: https://darabelenkova1286-tech.github.io/e/2026-12-07/02-game-anything.md
+## Meta opens a research model for several kinds of brain signals / Meta открыла исследовательскую модель для нескольких видов сигналов мозга
+rubric: ai · primary: https://github.com/facebookresearch/universal-brain · via: https://t.me/anti_agi/2386
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-10/02-meta-universal-brain.md
 
-## Google opens limited access to its Pillowfort game builder / Google открыла ограниченный доступ к конструктору игр Pillowfort
-rubric: ai · primary: https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ · via: https://t.me/alfa_trends/1722
-markdown: https://darabelenkova1286-tech.github.io/e/2026-12-07/03-google-pillowfort.md
+## Ideogram releases 4.6 Dev for local image generation and editing / Ideogram выпустила локальную модель 4.6 Dev для генерации и правки изображений
+rubric: ai · primary: https://ideogram.ai/models/4.6-dev/ · via: https://t.me/xor_journal/10703
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-10/03-ideogram-4-6-dev.md
 
 ## More in the wire
-- Anything закрывает конструктор ИИ-приложений и хостинг / Anything is winding down its AI app builder and hosting · 2026-12-06
-  primary: https://www.anything.com/docs/closure · via: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+- Kaspersky описала ранние кампании группы Moon Likho / Kaspersky details Moon Likho's earlier campaigns · 2026-12-09
+  primary: https://securelist.ru/tr/moon-likho-part-1-miners-and-moontitle/117968/ · via: https://t.me/antiinfosec/334
+- Check Point исследовала кампанию Caspian Raven против энергетики и обороны / Check Point investigates Caspian Raven targeting energy and defense · 2026-12-09
+  primary: https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/ · via: https://t.me/antiinfosec/333
+- Microsoft предложила Конгрессу США рамку безопасности ИИ / Microsoft asks US Congress for AI safety legislation · 2026-12-08
+  primary: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ · via: https://t.me/addmeto/6242
