@@ -4,6 +4,7 @@
   {"id":"theinformation","name":"The Information · Technology","url":"https://www.theinformation.com/technology","kind":"manual","tier":"main","note":"Облачный редактор открывает страницу отдельно; полный текст может быть закрыт подпиской."},
   {"id":"futurism","name":"Futurism","url":"https://futurism.com/","kind":"manual","tier":"main"},
   {"id":"bbc","name":"BBC Technology","url":"https://www.bbc.co.uk/news/technology","kind":"manual","tier":"main","note":"Облачный редактор просматривает раздел напрямую, без RSS."},
+  {"id":"nytimes","name":"The New York Times · Technology","url":"https://www.nytimes.com/section/technology","kind":"manual","tier":"main","submitted_article":"https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html","note":"Источник может отвечать 403 при автоматическом чтении. Сверяйте полный текст и первоисточник; указанную читателем статью о Kodak проверьте отдельно, не публикуйте по одной ссылке."},
   {"id":"addmeto","name":"addmeto","url":"https://t.me/s/addmeto","kind":"telegram","tier":"main"},
   {"id":"xor_journal","name":"xor_journal","url":"https://t.me/s/xor_journal","kind":"telegram","tier":"main"},
   {"id":"alfa_trends","name":"Альфа Тренды","url":"https://t.me/s/alfa_trends","kind":"telegram","tier":"main","attribution":"Новости из ТГ Альфы"},

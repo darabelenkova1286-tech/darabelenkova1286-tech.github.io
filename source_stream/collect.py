@@ -69,6 +69,8 @@ def valid(source_id: str, url: str) -> bool:
         return host == "www.theverge.com" and bool(re.fullmatch(r"/[^/]+/\d{5,9}/[^/]+", path))
     if source_id == "theinformation":
         return host == "www.theinformation.com" and path.startswith("/articles/")
+    if source_id == "nytimes":
+        return host == "www.nytimes.com" and bool(re.fullmatch(r"/20\d\d/\d\d/\d\d/[^/]+/[^/]+", path))
     if source_id == "futurism":
         return host == "futurism.com" and len(path.strip("/").split("/")) == 2 and not path.startswith("/author/")
     if source_id == "bbc":
@@ -95,7 +97,7 @@ def collect_web(source: dict) -> tuple[list[dict], str]:
             continue
         seen.add(url)
         published = None
-        if source["id"] == "techcrunch":
+        if source["id"] in ("techcrunch", "nytimes"):
             m = re.search(r"/(20\d\d)/(\d\d)/(\d\d)/", url)
             if m:
                 published = "-".join(m.groups())
