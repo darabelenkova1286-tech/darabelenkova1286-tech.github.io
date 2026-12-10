@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-10T14:42:36+00:00",
+  "updated_at": "2026-12-10T15:19:49+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1053641/ifixit-workbench-mobile-app-track-device-maintenance-fixbot-ai",
+      "title": "iFixit’s Workbench helps keep you proactive about maintaining your devices.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/841252/ifixit-fixbot-hands-on-ai-chatbot",
+      "title": "iFixit’s AI FixBot",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1053666/its-been-six-years-chooms",
+      "title": "It’s been six years, chooms.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
+      "title": "“THEY AI-GOTH-CHICK-IFIED ME”: Scammers Are Stealing Women’s Bodies and Turning Them Into AI Goth Girl Influencers",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49981-ceo-anthropic-dario-amodei-stal-chelovekom-goda-po-versii-zhurnala-time",
+      "title": "CEO Anthropic Дарио Амодеи стал человеком года по версии журнала Time",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "published": "2026-12-10T14:58:02+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
       "title": "How do you capture a data center?",
@@ -3232,16 +3302,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices",
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-      "published": "2026-12-08T14:56:14+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-08T20:30:11+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/anti_agi/2381",
       "title": "Уходя, оставьте контекст Чем дольше пользуешься одним ИИ-ассистентом, тем меньше хочется переходить на другой. Даже если конкурент объективно поумнел. Этому-то ты уже полгода объяснял, как правильно работать с документами, каким источникам доверять и куда ему засунуть свои длинные тире. OpenAI, Microsoft, Nvidia и Notion объединились , чтобы облегч",
       "published": "2026-12-08T14:45:20+00:00",
@@ -3739,6 +3799,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "published": "2026-12-08",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-08T20:30:11+00:00",
       "attribution": ""
     },
     {
@@ -51529,22 +51599,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 62,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 69,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "found": 71,
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "futurism",
@@ -51552,7 +51622,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "bbc",
@@ -51560,7 +51630,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
+    },
+    {
+      "id": "nytimes",
+      "name": "The New York Times · Technology",
+      "status": "unavailable",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "addmeto",
@@ -51568,7 +51645,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "xor_journal",
@@ -51576,7 +51653,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "alfa_trends",
@@ -51584,7 +51661,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "antiinfosec",
@@ -51592,7 +51669,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "antidigital",
@@ -51600,7 +51677,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "anti_agi",
@@ -51608,7 +51685,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -51616,7 +51693,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -51624,14 +51701,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     },
     {
       "id": "rozetked",
@@ -51639,7 +51716,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-10T14:42:36+00:00"
+      "checked_at": "2026-12-10T15:19:49+00:00"
     }
   ]
 }
