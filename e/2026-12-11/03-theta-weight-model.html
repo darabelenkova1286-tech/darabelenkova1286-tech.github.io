@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theta учится на весах других нейросетей - dashka-wire</title>
+<meta name="description" content="Researchers trained on 50,000 open models and demonstrated reconstruction and optimization in a latent space.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="canonical" href="https://darabelenkova1286-tech.github.io/e/2026-12-11/03-theta-weight-model.html">
+<link rel="alternate" type="application/rss+xml" title="dashka-wire" href="https://darabelenkova1286-tech.github.io/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Theta learns from other neural networks' weights", "alternativeHeadline": "Theta учится на весах других нейросетей", "datePublished": "2026-12-11", "inLanguage": ["ru", "en"], "isBasedOn": "https://weightspacelabs.ai/theta/", "author": {"@type": "Organization", "name": "dashka-wire (automated)", "url": "https://darabelenkova1286-tech.github.io/"}, "publisher": {"@type": "Person", "name": "darabelenkova1286-tech", "url": "https://github.com/darabelenkova1286-tech"}, "mainEntityOfPage": "https://darabelenkova1286-tech.github.io/e/2026-12-11/03-theta-weight-model.html"}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <a class="brand" href="../../index.html"><img class="logo" src="../../assets/logo.svg" alt="">DASHKA WIRE</a>
+  <nav>
+    <a href="../../archive.html" class="nav-link"><span class="lang-ru">Архив</span><span class="lang-en">Archive</span></a>
+    <a href="../../about.html" class="nav-link"><span class="lang-ru">Кухня</span><span class="lang-en">About</span></a>
+    <a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io" class="nav-link">GitHub</a>
+    <button id="langToggle" class="lang-toggle" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+<main>
+<article class="article">
+  <p class="kicker"><span class="badge"><span class="lang-ru">ИИ</span><span class="lang-en">AI</span></span> &middot; 2026-12-11 &middot; <a href="index.html"><span class="lang-ru">весь выпуск</span><span class="lang-en">full edition</span></a></p>
+  <h1><span class="lang-ru">Theta учится на весах других нейросетей</span><span class="lang-en">Theta learns from other neural networks&#x27; weights</span></h1>
+  <p class="dek big"><span class="lang-ru">Исследователи обучили модель на 50 тысячах открытых сетей и показали реконструкцию и настройку в латентном пространстве.</span><span class="lang-en">Researchers trained on 50,000 open models and demonstrated reconstruction and optimization in a latent space.</span></p>
+  <div class="rating-widget" data-feedback-id="https://t.me/anti_agi/2393" data-feedback-title="Theta учится на весах других нейросетей" data-feedback-rubric="ai"></div>
+
+
+  <div class="prose lang-ru"><p>Weight Space Labs и Университет Санкт-Галлена <a href="https://weightspacelabs.ai/theta/">представили</a> Theta 8 декабря; повод появился в anti_agi 11 декабря. Это экспериментальная модель, для которой обучающими данными служат не тексты или картинки, а веса других нейросетей. Авторы отобрали 50 тысяч открытых моделей из первоначального пула более 3,2 миллиона и обучили вариант Theta с тремя миллиардами параметров. Задача системы — преобразовывать параметры чужой сети в компактное представление и восстанавливать из него рабочие веса.</p>
+<p>Исследователи показывают несколько возможных применений. В их тесте близкие по назначению сети группируются рядом в пространстве представлений, что может помочь поиску похожих моделей. Сеть ResNet-50 после сжатия и восстановления сохранила работоспособность, но заметно потеряла точность: 60,4% правильных ответов top-1 на ImageNet против 76,3% у оригинала. После десяти шагов настройки результат вырос до 67,4%, всё ещё ниже исходного. Это важная граница демонстрации: реконструкция не означает полного сохранения качества.</p>
+<p>Другая проверка касается оптимизации небольшой свёрточной сети на CIFAR-10. Авторы сообщают, что движение в латентном пространстве Theta позволило достичь 66% тестовой точности за в 2,8 раза меньше шагов, чем оптимизация весов методом Adam в выбранной постановке. Сравнение зависит от архитектуры, данных и настроек эксперимента; его нельзя переносить на обучение больших языковых моделей. Команда опубликовала ссылку на код и веса, чтобы другие исследователи могли проверить результаты.</p>
+<h3>Почему это важно</h3>
+<p>Если параметры нейросети станут удобным типом данных, модели можно будет искать, сравнивать, сжимать и изменять новыми способами. Theta показывает исследовательский прототип такого подхода. Утверждение авторов о «первой» базовой модели весов следует считать их характеристикой проекта, а не доказательством, что обычное обучение моделей уже можно заменить генерацией весов.</p></div>
+  <div class="prose lang-en"><p>Weight Space Labs and the University of St. Gallen <a href="https://weightspacelabs.ai/theta/">introduced</a> Theta on December 8; the story appeared in anti_agi on December 11. It is an experimental model whose training data are not documents or images, but the weights of other neural networks. The researchers curated 50,000 open models from an initial pool of more than 3.2 million and trained a Theta variant with three billion parameters. The system maps another network's parameters into a compact representation and decodes that representation back into functioning weights.</p>
+<p>The team demonstrates several possible uses. In its tests, networks with related purposes cluster near each other in the learned space, potentially helping people find similar models. A ResNet-50 remained functional after compression and reconstruction, but its ImageNet top-1 accuracy fell to 60.4%, compared with 76.3% for the original. Ten refinement steps raised it to 67.4%, still below the starting point. That is a central limit of the demonstration: recovering a working network does not mean preserving its full quality.</p>
+<p>Another experiment optimizes a small convolutional network on CIFAR-10. The researchers report reaching 66% test accuracy in 2.8 times fewer steps by moving through Theta's latent space than by optimizing weights with Adam in their chosen setup. The comparison depends on the architecture, data, and experimental settings; it cannot be extrapolated to training large language models. The team links code and weights so that other researchers can investigate the results.</p>
+<h3>Why it matters</h3>
+<p>If network parameters become a useful data type in their own right, models could be searched, compared, compressed, and edited in new ways. Theta is a research prototype of that idea. The team's description of it as a first foundation model of weights is a claim about this project, not proof that conventional training can already be replaced by generating model weights.</p></div>
+  <p class="srcline"><span class="lang-ru">Первоисточник:</span><span class="lang-en">Primary source:</span> <a href="https://weightspacelabs.ai/theta/">https://weightspacelabs.ai/theta/</a><br><span class="lang-ru">Обнаружено через:</span><span class="lang-en">Found via:</span> <a href="https://t.me/anti_agi/2393">https://t.me/anti_agi/2393</a></p>
+</article>
+</main>
+<footer>
+  <p class="lang-ru">Автор проекта: <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>. Утренний выпуск собирается из проверенных источников.</p>
+  <p class="lang-en">A morning edition by <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>, grounded in verified sources.</p>
+  <p><a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io">DASHKA WIRE</a> &middot; <a href="https://github.com/ADanMan/frontier-wire">Основа: Frontier Wire</a> &middot; MIT</p>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "yandex-yact-humanoid-2026-12-11",
+      "published": "2026-12-11",
+      "rubric": "yandex",
+      "title_ru": "Яндекс показал управление гуманоидом через три точки",
+      "title_en": "Yandex demonstrates three-point humanoid control",
+      "summary_ru": "Новость обнаружена в официальном Telegram-канале Яндекса; он же служит проверенным первоисточником. Компания описывает систему YaCT: оператор надевает VR-шлем и берёт два контроллера, а движения остальных суставов рассчитываются автоматически. Полная статья блога недоступна инструменту, поэтому подробности и показатели эффективности не утверждаем.",
+      "summary_en": "Spotted in Yandex's official Telegram channel, which is also the verified primary statement. The company describes YaCT: an operator uses a VR headset and two controllers while the remaining joint movements are calculated automatically. The full blog text was unavailable, so no additional performance claims are made.",
+      "source": "https://t.me/autonomy_yandex/369",
+      "primary_source": "https://t.me/autonomy_yandex/369",
+      "primary_verified": true
+    },
+    {
+      "id": "storm-58-candidate-exomoons-2026-12-08",
+      "published": "2026-12-08",
+      "rubric": "first",
+      "title_ru": "JWST увидел признаки трёх возможных экзолун у STORM 58",
+      "title_en": "JWST data reveal three possible exomoons around STORM 58",
+      "summary_ru": "Повод обнаружен в Telegram-канале «Альфа Тренды», а первоисточник — работа на arXiv от 8 декабря. Авторы анализируют несколько провалов яркости молодого объекта массой около 8,5 масс Юпитера и считают три экзолуны возможным объяснением. Пылевые облака ещё не исключены; ни одна экзолуна пока не подтверждена однозначно.",
+      "summary_en": "Spotted via Alfa Trends and checked against the December 8 arXiv paper. Several dips in the light curve of a young object of roughly 8.5 Jupiter masses are consistent with three possible exomoons. Dust clumps remain an alternative, and no exomoon has been unambiguously confirmed.",
+      "source": "https://t.me/alfa_trends/1742",
+      "primary_source": "https://arxiv.org/abs/2612.13875",
+      "primary_verified": true,
+      "via": "Новости из ТГ Альфы"
+    },
+    {
+      "id": "idroid-ios-on-android-2026-12-11",
+      "published": "2026-12-11",
+      "rubric": "hardware",
+      "title_ru": "iDroid запускает iOS как приложение на Android, по заявлению авторов",
+      "title_en": "iDroid's developers say it runs iOS as an Android app",
+      "summary_ru": "Обнаружено в «Альфа Тренды» и сверено с репозиторием разработчика. Авторы показывают запуск iOS до домашнего экрана на arm64 без root и перепрошивки; прошивка загружается с серверов Apple. Проект находится в разработке: есть ограничения совместимости, требуется не менее 8 ГБ ОЗУ и 50 ГБ свободного места. Независимую работу на разных телефонах мы не проверяли.",
+      "summary_en": "Spotted via Alfa Trends and checked against the developer's repository. Its authors demonstrate iOS booting to the Home Screen on an arm64 Android phone without root or flashing, with firmware downloaded from Apple. The project remains work in progress, requires at least 8 GB of RAM and 50 GB of free storage, and has compatibility limits. We have not independently tested it across phones.",
+      "source": "https://t.me/alfa_trends/1741",
+      "primary_source": "https://github.com/tiann/iDroid",
+      "primary_verified": true,
+      "via": "Новости из ТГ Альфы"
+    },
+    {
+      "id": "pc-aquarium-monitor-2026-12-11",
+      "published": "2026-12-11",
+      "rubric": "hardware",
+      "title_ru": "PC Aquarium показывает нагрузку компьютера как аквариум",
+      "title_en": "PC Aquarium turns PC resource use into an aquarium",
+      "summary_ru": "Обнаружено в xor_journal; первоисточник — репозиторий проекта. Открытая Windows-утилита отображает процессы рыбами: размер соответствует памяти, скорость — нагрузке CPU, пузырьки — сетевым соединениям. Это визуализация работы ПК, а не инструмент диагностики производительности.",
+      "summary_en": "Spotted via xor_journal and checked against the project repository. The open Windows utility depicts processes as fish: size reflects memory use, speed reflects CPU use, and bubbles represent network connections. It is a visualization of PC activity, not a performance diagnostic tool.",
+      "source": "https://t.me/xor_journal/10714",
+      "primary_source": "https://github.com/ahmtsahin/pc-aquarium",
+      "primary_verified": true
+    },
+    {
+      "id": "icon-design-skill-2026-12-11",
+      "published": "2026-12-11",
+      "rubric": "ai",
+      "title_ru": "Опубликован открытый скилл для создания SVG-иконок",
+      "title_en": "An open skill for creating SVG icons is available",
+      "summary_ru": "Обнаружено в xor_journal и сверено с репозиторием Icon Design. Скилл рассчитан на Claude Code, Codex и Cursor: он изучает существующую систему иконок, создаёт SVG и предлагает проверку на светлой и тёмной темах. Репозиторий имеет лицензию MIT; качество результата зависит от задачи и проверки человеком.",
+      "summary_en": "Spotted via xor_journal and checked against the Icon Design repository. The skill targets Claude Code, Codex, and Cursor: it inspects an existing icon system, creates SVGs, and describes checks against light and dark themes. The repository uses the MIT license; output quality still depends on the task and human review.",
+      "source": "https://t.me/xor_journal/10717",
+      "primary_source": "https://github.com/Jaksenc/icon-design",
+      "primary_verified": true
+    }
+  ]
+}

@@ -2,6 +2,148 @@
 
 
 
+===== EDITION 14 — 2026-12-11 =====
+
+## От редакции
+
+Сегодня в центре выпуска — гуманоид, который выполняет трюки на скейтборде без камеры, прогноз IBM для квантового бизнеса и экспериментальная модель Theta, работающая с весами других нейросетей. В короткой ленте — новости Яндекса, смартфонов и астрономии. Для результатов исследований и коммерческих прогнозов отдельно указаны пределы проверки.
+
+## Editorial
+
+Today's edition leads with a humanoid performing skateboard tricks without a camera, IBM's quantum business forecast, and Theta, an experimental model that works with other neural networks' weights. The short wire covers Yandex robotics, phones, and astronomy. Research results and business projections are presented with their limits.
+
+
+----- 01-blind-skateboarder (physical_ai) — primary: https://arxiv.org/html/2612.11084v1 -----
+
+## Русская версия
+
+Исследователи из DFKI, Дармштадтского технического университета и Университета Тунцзи [описали](https://arxiv.org/html/2612.11084v1) систему управления гуманоидом Unitree G1, которая позволяет ему вставать на скейтборд, отталкиваться, держать баланс и выполнять трюки. Работа была размещена 7 декабря; повод для выпуска обнаружен 11 декабря в xor_journal. В наборе восемь навыков, включая олли, кикфлип и вращение доски. Авторы называют это, насколько им известно, первой демонстрацией трюков на скейтборде гуманоидным роботом. Это их формулировка, а не независимо подтверждённый мировой рекорд.
+
+«Без зрения» здесь имеет технический смысл. Алгоритм не получает изображения с камеры, положение доски, тактильные данные или показания датчиков усилия. Вместо этого он использует историю углов и скоростей суставов, данные инерциального датчика и собственные предыдущие команды. Когда стопа касается доски, изменение движения помогает определить нужную точку опоры. Перед трюком робот переставляет ноги в подходящее положение, как бы исследуя доску контактом. Авторы обучали отдельные политики для восьми навыков и постепенно расширяли условия, из которых робот должен суметь начать манёвр.
+
+Границы результата важны. В работе количественно оценены четыре навыка в симуляции по 100 случайным исходным положениям: посадка на доску удалась в 75% попыток, удержание баланса — в 89%, олли — в 91%, вращение доски — в 73%. На настоящем роботе показаны все восемь навыков, но сопоставимой статистики успешности для них пока нет. Авторы отдельно пишут, что дальнейшая проверка последовательного выполнения трюков продолжается.
+
+### Почему это важно
+
+Исследование показывает способ управлять контактом с подвижным предметом без внешней системы отслеживания. Это может быть полезно далеко за пределами скейтборда: роботу часто приходится понимать, где находится объект, через собственное движение. Пока результат остаётся исследовательской демонстрацией, а устойчивость в реальных условиях ещё надо измерить.
+
+## English version
+
+Researchers from DFKI, TU Darmstadt, and Tongji University [describe](https://arxiv.org/html/2612.11084v1) a controller that lets a Unitree G1 humanoid mount a skateboard, push, balance, and perform tricks. The paper was posted on December 7, and the story appeared in xor_journal on December 11. Its library has eight skills, including ollies, kickflips, and board rotations. The authors call this, to their knowledge, the first humanoid demonstration of skateboard tricks. That is the researchers' qualified claim, not an independently established world record.
+
+“Blind” has a specific technical meaning here. The control policy receives no camera image, measured board position, tactile sensing, or force sensor feedback. Instead, it uses a history of joint angles and velocities, inertial measurements, and its own earlier commands. Contact between a foot and the board changes the robot's motion, helping it find a useful foothold. Before each trick, it adjusts its feet into position, effectively probing the moving board through contact. The team trained separate policies for the eight skills and gradually widened the starting conditions from which each maneuver had to work.
+
+The limits of the result matter. The paper reports quantitative tests for four skills in simulation, each from 100 randomized initial states: mounting succeeded in 75% of trials, a manual in 89%, an ollie in 91%, and a pop shove-it in 73%. All eight skills were demonstrated on a physical robot, but comparable hardware success rates have not yet been reported. The authors say broader real-world evaluation, including sequences of tricks, remains in progress.
+
+### Why it matters
+
+The work offers a way to control contact with a moving object without an external tracking system. That idea could matter well beyond skateboarding: robots often need to learn where an object is by interacting with it. For now, this is a research demonstration, and robustness under varied real-world conditions still needs measurement.
+
+
+----- 02-ibm-quantum-business (business) — primary: https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade -----
+
+## Русская версия
+
+IBM [представила](https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade) инвесторам оценку будущего квантового бизнеса 10 декабря. Компания рассчитывает сформировать почти $5 млрд годового объёма заказов к 2030 году и видит потенциал $30 млрд годовой выручки в пределах десятилетия. Новость обнаружена в канале antidigital 11 декабря. Числа относятся к разным метрикам и горизонтам: портфель заказов не равен выручке, а долгосрочный «потенциал» не означает уже подписанные контракты или гарантированный результат.
+
+IBM связывает прогноз с несколькими направлениями сразу: вычислительным оборудованием, программной платформой, сервисами, производством и экосистемой партнёров. В пресс-релизе компания говорит примерно о 350 организациях, выполняющих квантовые задачи на её системах. Это свидетельствует о наличии клиентской базы, но не показывает, сколько из этих работ уже приносит коммерчески значимую выручку. Отдельно IBM напоминает о ранее объявленных инвестициях свыше $10 млрд за пять лет и о производственных планах; эти расходы тоже нельзя автоматически трактовать как будущую прибыль.
+
+Техническую основу прогноза IBM описывает через дорожную карту отказоустойчивых вычислений. Среди текущих систем компания выделяет процессор Nighthawk r2 со 120 кубитами; для следующего поколения заявлены более крупные конфигурации и соединение модулей. Это планы развития, а не доказательство, что универсальный отказоустойчивый квантовый компьютер уже работает. Показатели скорости и точности, приведённые в заявлении IBM, также являются данными самой компании и требуют оценки под конкретную задачу.
+
+### Почему это важно
+
+IBM впервые в этом сообщении связывает свою квантовую стратегию с конкретной крупной денежной целью. Для рынка это ориентир, за которым теперь можно следить: будут ли расти реальные заказы, повторяемая выручка и полезные применения. До тех пор оценку следует читать как прогноз руководства, а не как подтверждённый размер рынка.
+
+## English version
+
+IBM [presented](https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade) an investor forecast for its quantum business on December 10. The company expects nearly $5 billion in annual book of business by 2030 and sees potential for $30 billion in annual quantum revenue within a decade. The story was spotted through antidigital on December 11. These figures describe different measures and time frames: a book of business is not the same as recognized revenue, and long-term “potential” does not represent contracts already signed or a guaranteed outcome.
+
+IBM ties its forecast to several parts of the business at once: computing hardware, software, services, manufacturing, and its partner ecosystem. In its announcement, the company says roughly 350 organizations run quantum workloads on its systems. That indicates an existing customer network, but does not show how much of this activity already produces material commercial revenue. IBM also points to previously announced plans to invest more than $10 billion over five years and to expand manufacturing. Those expenditures should not automatically be read as future profit.
+
+For the technical foundation, IBM points to its roadmap toward fault-tolerant computing. Its current systems include the 120-qubit Nighthawk r2 processor; larger configurations and connections between modules are planned for the next generation. Those are development targets, not proof that a general fault-tolerant quantum computer is already running. Performance numbers in the release are IBM's own and still need to be judged against specific useful workloads.
+
+### Why it matters
+
+The announcement gives investors a large, concrete financial target against which to track IBM's quantum strategy. The meaningful tests will be growth in actual orders, recurring revenue, and useful applications. Until then, the figure should be understood as management's projection rather than an independently verified market size.
+
+
+----- 03-theta-weight-model (ai) — primary: https://weightspacelabs.ai/theta/ -----
+
+## Русская версия
+
+Weight Space Labs и Университет Санкт-Галлена [представили](https://weightspacelabs.ai/theta/) Theta 8 декабря; повод появился в anti_agi 11 декабря. Это экспериментальная модель, для которой обучающими данными служат не тексты или картинки, а веса других нейросетей. Авторы отобрали 50 тысяч открытых моделей из первоначального пула более 3,2 миллиона и обучили вариант Theta с тремя миллиардами параметров. Задача системы — преобразовывать параметры чужой сети в компактное представление и восстанавливать из него рабочие веса.
+
+Исследователи показывают несколько возможных применений. В их тесте близкие по назначению сети группируются рядом в пространстве представлений, что может помочь поиску похожих моделей. Сеть ResNet-50 после сжатия и восстановления сохранила работоспособность, но заметно потеряла точность: 60,4% правильных ответов top-1 на ImageNet против 76,3% у оригинала. После десяти шагов настройки результат вырос до 67,4%, всё ещё ниже исходного. Это важная граница демонстрации: реконструкция не означает полного сохранения качества.
+
+Другая проверка касается оптимизации небольшой свёрточной сети на CIFAR-10. Авторы сообщают, что движение в латентном пространстве Theta позволило достичь 66% тестовой точности за в 2,8 раза меньше шагов, чем оптимизация весов методом Adam в выбранной постановке. Сравнение зависит от архитектуры, данных и настроек эксперимента; его нельзя переносить на обучение больших языковых моделей. Команда опубликовала ссылку на код и веса, чтобы другие исследователи могли проверить результаты.
+
+### Почему это важно
+
+Если параметры нейросети станут удобным типом данных, модели можно будет искать, сравнивать, сжимать и изменять новыми способами. Theta показывает исследовательский прототип такого подхода. Утверждение авторов о «первой» базовой модели весов следует считать их характеристикой проекта, а не доказательством, что обычное обучение моделей уже можно заменить генерацией весов.
+
+## English version
+
+Weight Space Labs and the University of St. Gallen [introduced](https://weightspacelabs.ai/theta/) Theta on December 8; the story appeared in anti_agi on December 11. It is an experimental model whose training data are not documents or images, but the weights of other neural networks. The researchers curated 50,000 open models from an initial pool of more than 3.2 million and trained a Theta variant with three billion parameters. The system maps another network's parameters into a compact representation and decodes that representation back into functioning weights.
+
+The team demonstrates several possible uses. In its tests, networks with related purposes cluster near each other in the learned space, potentially helping people find similar models. A ResNet-50 remained functional after compression and reconstruction, but its ImageNet top-1 accuracy fell to 60.4%, compared with 76.3% for the original. Ten refinement steps raised it to 67.4%, still below the starting point. That is a central limit of the demonstration: recovering a working network does not mean preserving its full quality.
+
+Another experiment optimizes a small convolutional network on CIFAR-10. The researchers report reaching 66% test accuracy in 2.8 times fewer steps by moving through Theta's latent space than by optimizing weights with Adam in their chosen setup. The comparison depends on the architecture, data, and experimental settings; it cannot be extrapolated to training large language models. The team links code and weights so that other researchers can investigate the results.
+
+### Why it matters
+
+If network parameters become a useful data type in their own right, models could be searched, compared, compressed, and edited in new ways. Theta is a research prototype of that idea. The team's description of it as a first foundation model of weights is a claim about this project, not proof that conventional training can already be replaced by generating model weights.
+
+
+----- yandex-yact-humanoid-2026-12-11 (yandex) — primary: https://t.me/autonomy_yandex/369 -----
+
+Яндекс показал управление гуманоидом через три точки
+
+Новость обнаружена в официальном Telegram-канале Яндекса; он же служит проверенным первоисточником. Компания описывает систему YaCT: оператор надевает VR-шлем и берёт два контроллера, а движения остальных суставов рассчитываются автоматически. Полная статья блога недоступна инструменту, поэтому подробности и показатели эффективности не утверждаем.
+Yandex demonstrates three-point humanoid control
+
+Spotted in Yandex's official Telegram channel, which is also the verified primary statement. The company describes YaCT: an operator uses a VR headset and two controllers while the remaining joint movements are calculated automatically. The full blog text was unavailable, so no additional performance claims are made.
+
+
+----- pc-aquarium-monitor-2026-12-11 (hardware) — primary: https://github.com/ahmtsahin/pc-aquarium -----
+
+PC Aquarium показывает нагрузку компьютера как аквариум
+
+Обнаружено в xor_journal; первоисточник — репозиторий проекта. Открытая Windows-утилита отображает процессы рыбами: размер соответствует памяти, скорость — нагрузке CPU, пузырьки — сетевым соединениям. Это визуализация работы ПК, а не инструмент диагностики производительности.
+PC Aquarium turns PC resource use into an aquarium
+
+Spotted via xor_journal and checked against the project repository. The open Windows utility depicts processes as fish: size reflects memory use, speed reflects CPU use, and bubbles represent network connections. It is a visualization of PC activity, not a performance diagnostic tool.
+
+
+----- idroid-ios-on-android-2026-12-11 (hardware) — primary: https://github.com/tiann/iDroid -----
+
+iDroid запускает iOS как приложение на Android, по заявлению авторов
+
+Обнаружено в «Альфа Тренды» и сверено с репозиторием разработчика. Авторы показывают запуск iOS до домашнего экрана на arm64 без root и перепрошивки; прошивка загружается с серверов Apple. Проект находится в разработке: есть ограничения совместимости, требуется не менее 8 ГБ ОЗУ и 50 ГБ свободного места. Независимую работу на разных телефонах мы не проверяли.
+iDroid's developers say it runs iOS as an Android app
+
+Spotted via Alfa Trends and checked against the developer's repository. Its authors demonstrate iOS booting to the Home Screen on an arm64 Android phone without root or flashing, with firmware downloaded from Apple. The project remains work in progress, requires at least 8 GB of RAM and 50 GB of free storage, and has compatibility limits. We have not independently tested it across phones.
+
+
+----- icon-design-skill-2026-12-11 (ai) — primary: https://github.com/Jaksenc/icon-design -----
+
+Опубликован открытый скилл для создания SVG-иконок
+
+Обнаружено в xor_journal и сверено с репозиторием Icon Design. Скилл рассчитан на Claude Code, Codex и Cursor: он изучает существующую систему иконок, создаёт SVG и предлагает проверку на светлой и тёмной темах. Репозиторий имеет лицензию MIT; качество результата зависит от задачи и проверки человеком.
+An open skill for creating SVG icons is available
+
+Spotted via xor_journal and checked against the Icon Design repository. The skill targets Claude Code, Codex, and Cursor: it inspects an existing icon system, creates SVGs, and describes checks against light and dark themes. The repository uses the MIT license; output quality still depends on the task and human review.
+
+
+----- storm-58-candidate-exomoons-2026-12-08 (first) — primary: https://arxiv.org/abs/2612.13875 -----
+
+JWST увидел признаки трёх возможных экзолун у STORM 58
+
+Повод обнаружен в Telegram-канале «Альфа Тренды», а первоисточник — работа на arXiv от 8 декабря. Авторы анализируют несколько провалов яркости молодого объекта массой около 8,5 масс Юпитера и считают три экзолуны возможным объяснением. Пылевые облака ещё не исключены; ни одна экзолуна пока не подтверждена однозначно.
+JWST data reveal three possible exomoons around STORM 58
+
+Spotted via Alfa Trends and checked against the December 8 arXiv paper. Several dips in the light curve of a young object of roughly 8.5 Jupiter masses are consistent with three possible exomoons. Dust clumps remain an alternative, and no exomoon has been unambiguously confirmed.
+
+
 ===== EDITION 13 — 2026-12-10 =====
 
 ## От редакции
