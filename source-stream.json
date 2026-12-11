@@ -1,6 +1,816 @@
 {
-  "updated_at": "2026-12-10T15:19:49+00:00",
+  "updated_at": "2026-12-11T03:31:10+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "title": "Cryptography for normies",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+      "title": "Fallout season 3 streams in the summer",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "title": "The next BioShock is a new shooter called Memento Mori",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1054020/its-almost-time-for-the-game-awards",
+      "title": "It’s almost time for The Game Awards.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1054299/discords-faster-app-is-rolling-out-to-nitro-subscribers",
+      "title": "Discord’s faster app is rolling out to Nitro subscribers.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app",
+      "title": "ditches Electron and uses less RAM",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/science/1054220/spacexs-50-billion-data-center-advances-in-arizona",
+      "title": "SpaceX’s $50 billion data center advances in Arizona.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054185/mark-zuckerberg-is-expecting-his-fourth-child",
+      "title": "Mark Zuckerberg is expecting his fourth child.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1054057/do-you-miss-youtubes-original-ios-app-icon",
+      "title": "Do you miss YouTube’s original iOS app icon?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1054056/house-votes-to-ban-chinese-cars-but-senate-passage-is-not-guaranteed",
+      "title": "House votes to ban Chinese cars, but Senate passage is not guaranteed.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1054028/fisa-section-702-jensen-huang",
+      "title": "Another perk (?) of warrantless surveillance: the Nvidia fallout.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1054014/the-years-old-bioshock-games-just-got-some-nice-free-updates",
+      "title": "The years-old BioShock games just got some nice free updates.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053991/bluesky-now-lets-you-save-posts-as-images",
+      "title": "Bluesky now lets you save posts as images.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1053923/james-camerons-new-skydance-deal-includes-two-event-scale-theatrical-tentpoles-that-he-will-direct",
+      "title": "James Cameron’s new Skydance deal includes “two event-scale theatrical tentpoles” that he will direct.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1053906/die-another-day",
+      "title": "Die another day.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/937984/007-first-light-review-james-bond-ps5-xbox",
+      "title": "007 First Light",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1053896/ai-data-center-environmental-impact-vergecast",
+      "title": "Today’s Vergecast: What data centers really do to the environment.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/column/963346/ai-data-centers-fight",
+      "title": "resoundingly reject them",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1053876/the-latest-unreal-engine-update-lets-game-developers-generate-assets-with-ai",
+      "title": "The latest Unreal Engine update lets game developers generate assets with AI.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053751/for-all-of-windows-11s-recent-improvements-this-little-thing-really-annoys-me",
+      "title": "For all of Windows 11’s recent improvements, this little thing really annoys me.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053515/google-now-lets-you-ask-gemini-to-make-ai-skills-in-chrome",
+      "title": "Google now lets you ask Gemini to make AI skills in Chrome.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053855/instagrams-edits-app-has-a-new-subscription-that-offers-200gb-of-cloud-storage",
+      "title": "Instagram’s Edits app has a new subscription that offers 200GB of cloud storage.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/995453/meta-one-subscriptions-ai",
+      "title": "a bunch of Meta subscription perks",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053797/were-going-to-be-screwed",
+      "title": "“We’re going to be screwed.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053806/now-you-can-share-threads-posts-with-a-small-group-of-followers",
+      "title": "Now you can share Threads posts with a small group of followers.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1053633/now-youtube-ads-on-your-phone-and-tv-will-speed-up-impulse-buying",
+      "title": "Now YouTube ads on your phone and TV will speed up impulse buying.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/863365/national-retail-federation-show-shopping-commerce-ai",
+      "title": "company’s “universal commerce protocol.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1053307/waver-was-wordles-hardest-word-in-2026",
+      "title": "WAVER was Wordle’s hardest word in 2026.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1053754/a-knight-of-the-seven-kingdoms-season-two-debuts-on-february-21st",
+      "title": "A Knight of the Seven Kingdoms season two debuts on February 21st.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/861838/hbo-a-knight-of-the-seven-kingdoms-review",
+      "title": "well-received first season",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
+      "title": "YouTube’s new hub is all about books",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1053380/meta-is-testing-muse-in-its-business-plans",
+      "title": "Meta is testing Muse in its business plans.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale",
+      "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o",
+      "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
+      "title": "Why packaging is becoming collectable",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49991-it-takes-two-poluchit-prodolzhenie",
+      "title": "It Takes Two получит продолжение",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49990-gta-pro-simpsonov-vernetsya-v-2027-godu",
+      "title": "Игра про «Симпсонов» в духе GTA вернётся в 2027 году",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49989-pokazali-novyy-treyler-ved-maka-4-s-geral-tom-i-ledi-gagoy",
+      "title": "Показали новый трейлер «Ведьмака 4» — с Геральтом и Леди Гагой",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49988-sostoyalsya-anons-novogo-bioshock",
+      "title": "Состоялся анонс нового BioShock",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49987-novye-oboi-windows-11-v-vysokom-kachestve",
+      "title": "Новые обои Windows 11 в высоком качестве",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49986-v-egs-razdayut-skull-and-bones",
+      "title": "В EGS раздают Skull and Bones — забрать игру можно до 17 декабря 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49985-v-youtube-poyavitsya-funkciya-dinamicheskih-prev-yu",
+      "title": "В YouTube появится функция динамических превью",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/49982-analitiki-gta-vi-prodalas-tirazhom-60-mln-kopiy-u-gta-v-na-eto-ushlo-869-dney",
+      "title": "Аналитики: GTA VI продалась тиражом 60 млн копий — у GTA V на это ушло 869 дней",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/49984-treyler-fil-ma-kak-priruchit-drakona-2",
+      "title": "Трейлер фильма «Как приручить дракона 2»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "published": "2026-12-10T23:08:36+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4",
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "published": "2026-12-10T22:56:36+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "published": "2026-12-10T22:26:15+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "published": "2026-12-10T21:58:08+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10711",
+      "title": "Студенты и исследователи, забираем: вышел аналог Overleaf, который компилирует доки в 100 раз быстрее и поддерживает бесшовную интеграцию с ИИ-агентами 😱 Literati — бесплатный редактор LaTeX для написания научных статей, дипломов и диссертаций. Через MCP можно подключить Claude, ChatGPT, Claude Code и Codex, которые смогут одновременно работать над",
+      "published": "2026-12-10T21:55:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "published": "2026-12-10T21:20:03+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "published": "2026-12-10T21:14:59+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "published": "2026-12-10T21:09:57+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "published": "2026-12-10T21:09:39+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "published": "2026-12-10T18:49:39+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2392",
+      "title": "Самый животрепещущий запрос с прямой линии. @anti_agi",
+      "published": "2026-12-10T18:33:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13116",
+      "title": "Магия исчезновения ИИ-стартап Magic отказался от нового раунда по оценке $10 млрд и уволил треть сотрудников, чтобы полностью переключиться с обучения моделей на исследования в области безопасности ИИ. Еще в прошлом году компанию, собравшую $768 млн от Sequoia , Эрика Шмидта и Ната Фридмана , оценивали в $2,75 млрд , то есть инвесторы предлагали по",
+      "published": "2026-12-10T18:23:54+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2391",
+      "title": "Магия исчезновения ИИ-стартап Magic отказался от нового раунда по оценке $10 млрд и уволил треть сотрудников, чтобы полностью переключиться с обучения моделей на исследования в области безопасности ИИ. Еще в прошлом году компанию, собравшую $768 млн от Sequoia , Эрика Шмидта и Ната Фридмана , оценивали в $2,75 млрд , то есть инвесторы предлагали по",
+      "published": "2026-12-10T18:04:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1740",
+      "title": "⚡️ УСПЕЙТЕ СКАЧАТЬ ПРИЛОЖЕНИЕ АЛЬФА-БАНКА НА АЙФОНЫ. ЕГО ПОКА НЕ УДАЛИЛИ ⚡️ Вся мощь фантеха — Альфа-Шоу, ИИ-агенты, доставка и Выгода. Быстрее скачивайте! @alfabank",
+      "published": "2026-12-10T17:53:56+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads",
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "published": "2026-12-10T17:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "published": "2026-12-10T16:39:55+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antiinfosec/335",
+      "title": "Изоляция не выход Исследователь Иван Синюков (неожиданно, но представитель СберТеха) проверил , что реально скрывает изоляция приложений на Android, и выяснил: даже приложение из отдельного профиля может узнать, что владелец смартфона пользуется VPN. Многие по привычке прячут национальные мессенджеры, банковские и корпоративные приложений в отдельн",
+      "published": "2026-12-10T16:26:24+00:00",
+      "source_id": "antiinfosec",
+      "source_name": "antiinfosec",
+      "tier": "russia",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2390",
+      "title": "Люди больше не главный потребитель LLM ​Крупнейший API-агрегатор моделей OpenRouter опубликовал масштабный отчёт State of AI 2026, проанализировав 209 миллиардов запросов за последний год. Главный сдвиг очевиднее некуда: с февраля 2026 года трафик автономных ИИ-агентов официально обогнал запросы живых людей, а к ноябрю агенты забирали уже 79% всех ",
+      "published": "2026-12-10T16:17:58+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "published": "2026-12-10T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits",
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "published": "2026-12-10T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/crypto-casino-closes-lawsuits-polymarket",
+      "title": "Shady Crypto Casino Closes Up Shop After Facing Multiple Government Lawsuits, in a Sign of What Could Lie Ahead for Polymarket",
+      "published": "2026-12-10T15:59:44-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "published": "2026-12-10T15:20:13+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1053641/ifixit-workbench-mobile-app-track-device-maintenance-fixbot-ai",
       "title": "iFixit’s Workbench helps keep you proactive about maintaining your devices.",
@@ -37,16 +847,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-10T15:19:49+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
-      "title": "“THEY AI-GOTH-CHICK-IFIED ME”: Scammers Are Stealing Women’s Bodies and Turning Them Into AI Goth Girl Influencers",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-10T15:19:49+00:00",
       "attribution": ""
@@ -172,16 +972,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding",
-      "title": "AI Startup Achieves $100 Million Valuation, Then Crumbles Into Dust, Going Out of Business Completely",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-10T14:42:36+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "published": null,
@@ -282,6 +1072,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/nvidia-another-scandal-ballooning",
+      "title": "Nvidia Now Has ANOTHER Scandal in the Face of Its Ballooning Troubles",
+      "published": "2026-12-10T14:41:05-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13115",
       "title": "В Москве впервые в России провели дистанционную робот-ассистированную онкооперацию В Онкоцентре №1 больницы имени Юдина хирург прооперировал 62-летнюю пациентку со злокачественным новообразованием эндометрия, находясь при этом в другом здании . Врач управлял роботом удалённо через консоль, а сама операция по удалению матки заняла чуть больше часа и",
       "published": "2026-12-10T14:34:40+00:00",
@@ -310,6 +1110,16 @@
       "tier": "main",
       "first_seen": "2026-12-10T14:42:36+00:00",
       "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://futurism.com/future-society/pentagon-cyber-command-hacked",
+      "title": "The Pentagon Has Been Hacked",
+      "published": "2026-12-10T13:41:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
     },
     {
       "url": "https://t.me/xor_journal/10710",
@@ -362,6 +1172,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/cia-spy-intelligence-ai-companies-top-secret",
+      "title": "The CIA Is Reportedly Transferring Top Secret Intel to AI Companies",
+      "published": "2026-12-10T12:59:27-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2388",
       "title": "Как меняется экономика нейросетей в российском бизнесе ​Ещё пару лет назад внедрение ИИ в компании выглядело как дорогой и рискованный проект: нужно было собирать отдельную команду ML-инженеров, искать видеокарты, пилить свой RAG с нуля и сливать десятки миллионов на инфраструктуру. Позволить себе это могли только крупные корпорации, а остальной ры",
       "published": "2026-12-10T12:25:32+00:00",
@@ -382,6 +1202,26 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/vast-number-cyberattacks-hitting-right-now",
+      "title": "A Staggering Number of AI Cyberattacks Are Hitting Right Now",
+      "published": "2026-12-10T11:45:22-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time",
+      "title": "Horrific New App Infuses Doomscrolling With AI-Generated Brainrot That’s Made Just for You in Real-Time",
+      "published": "2026-12-10T11:41:18-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2387",
       "title": "🤖 AID — AI-дайджест от @anti_agi Рынки отскочили. Главный источник нервов последних недель, Nvidia , наконец сдала отложенный квартальный отчёт и заодно урезала зарплату Дженсену Хуангу до $1 в год до конца 2028 финансового года. Сам Хуанг отказался от нераспределённых акций примерно на $189 млн . Бумаги Nvidia прибавили 2,7% на постмаркете. Настро",
       "published": "2026-12-10T11:35:27+00:00",
@@ -389,6 +1229,26 @@
       "source_name": "anti_agi",
       "tier": "russia",
       "first_seen": "2026-12-10T14:42:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/nvidia-forced-disclose-horrifying-reality",
+      "title": "Nvidia Forced to Disclose Its Horrifying Reality",
+      "published": "2026-12-10T10:21:03-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
+      "title": "“THEY AI-GOTH-CHICK-IFIED ME”: Scammers Are Stealing Women’s Bodies and Turning Them Into AI Goth Girl Influencers",
+      "published": "2026-12-10T10:05:22-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-10T15:19:49+00:00",
       "attribution": ""
     },
     {
@@ -732,6 +1592,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding",
+      "title": "AI Startup Achieves $100 Million Valuation, Then Crumbles Into Dust, Going Out of Business Completely",
+      "published": "2026-12-10T08:45:32-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-10T14:42:36+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1737",
       "title": "Google создаёт ИИ-сотрудников с собственными компьютерами и почтой 📫 Компания представила Gemini Minis — персональных ИИ-агентов для командной работы. Им можно выдавать задачи через почту и рабочие чаты, подключать календарь и Google Drive, а также наблюдать, как они самостоятельно редактируют документы . Агенты работают с сервисами Slack, GitHub и",
       "published": "2026-12-10T08:32:16+00:00",
@@ -779,6 +1649,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-10T09:41:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
       "attribution": ""
     },
     {
@@ -2312,16 +3202,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "published": "2026-12-08T23:54:44+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-09T05:49:01+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
       "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
       "published": "2026-12-08T22:54:27+00:00",
@@ -2335,16 +3215,6 @@
       "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027",
       "title": "Vevo is shutting down in 2027",
       "published": "2026-12-08T21:26:35+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-09T05:49:01+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption",
-      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
-      "published": "2026-12-08T21:20:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3122,16 +3992,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
-      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-      "published": "2026-12-08T18:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-08T20:30:11+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://futurism.com/robots-and-machines/startup-announces-plan-military-drones-lake-superior",
       "title": "Startup Announces Bizarre Plan to Launch Military Attack Drones Into Lake Superior",
       "published": "2026-12-08T17:20:38-05:00",
@@ -3175,16 +4035,6 @@
       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
       "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
       "published": "2026-12-08T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-08T20:30:11+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "published": "2026-12-08T16:41:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3782,6 +4632,26 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "published": "2026-12-08",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "published": "2026-12-08",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
       "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "published": "2026-12-08",
@@ -3799,6 +4669,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-09T05:49:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "published": "2026-12-08",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-08T20:30:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "published": "2026-12-08",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-08T20:30:11+00:00",
       "attribution": ""
     },
     {
@@ -51599,45 +52489,45 @@
       "status": "partial",
       "scope": "listing",
       "found": 62,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 71,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "found": 68,
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "found": 59,
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 21,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "found": 22,
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "addmeto",
@@ -51645,7 +52535,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "xor_journal",
@@ -51653,7 +52543,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "alfa_trends",
@@ -51661,7 +52551,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "antiinfosec",
@@ -51669,7 +52559,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "antidigital",
@@ -51677,7 +52567,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "anti_agi",
@@ -51685,7 +52575,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -51693,7 +52583,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -51701,22 +52591,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "checked_at": "2026-12-11T03:31:10+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-10T15:19:49+00:00"
+      "found": 17,
+      "checked_at": "2026-12-11T03:31:10+00:00"
     }
   ]
 }
