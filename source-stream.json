@@ -1,6 +1,296 @@
 {
-  "updated_at": "2026-12-12T11:08:53+00:00",
+  "updated_at": "2026-12-13T02:56:44+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "title": "Time to get back into Fortnite",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055433/openai-keeps-chipping-away-at-long-standing-math-problems",
+      "title": "OpenAI keeps chipping away at long-standing math problems.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1055425/toejam-and-earl-movie-inches-forward",
+      "title": "ToeJam and Earl movie inches forward.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "title": "Ledger tells Taproot users to move funds",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1055377/dinosaur-jr-released-their-latest-album-on-minidisc-and-floppy",
+      "title": "Dinosaur Jr. released their latest album on MiniDisc and floppy.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50017-variety-vybral-10-hudshih-fil-mov-2026-goda",
+      "title": "Variety выбрал 10 худших фильмов 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/reviews/49914-obzor-oled-monitora-tcl-32x3b-na-100-gotov-k-gta-6-i-ne-tol-ko",
+      "title": "Обзор OLED-монитора TCL 32X3B: на 100% готов к играм и не только",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50016-ved-maka-4-dobavili-v-spisok-zhelaemogo-bolee-milliona-raz",
+      "title": "«Ведьмака 4» добавили в список желаемого более миллиона раз",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50015-v-unreal-engine-5-9-dobavili-podderzhku-ii-agentov-chtoby-igry-mozhno-bylo-vaybkodit",
+      "title": "В Unreal Engine 5.9 добавили поддержку ИИ-агентов — чтобы игры можно было вайбкодить",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "published": "2026-12-12T22:10:44+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10732",
+      "title": "Claude саботирует вашу работу — нейронка возглавила антирейтинг ИИ-агентов по бесполезности и стоимости работы 😭 Исследователь создал бенчмарк NERFAudit на основе года работы с ИИ-агентами. Он проанализировал 751 млрд токенов и составил специальный « индекс бесполезности », учитывающий отказы выполнять задачи, ослабление тестов, подмену рабочего ко",
+      "published": "2026-12-12T21:09:46+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "published": "2026-12-12T20:50:56+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "published": "2026-12-12T20:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "published": "2026-12-12T18:06:17+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "published": "2026-12-12T18:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "published": "2026-12-12T17:27:55+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "published": "2026-12-12T16:35:55+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "published": "2026-12-12T16:12:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior",
+      "title": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
+      "published": "2026-12-12T14:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
+      "title": "OpenAI Comes Clean About Its Water Usage",
+      "published": "2026-12-12T13:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/crops-failing-climate-crisis-low-yields",
+      "title": "Crops Are Failing as the Climate Crisis Intensifies",
+      "published": "2026-12-12T12:52:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/man-hospital-chatgpt-warns-stroke",
+      "title": "Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms",
+      "published": "2026-12-12T11:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -17,16 +307,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-12T11:08:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/review-fully-ai-movie-theaters",
-      "title": "The Reviews Are In for the First Fully AI Movie to Get Released in US Theaters. The Consensus: Yikes",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-12T11:08:53+00:00",
       "attribution": ""
@@ -122,6 +402,26 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/sports-betting-gambling-jp-morgan-mental-health",
+      "title": "Sports Betting Linked to Staggering Increase in Bankruptcy and Suicide",
+      "published": "2026-12-12T10:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/gamestop-bitcoin-losses",
+      "title": "Companies That “Invested” in Bitcoin Are Learning a Grim Lesson Right Now",
+      "published": "2026-12-12T09:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10731",
       "title": "Мем: разраб накричал на Claude Code, и нейронка… затаила обиду. Она внесла в CLAUDE.md запись на будущее: пользователь кричит, затем извиняется. Не принимать близко к сердцу, он сделает это снова. Claude всё вам припомнит 🤨 @xor_journal",
       "published": "2026-12-12T09:16:50+00:00",
@@ -129,6 +429,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-12T11:08:53+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/microsoft-warns-ai-real-world-catastrophe",
+      "title": "Microsoft Warns That AI Is Poised to Cause a Horrendous Real-World Catastrophe",
+      "published": "2026-12-12T08:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
       "attribution": ""
     },
     {
@@ -149,6 +459,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-12T11:08:53+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/social-media-ai-content-jacky-liang-subway",
+      "title": "Social Media Is Filling Up with Bizarre AI Content of Jacky Liang, the Man Who Was Murdered on the New York Subway",
+      "published": "2026-12-12T07:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
       "attribution": ""
     },
     {
@@ -177,6 +497,26 @@
       "published": "2026-12-12T07:06:12+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-12T11:08:53+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/ai-industry-signs-grow-toward-disaster",
+      "title": "Signs Grow That the AI Industry Is Hurtling Toward Disaster",
+      "published": "2026-12-12T06:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/review-fully-ai-movie-theaters",
+      "title": "The Reviews Are In for the First Fully AI Movie to Get Released in US Theaters. The Consensus: Yikes",
+      "published": "2026-12-12T05:47:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-12T11:08:53+00:00",
       "attribution": ""
@@ -2062,39 +2402,9 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4",
-      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
-      "published": "2026-12-10T22:56:36+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T20:55:29+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4",
       "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
       "published": "2026-12-10T22:56:36+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T03:31:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "published": "2026-12-10T22:26:15+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T03:31:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "published": "2026-12-10T21:58:08+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2125,36 +2435,6 @@
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "published": "2026-12-10T21:14:59+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T03:31:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "published": "2026-12-10T21:09:57+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T03:31:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says",
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "published": "2026-12-10T21:09:39+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T03:31:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "published": "2026-12-10T18:49:39+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2205,16 +2485,6 @@
       "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads",
       "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
       "published": "2026-12-10T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T03:31:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "published": "2026-12-10T16:39:55+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2562,16 +2832,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai",
-      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-      "published": "2026-12-10T14:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-10T14:42:36+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/alfa_trends/1739",
       "title": "«Сапёр» и «Косынка» в Windows на самом деле были нужны для обучения работе с ПК 🤔 Бывший инженер Microsoft Дэйв Пламмер рассказал , что встроенные игры помогали пользователям осваивать компьютер и одновременно демонстрировали возможности системы. Каждая игра решала свою задачу: «Косынка» учила перетаскивать объекты мышью, «Сапёр» — пользоваться пра",
       "published": "2026-12-10T13:44:57+00:00",
@@ -2612,28 +2872,8 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data",
-      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-      "published": "2026-12-10T13:00:08+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-10T14:42:36+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "published": "2026-12-10T13:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-10T14:42:36+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric",
-      "title": "Uber launches EV charging features to get more drivers to go electric",
       "published": "2026-12-10T13:00:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
@@ -3122,6 +3362,76 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T20:55:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
       "title": "Allstate’s website is down again, while agents complain of continued outages",
       "published": "2026-12-10",
@@ -3129,6 +3439,36 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-10T14:42:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data",
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-10T14:42:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric",
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-10T14:42:36+00:00",
       "attribution": ""
     },
     {
@@ -53948,31 +54288,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 52,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "found": 47,
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 68,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "found": 62,
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "found": 61,
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "bbc",
@@ -53980,14 +54320,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "addmeto",
@@ -53995,15 +54335,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 17,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "found": 16,
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "alfa_trends",
@@ -54011,7 +54351,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "antiinfosec",
@@ -54019,7 +54359,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "antidigital",
@@ -54027,7 +54367,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 6,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "anti_agi",
@@ -54035,7 +54375,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -54043,7 +54383,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -54051,22 +54391,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "checked_at": "2026-12-13T02:56:44+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 14,
-      "checked_at": "2026-12-12T11:08:53+00:00"
+      "found": 12,
+      "checked_at": "2026-12-13T02:56:44+00:00"
     }
   ]
 }
