@@ -1,6 +1,326 @@
 {
-  "updated_at": "2026-12-13T02:56:44+00:00",
+  "updated_at": "2026-12-13T17:47:17+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "title": "My favorite albums of 2026",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "title": "Why I’m returning the hottest cameras of the year",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/report/982414/meta-glasses-work-surveillance-labor-security",
+      "title": "Meta glasses are a workplace menace",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055546/apple-is-planning-a-flood-of-splashy-launches-for-the-iphones-20th-anniversary",
+      "title": "Apple is planning a flood of splashy launches for the iPhone’s 20th anniversary.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055535/has-ai-cracked-russias-infamous-the-buzzer-military-radio",
+      "title": "Has AI cracked Russia’s infamous “The Buzzer” military radio?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zl152neo",
+      "title": "The Robot Wars fans building a new generation of competitors",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c8p3vpykl70qo",
+      "title": "Project probes use of ocean sound to halt hackers",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo",
+      "title": "Nigeria immigration system breach - could your identity be at risk?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50020-roskomnadzor-mozhet-poluchit-dopolnitel-noe-finansirovanie-na-bor-bu-s-vpn",
+      "title": "Роскомнадзор может получить дополнительное финансирование на борьбу с VPN",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50021-gayd-po-tehnologiyam-v-naushnikah-chto-deystvitel-no-vliyaet-na-zvuk-a-chto-marketing",
+      "title": "Гайд по технологиям в наушниках: что влияет на звук и как выбрать правильную модель",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50019-k-nekotorym-routeram-asus-tp-link-i-xiaomi-mozhno-podklyuchit-sya-bez-parolya",
+      "title": "К некоторым роутерам Asus, TP-Link и Xiaomi можно подключиться без пароля",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50018-petal-interconnect-servis-dlya-obmena-faylami-mezhdu-ustroystvami-huawei-i-apple",
+      "title": "Petal Interconnect — сервис для обмена файлами между устройствами Huawei и Apple",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50023-matic-pokazala-robota-dlya-pomoschi-po-domu-s-podvizhnymi-rukami-i-poka-bez-imeni",
+      "title": "Matic показала робота для помощи по дому — с подвижными руками и пока без имени",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50026-robotaksi-tesla-otkazalos-prodolzhit-poezdku-iz-za-koshki-na-doroge",
+      "title": "Роботакси Tesla отказалось продолжить поездку из-за кошки на дороге",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50025-akterskiy-sostav-novyh-mstiteley-zachem-to-prishel-na-strim-kai-cenat",
+      "title": "Актёрский состав новых «Мстителей» пришёл на стрим Kai Cenat",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50024-nakabayashi-predstavila-komp-yuternuyu-mysh-digio-mus-bkt263-razmerom-s-keys-dlya-naushnikov",
+      "title": "Nakabayashi выпустила мышь Digio² MUS-BKT263 размером с кейс для наушников",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50022-until-dawn-2-poluchit-polnuyu-russkuyu-lokalizaciyu",
+      "title": "В Until Dawn 2 будет полная русская локализация",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10735",
+      "title": "В России, похоже, начали блокировать PyPI 😭 За последние полтора месяца три из четырёх IPv4-адресов крупнейшего репозитория Python-пакетов стали недоступны из большинства проверенных российских сетей. В ходе тестирования скачивание библиотеки requests весом всего 73 КБ занимало от 16 до 76 секунд против одной секунды в Финляндии. То есть при сборке",
+      "published": "2026-12-13T17:31:55+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "published": "2026-12-13T17:05:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "published": "2026-12-13T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "published": "2026-12-13T15:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/scientists-fixated-nearby-planet-contain-life",
+      "title": "Why Scientists Are Fixated on a Nearby Planet That They Suspect May Contain Life",
+      "published": "2026-12-13T11:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/americans-self-checkout-machine-skills-ripping-off",
+      "title": "Americans Have Developed Incredible Skills at Ripping Off Self-Checkout Machines",
+      "published": "2026-12-13T10:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/banks-furious-ai-companies-shred-encryption",
+      "title": "“Buying a Fire Extinguisher From the Arsonists”: Banks Furious at AI Companies Working to Shred Their Encryption",
+      "published": "2026-12-13T09:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10734",
+      "title": "Тяжелое прошлое 😂 @xor_journal",
+      "published": "2026-12-13T09:17:05+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/dunkin-donuts-message-aliens",
+      "title": "Dunkin’ Is Blasting a Message to the Stars Giving Aliens Instructions for Opening a Donut Franchise. Scientists Have Concerns.",
+      "published": "2026-12-13T08:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/scientists-research-evidence-human-cells-radio-waves",
+      "title": "Scientists Find Evidence That Human Cells Are Tuning Into Broadcasted Messages",
+      "published": "2026-12-13T07:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/dario-amodei-anthropic-tech-ai-executives",
+      "title": "Anthropic’s Dario Amodei Rips Into His Peers, Saying They Lack a Real Understanding of the Tech They’re Building",
+      "published": "2026-12-13T06:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
       "title": "Teenage Engineering’s KO-Amp is almost a knockout",
@@ -1152,32 +1472,12 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "published": "2026-12-11T16:05:06+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T20:55:29+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antiinfosec/337",
       "title": "RIP Nightmare Eclipse Команда Project Nightcrawler 10 декабря сообщила о смерти Абдельхамида Насери, известного как Nightmare Eclipse, Chaotic Eclipse и MSNightmare. Причину, дату и обстоятельства в сообщении не указали, а независимого подтверждения пока нет. Авторы лишь выразили соболезнования и обещали позже поделиться подробностями. Перед смерть",
       "published": "2026-12-11T16:04:01+00:00",
       "source_id": "antiinfosec",
       "source_name": "antiinfosec",
       "tier": "russia",
-      "first_seen": "2026-12-11T20:55:29+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-      "title": "Jensen Huang had another bad day in Congress",
-      "published": "2026-12-11T15:59:27+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-11T20:55:29+00:00",
       "attribution": ""
     },
@@ -1742,16 +2042,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "published": "2026-12-11T07:41:20+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-11T13:23:27+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10713",
       "title": "Пока коллеги распаковывают подарки от Тайного Санты, вы можете распаковать сервер 🎄 Selectel доставит его прямо на вашу площадку! В Москву и Питер железо привезут всего за два дня, в другие регионы — в течение месяца. Что еще входит, кроме доставки: 🟢 Полный контроль — физический доступ, данные и сетевой периметр остаются под вашим управлением с уч",
       "published": "2026-12-11T07:40:02+00:00",
@@ -1777,16 +2067,6 @@
       "published": "2026-12-11T07:02:48+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-11T13:23:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "published": "2026-12-11T06:13:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-11T13:23:27+00:00",
       "attribution": ""
@@ -2389,6 +2669,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "published": "2026-12-11",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T20:55:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "title": "Jensen Huang had another bad day in Congress",
+      "published": "2026-12-11",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T20:55:29+00:00",
       "attribution": ""
     },
     {
@@ -3369,6 +3669,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-11T20:55:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T13:23:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "published": "2026-12-10",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T13:23:27+00:00",
       "attribution": ""
     },
     {
@@ -54289,45 +54609,45 @@
       "status": "partial",
       "scope": "listing",
       "found": 47,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 62,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "found": 61,
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 61,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "found": 60,
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 20,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "found": 19,
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "addmeto",
@@ -54335,7 +54655,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "xor_journal",
@@ -54343,7 +54663,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "alfa_trends",
@@ -54351,7 +54671,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "antiinfosec",
@@ -54359,7 +54679,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "antidigital",
@@ -54367,7 +54687,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 6,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "anti_agi",
@@ -54375,7 +54695,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -54383,7 +54703,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -54391,14 +54711,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     },
     {
       "id": "rozetked",
@@ -54406,7 +54726,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-13T02:56:44+00:00"
+      "checked_at": "2026-12-13T17:47:17+00:00"
     }
   ]
 }
