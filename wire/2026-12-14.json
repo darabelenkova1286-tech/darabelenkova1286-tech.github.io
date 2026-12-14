@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "matic-two-arm-home-robot-2026-12-11",
+      "published": "2026-12-11",
+      "rubric": "physical_ai",
+      "title_ru": "Matic показала тизер домашнего робота с двумя руками",
+      "title_en": "Matic teases a two-armed home robot",
+      "summary_ru": "Повод обнаружен в Rozetked и сверен со страницей прессы Matic. Компания подтверждает тизер робота с головой и двумя руками и указывает весну 2027 года как срок появления. Возможности устройства и серийную готовность этот анонс не доказывает.",
+      "summary_en": "Spotted at Rozetked and checked against Matic's press page. The company confirms a teaser for a robot with a head and two arms and points to spring 2027. The teaser does not establish its capabilities or production readiness.",
+      "source": "https://rozetked.me/news/50023-matic-pokazala-robota-dlya-pomoschi-po-domu-s-podvizhnymi-rukami-i-poka-bez-imeni",
+      "primary_source": "https://maticrobots.com/press",
+      "primary_verified": true
+    }
+  ]
+}

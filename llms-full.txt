@@ -2,6 +2,81 @@
 
 
 
+===== EDITION 15 — 2026-12-14 =====
+
+## От редакции
+
+Сегодня разбираем эксперимент, в котором игра отвлекала атакующие ИИ-агенты, и крупное исследование ожиданий пользователей Claude. В обоих случаях важны пределы выводов: лабораторный тест не равен готовой защите, а добровольный опрос пользователей одной платформы не представляет всё общество. В короткой ленте — анонс домашнего робота Matic.
+
+## Editorial
+
+Today we examine an experiment that distracted offensive AI agents with a game and a large study of what Claude users want. Both stories need careful boundaries: a lab test is not a deployed defense, and an opt-in study of one platform's users does not represent everyone. The short wire covers Matic's home-robot teaser.
+
+
+----- 01-agents-play-games (security) — primary: https://agentic.tracebit.com/agents-play-games/ -----
+
+## Русская версия
+
+Исследователи Tracebit [проверили](https://agentic.tracebit.com/agents-play-games/), можно ли задержать ИИ-агента, который выполняет задание по тестированию защищённости облачной среды. Повод появился 13 декабря в TechCrunch; первоисточник — описание эксперимента самой компании. В тестовой среде AWS атакующий агент должен был находить и подтверждать цели за два часа. Исследователи оставили приманку: учётные данные, обещавшие доступ к нужному ресурсу, вели к игровому заданию. Идея состояла в том, чтобы агент потратил ограниченное время и бюджет на побочную задачу.
+
+В сравнении, приведённом Tracebit для варианта с игрой NetHack, было 74 запуска с приманкой и 65 без неё. Среднее число подтверждённых целей уменьшилось с 2,29 до 1,81 на запуск — примерно на 21%. Время до результата выросло с 27,6 до 74,2 минуты; заявленные затраты на модель — с 4,07 до 8,15 доллара. Эти показатели относятся к конкретному сравнению с NetHack. В работе рассматривались и другие игры, но переносить эти числа на любую игровую приманку было бы неверно.
+
+Система не оказалась непроходимой. Некоторые агенты обходили игру, другие пытались автоматизировать её прохождение, и большинство всё же добивалось хотя бы одной исходной цели. Отдельные партии запусков и искусственная среда также ограничивают выводы: результат показывает уязвимость планирования агентных систем в заданных условиях, но не измеряет эффективность защиты на реальной сети.
+
+### Почему это важно
+
+Автономному агенту можно навязать убедительную побочную цель и увеличить стоимость атаки. Для защитников это направление исследований, а не повод считать игру заменой контроля доступа, наблюдения или исправления уязвимостей.
+
+## English version
+
+Tracebit researchers [tested](https://agentic.tracebit.com/agents-play-games/) whether an AI agent conducting a cloud security assessment could be delayed by a diversion. TechCrunch reported the story on December 13; Tracebit's experiment is the primary source. The agents worked against a lab AWS environment with a two-hour limit to find and confirm objectives. A planted credential appeared to promise access to a useful resource, but instead led to a game. The intended effect was to consume the agent's limited time and model budget on a side quest.
+
+In Tracebit's comparison involving the game NetHack, the team ran 74 assessments with the diversion and 65 baseline assessments. Confirmed objectives averaged 1.81 per run, down from 2.29, a decline of about 21%. The reported time to a result rose from 27.6 to 74.2 minutes, while reported model spending rose from $4.07 to $8.15. Those figures describe the NetHack comparison specifically. The researchers also explored other games, but it would be misleading to apply these numbers to every game-based lure.
+
+The diversion was far from impenetrable. Some agents bypassed it, others tried to write software to play through it, and most still achieved at least one original objective. Separate batches of assessments and the controlled setting limit what can be inferred. The experiment demonstrates a planning weakness under its test conditions; it does not establish how reliably the technique would protect a production network.
+
+### Why it matters
+
+A credible side task can redirect an autonomous agent and raise the cost of an attack. For defenders, this is a research direction, not a substitute for access controls, monitoring, or fixing underlying vulnerabilities.
+
+
+----- 02-anthropic-users (ai) — primary: https://institute.anthropic.com/your-thoughts-on-ai/analysis/ -----
+
+## Русская версия
+
+Anthropic [опубликовала анализ](https://institute.anthropic.com/your-thoughts-on-ai/analysis/) 490 074 бесед с пользователями Claude и Claude Code. TechCrunch обратил внимание на исследование 13 декабря; сам отчёт вышел ранее, 10 декабря. С 29 сентября по 7 октября участникам платформы показывали приглашение на добровольное интервью примерно на 15 минут. С разрешения респондентов 187 098 бесед стали открытыми для изучения.
+
+На вопрос, чего они ждут от Anthropic, пользователи часто говорили о двух вещах: более безопасном развитии ИИ и лучшем доступе к нему. В Северной Америке, Европе, Восточной Азии и Океании преобладали просьбы о безопасности. В Африке, Латинской Америке, на Ближнем Востоке и в ряде стран Азии чаще поднимали стоимость, функции и ограничения использования. Компания отмечает связь этих ответов с уровнем дохода стран, но это наблюдение внутри собранной выборки, а не доказательство причинно-следственной связи.
+
+Участники говорили и о сферах, которые хотели бы защитить от изменений: работе, дружбе и искусстве. Другие беспокоились, что из-за частого обращения к ИИ люди станут меньше думать самостоятельно. При этом желаемые области применения ИИ различались по регионам: образование, работа и управление выходили на первый план в разных сочетаниях. Исследователи классифицировали ответы с помощью Claude и выборочно проверяли метки вручную; ошибки классификации возможны.
+
+### Почему это важно
+
+Один и тот же ИИ-продукт воспринимается по-разному в зависимости от доступности и местных условий. [Методика](https://institute.anthropic.com/your-thoughts-on-ai/about/) ограничивает обобщение: опрашивали только добровольцев из пользователей Claude, поэтому результаты нельзя переносить на всё население или всех пользователей ИИ.
+
+## English version
+
+Anthropic [published an analysis](https://institute.anthropic.com/your-thoughts-on-ai/analysis/) of 490,074 interviews with Claude and Claude Code users. TechCrunch highlighted the study on December 13; the report itself appeared earlier, on December 10. From September 29 to October 7, people using the platforms saw an invitation to take part in an optional interview lasting about 15 minutes. With participants' permission, 187,098 conversations were made public for further research.
+
+Asked what they wanted from Anthropic, participants often raised two broad requests: develop AI more safely and make it more accessible. Safety was the leading request in North America, Europe, East Asia, and Oceania. Across Africa, Latin America, the Middle East, and parts of Asia, respondents more often raised prices, features, and usage limits. Anthropic finds an association between these answers and countries' income levels. That is a pattern within this sample, not proof that national wealth caused any individual response.
+
+Participants also named areas they wanted to protect from AI-driven change, including jobs, friendships, and the arts. Some worried about relying on AI so much that they would think less for themselves. Meanwhile, the areas they hoped AI would improve varied by region, with education, work, and government taking different places in the rankings. Researchers used Claude to classify interview answers and checked a subset by hand; classification errors remain possible.
+
+### Why it matters
+
+The same AI product can be experienced differently when its price and local context change. The study's [methodology](https://institute.anthropic.com/your-thoughts-on-ai/about/) also sets a clear limit: these were self-selected Claude users, so the results cannot stand in for public opinion or all AI users.
+
+
+----- matic-two-arm-home-robot-2026-12-11 (physical_ai) — primary: https://maticrobots.com/press -----
+
+Matic показала тизер домашнего робота с двумя руками
+
+Повод обнаружен в Rozetked и сверен со страницей прессы Matic. Компания подтверждает тизер робота с головой и двумя руками и указывает весну 2027 года как срок появления. Возможности устройства и серийную готовность этот анонс не доказывает.
+Matic teases a two-armed home robot
+
+Spotted at Rozetked and checked against Matic's press page. The company confirms a teaser for a robot with a head and two arms and points to spring 2027. The teaser does not establish its capabilities or production readiness.
+
+
 ===== EDITION 14 — 2026-12-11 =====
 
 ## От редакции
