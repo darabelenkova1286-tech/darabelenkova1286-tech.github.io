@@ -1,6 +1,246 @@
 {
-  "updated_at": "2026-12-13T17:47:17+00:00",
+  "updated_at": "2026-12-14T07:56:51+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055571/dario-amodei-says-ai-is-unpredictable",
+      "title": "Dario Amodei says AI is “unpredictable.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055567/universal-audio-is-adding-vibecoded-custom-plugins-to-its-luna-daw",
+      "title": "Universal Audio is adding vibecoded custom plugins to its LUNA DAW.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cx5y1l9e8znjo",
+      "title": "Russia almost certainly launched cyber-attack on UK energy sector in June, says PM",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2j6k3gpro",
+      "title": "Scam glamping websites 'too good to be true', says victim",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wdw70pjyo",
+      "title": "Robot food delivery service goes live in city",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqy0e568ejwlo",
+      "title": "Mobile network to fund LGBTQ+ charities launched",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo",
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+      "title": "Should India's bank customers be worried about their money?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50027-mincifry-planiruet-ustanovit-limit-na-zarubezhnyy-trafik-v-rossii-50-gb-na-mobil-nyh-setyah",
+      "title": "Минцифры планирует установить лимит на зарубежный трафик в России — 50 ГБ в месяц",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50033-s-1-yanvarya-2027-goda-v-rossii-mogut-shtrafovat-za-reklamu-v-telegram-i-na-youtube",
+      "title": "С 1 января 2027 года в России могут штрафовать за рекламу в Telegram и на YouTube",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50032-bloomberg-apple-watch-v-2027-godu-poluchat-masshtabnyy-redizayn-i-pereosmyslenie-watchos",
+      "title": "Bloomberg: Apple Watch в 2027 году получат масштабный редизайн и «переосмысление» watchOS",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50030-edifier-vypustila-nastol-nuyu-akustiku-v-vide-igrovogo-pk-new-cyber-luna",
+      "title": "Edifier выпустила настольную акустику в виде игрового ПК — New Cyber ​​Luna",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50029-opros-microsoft-sotrudniki-xbox-ne-veryat-v-rukovodstvo-i-ne-chuvstvuyut-sebya-chast-yu-brenda",
+      "title": "Опрос Microsoft: сотрудники Xbox не верят в руководство и не чувствуют себя частью бренда",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50031-max-snova-poyavilsya-v-app-store-pod-nazvaniem-teens",
+      "title": "Max снова появился в App Store под названием Teens",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50028-vyshla-otkrytaya-beta-versiya-novogo-android-auto-material-3-expressive-svetlaya-tema-i-ne-tol-ko",
+      "title": "Вышла открытая бета-версия нового Android Auto: Material 3 Expressive, светлая тема и не только",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10740",
+      "title": "Начинаем год с прокачки скиллов в кибербезе со скидкой 25% — «Лаборатория Касперского» запустила новогоднее предложение на онлайн-тренинги от своих экспертов! Можно углубиться в реверс-инжиниринг, анализ вредоносного ПО, поиск угроз, реагирование на инциденты и другие направления ИБ. Внутри будут видеолекции, практические задания и виртуальные лабо",
+      "published": "2026-12-14T07:35:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10739",
+      "title": "Два ИИ-агента заработали $15 000 — теперь их кожаный хозяин просит у них деньги на еду и аренду квартиры 😭 Два года назад Джеймс Грейг создал двух ИИ-агентов на базе моделей Anthropic — художника Wib и учёного Wob. И эта нейропарочка сама написала заявку на художественный грант и выиграла $15 000. Вот только деньги поступили на их криптокошелёк, по",
+      "published": "2026-12-14T06:59:31+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13144",
+      "title": "Яблочный МАКС Мессенджер MAX появился в AppStore под именем «Макс» Teens . Установить его можно по ссылке , либо открыть App Store, забить в поиске «Чаты и войс для игр» и там выбрать Teens. Приложение позволяет пользоваться основным функционалом сервиса на устройствах Apple: созваниваться и обмениваться сообщениями, подписываться на каналы и публи",
+      "published": "2026-12-14T05:01:08+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "published": "2026-12-13T21:51:05+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10736",
+      "title": "ИИ-хакеров можно обезвредить с помощью простого советского…тетриса — нейронки настолько увлекаются играми, что забывают про взлом 😂 Исследователи поручили семи топовым ИИ-моделям взломать тестовую облачную инфраструктуру AWS. Внутри же спрятали шесть игр, включая Тетрис и Пинг-понг, пообещав за их прохождение ключи доступа. 🟢 Qwen 3.8 Max потратила",
+      "published": "2026-12-13T21:03:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help",
+      "title": "The best apps to make new friends right now",
+      "published": "2026-12-13T20:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "title": "Claude users’ biggest request is AI safety",
+      "published": "2026-12-13T19:33:17+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
       "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
@@ -232,6 +472,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/gym-goers-horrified-ai-nudes",
+      "title": "Gym Goers Horrified After Discovering Cache of AI-Generated Nudes Made Using Their Security Footage",
+      "published": "2026-12-13T16:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
       "title": "There’s more to the AI viking slop that’s circulating the internet",
       "published": "2026-12-13T16:00:00+00:00",
@@ -242,6 +492,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/advanced-transport/half-miles-waymo-empty",
+      "title": "Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers",
+      "published": "2026-12-13T15:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "published": "2026-12-13T15:00:00+00:00",
@@ -249,6 +509,36 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-13T17:47:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/google-lawsuit-ai-abuse-girl",
+      "title": "Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old Girl",
+      "published": "2026-12-13T14:48:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/robots-and-machines/edible-robot-humans-eat",
+      "title": "Robots Won’t Be Able to Destroy Humankind If We Can Simply Grab a Chunk of Them and Eat It as a Delicious Snack",
+      "published": "2026-12-13T13:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/ai-plan-couple-wedding-cake",
+      "title": "A Couple Used AI to Orchestrate Their Wedding and It Asked for a Cake So Unsettling They Had to Put Their Foot Down",
+      "published": "2026-12-13T12:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
       "attribution": ""
     },
     {
@@ -479,6 +769,16 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-13T02:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "published": "2026-12-13",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-14T07:56:51+00:00",
       "attribution": ""
     },
     {
@@ -837,16 +1137,6 @@
       "published": "2026-12-12T05:47:00-05:00",
       "source_id": "futurism",
       "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-12T11:08:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "published": "2026-12-12T00:11:21+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-12T11:08:53+00:00",
       "attribution": ""
@@ -1398,16 +1688,6 @@
       "source_id": "antidigital",
       "source_name": "antidigital",
       "tier": "russia",
-      "first_seen": "2026-12-11T20:55:29+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "published": "2026-12-11T17:45:13+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-11T20:55:29+00:00",
       "attribution": ""
     },
@@ -2669,6 +2949,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-11T03:31:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "published": "2026-12-11",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-12T11:08:53+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "published": "2026-12-11",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-11T20:55:29+00:00",
       "attribution": ""
     },
     {
@@ -4642,16 +4942,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "published": "2026-12-09T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-09T21:02:34+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards",
       "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
       "published": "2026-12-09T16:44:28+00:00",
@@ -5279,6 +5569,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-10T09:41:01+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "published": "2026-12-09",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-09T21:02:34+00:00",
       "attribution": ""
     },
     {
@@ -54609,45 +54909,45 @@
       "status": "partial",
       "scope": "listing",
       "found": 47,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 61,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "found": 59,
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 60,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "found": 59,
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "found": 20,
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "addmeto",
@@ -54655,15 +54955,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "found": 14,
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "alfa_trends",
@@ -54671,7 +54971,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "antiinfosec",
@@ -54679,7 +54979,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "antidigital",
@@ -54687,7 +54987,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 6,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "anti_agi",
@@ -54695,7 +54995,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -54703,7 +55003,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -54711,22 +55011,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "checked_at": "2026-12-14T07:56:51+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-13T17:47:17+00:00"
+      "found": 15,
+      "checked_at": "2026-12-14T07:56:51+00:00"
     }
   ]
 }
