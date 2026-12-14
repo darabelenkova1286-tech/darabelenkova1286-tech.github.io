@@ -1,6 +1,236 @@
 {
-  "updated_at": "2026-12-14T07:56:51+00:00",
+  "updated_at": "2026-12-14T12:10:59+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "title": "The best games of 2026",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055588/microsoft-now-charges-20-a-year-to-play-solitaire-without-ads",
+      "title": "Microsoft now charges $20 a year to play Solitaire without ads.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055584/hey-samsung-whats-the-z-flex",
+      "title": "Hey Samsung, what’s the “Z Flex”?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1055579/british-prime-minister-says-netflix-tax-is-not-happening",
+      "title": "British Prime Minister says Netflix tax is “not happening.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1012640/the-bbc-might-charge-brits-to-watch-youtube",
+      "title": "reports that the charge",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50034-realme-pokazala-pervuyu-ul-tru-v-nomernoy-lineyke-realme-17-ultra",
+      "title": "realme показала, как выглядит первая «Ультра» в номерной линейке — realme 17 Ultra",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50042-samsung-zaregistrirovala-torgovuyu-marku-z-flex-predpolozhitel-no-dlya-vydvizhnogo-smartfona",
+      "title": "Samsung зарегистрировала торговую марку Z Flex — предположительно, для выдвижного смартфона",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50041-solar-hakery-rasprostranyayut-shpionskoe-po-pod-vidom-dlss-5",
+      "title": "«Солар»: хакеры распространяют шпионское ПО под видом DLSS 5",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50040-na-kinopoiske-i-okko-startoval-mul-tserial-plyushvil-po-motivam-myagkih-igrushek-junion",
+      "title": "На «Кинопоиске» и Okko стартовал мультсериал «Плюшвиль» по мотивам мягких игрушек Junion",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50038-na-mac-mozhno-budet-zapuskat-android-prilozheniya-bez-emulyacii",
+      "title": "На Mac можно будет запускать Android-приложения без эмуляции",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50039-lukoyl-predstavil-novoe-pokolenie-premial-nyh-motornyh-masel-lukoil-genesis",
+      "title": "«Лукойл» представил новое поколение премиальных моторных масел — Lukoil Genesis",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50036-github-mozhet-poluchit-shtraf-za-narushenie-zakona-o-hranenii-personal-nyh-dannyh",
+      "title": "GitHub может получить штраф за нарушение закона о хранении персональных данных",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50035-google-rabotaet-nad-bol-shim-obnovleniem-funkcii-now-playing",
+      "title": "Google работает над большим обновлением функции Now Playing",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10744",
+      "title": "Тимлид берет сразу несколько подписок 😂 @xor_journal",
+      "published": "2026-12-14T11:40:37+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1746",
+      "title": "Учёные создали пузыри, которые невозможно лопнуть даже иглой 🧼 Инженеры из Гонконгского университета науки и технологий случайно нашли способ продлить жизнь пузырей до нескольких дней. Во время их эксперимента пузырь из глицерина оставался целым 72 часа , даже когда его протыкали иглой. Секрет прячется в вибрации поверхности: пьезоэлектрический мех",
+      "published": "2026-12-14T11:15:18+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10743",
+      "title": "На главной Яндекса появилась ёлка — если её сильно раскрутить, она начинает кричать и показывает скорость вращения 😨 Игрушки на нейроёлку делаются совместными усилиями пользователей и Алисы AI и ограничиваются только фантазией. Поэтому на ветках можно встретить что угодно: пиксельного дракона, 8-битную снежинку или шар в эстетике старых операционны",
+      "published": "2026-12-14T11:00:00+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13146",
+      "title": "Делегировать нельзя контролировать Каждый пятый запрос на изменение кода в «Лаборатории Касперского» сейчас создается с участием ИИ. С конца 2023 года, когда компания начала внедрять большие языковые модели в разработку, ее эффективность выросла как минимум на 20%. Но программисты работать меньше, конечно, не стали. Общемирового тренда не избежать ",
+      "published": "2026-12-14T10:53:37+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13145",
+      "title": "Доброе утро! ❤️ 1️⃣ ФАС запрещает рекламу в Telegram и YouTube с 1 января. Ведомство решило не продлевать переходный период для участников рынка. За размещение рекламы на этих площадках физические лица могут быть оштрафованы на сумму от 2 до 2,5 тысяч рублей, должностные лица и индивидуальные предприниматели — от 4 до 20 тысяч рублей, юридические л",
+      "published": "2026-12-14T08:56:39+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10742",
+      "title": "Российские власти взялись еще и за GitHub — платформе грозит штраф до 6 млн рублей, а в перспективе и блокировка 😨 Уже 21 декабря московский суд рассмотрит дело против GitHub за отсутствие локализации персональных данных россиян (коих на платформе ~5 млн). Штраф за это от 1 до 6 млн рублей. Юристы говорят, что штраф сам по себе не означает блокиров",
+      "published": "2026-12-14T08:33:51+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2398",
+      "title": "Стартап Миры Мурати партнерится с Palantir ​Thinking Machines Lab (TML), лаборатория бывшей CTO OpenAI Миры Мурати, заключила стратегическое партнёрство с тем самым Palantir. Компании объединяют усилия, чтобы продавать крупному бизнесу полностью подконтрольные нейросети в обход закрытых API от OpenAI и Anthropic. ​Технически связка работает как еди",
+      "published": "2026-12-14T08:13:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10741",
+      "title": "В России массово сокращают айтишников, а джуны практически перестали быть нужны — эту печальную реальность показал опрос более сотни представителей российских софтверных компаний 👻 Имеем, что имеем: — 72% компаний уже сокращали технических специалистов в 2026 году; — 38% вообще не нуждаются в новых разработчиках; — 39% в первую очередь нужны сеньор",
+      "published": "2026-12-14T08:04:59+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-14T12:10:59+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055571/dario-amodei-says-ai-is-unpredictable",
       "title": "Dario Amodei says AI is “unpredictable.”",
@@ -54909,22 +55139,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 47,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 59,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "found": 55,
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "futurism",
@@ -54932,22 +55162,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 20,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "found": 21,
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "addmeto",
@@ -54955,15 +55185,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 14,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "found": 16,
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "alfa_trends",
@@ -54971,7 +55201,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "antiinfosec",
@@ -54979,15 +55209,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 6,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "found": 8,
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "anti_agi",
@@ -54995,7 +55225,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -55003,7 +55233,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -55011,22 +55241,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "checked_at": "2026-12-14T12:10:59+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-14T07:56:51+00:00"
+      "found": 16,
+      "checked_at": "2026-12-14T12:10:59+00:00"
     }
   ]
 }
