@@ -1,6 +1,426 @@
 {
-  "updated_at": "2026-12-16T01:13:41+00:00",
+  "updated_at": "2026-12-16T12:28:19+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+      "title": "Detroit can’t hide from Chinese cars forever",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057343/michigan-is-the-latest-us-state-suing-meta-over-scam-ads",
+      "title": "Michigan is the latest US state suing Meta over scam ads.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1016859/rhode-island-is-suing-meta-for-turning-a-blind-eye-to-scam-ads",
+      "title": "Rhode Island lawsuit",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057337/ai-driven-cyberattacks-were-responsible-for-allstates-massive-outage",
+      "title": "AI-driven cyberattacks were responsible for Allstate’s massive outage.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1057331/the-uks-tv-licence-may-be-replaced-with-a-universal-fee",
+      "title": "The UK’s TV licence may be replaced with a ‘universal fee.’",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1056913/bluetooth-high-data-throughput-hdt-argenox-video-streaming",
+      "title": "Bluetooth’s new data transfer upgrades can be used to wirelessly stream video.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1026308/bluetooth-le-sig-high-data-throughput-hdt",
+      "title": "adoption of Bluetooth High Data Throughput (HDT) last month",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmz74x5yxelgo",
+      "title": "Health board fined more than £100,000 over cyber attack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqy7rl3nkgv3o",
+      "title": "Rise in number of data breach reports",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw772prlzen2o",
+      "title": "The AI 'smart socks' that detect pain and emotion",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50082-vyshli-pervye-recenzii-na-mstiteli-doktor-dum-hudshiy-fil-m-pro-mstiteley",
+      "title": "Вышли первые рецензии на «Мстителей: Доктор Дум»: один из худших фильмов Marvel",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50071-microsoft-vypustila-obnovlennoe-prilozhenie-xbox-ono-v-6-raz-bystree-tekuschego",
+      "title": "Microsoft выпустила обновлённое приложение Xbox — оно в 6 раз быстрее текущего",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50094-cd-project-geral-t-ne-budet-igrabel-nym-personazhem-v-the-witcher-4",
+      "title": "CD Project: Геральт не будет играбельным персонажем в The Witcher 4",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50093-xiaomi-vypustila-obnovlennyy-fil-tr-dlya-vody-xiaomi-mijia-water-purifier-3-1600",
+      "title": "Xiaomi выпустила обновлённый очиститель воды Mijia Water Purifier 3 1600",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50092-dzhensen-huang-priznalsya-chto-imel-ne-menee-pyati-lyubovnic-vklyuchaya-devushku-iz-tayvanya",
+      "title": "Дженсен Хуанг признался, что имел не менее пяти любовниц, включая девушку из Тайваня",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50088-mts-zapustila-avtomaticheskuyu-fil-traciyu-interneta-v-zavisimosti-ot-vozrasta-rebenka",
+      "title": "МТС запустила умные фильтры для защиты детей в интернете",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50090-gpt-6-3-astra-smogla-vosstanovit-dokumenty-izmel-chennye-v-shredere",
+      "title": "GPT-6.3 Astra смогла восстановить документы, измельчённые в шредере",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50089-v-youtube-music-poyavilsya-krossfeyd-poka-tol-ko-u-nekotoryh-pol-zovateley",
+      "title": "В YouTube Music появился кроссфейд — пока только у некоторых пользователей",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50087-l-gotnaya-it-ipoteka-v-rossii-perestanet-deystvovat-s-1-yanvarya-2027-goda",
+      "title": "Льготная IT-ипотека в России перестанет действовать с 1 января 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50086-serial-po-garri-potteru-mozhet-rastyanut-sya-na-10-let-i-dol-she",
+      "title": "Сериал по «Гарри Поттеру» может растянуться на 10 лет и дольше",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50085-rezhim-ii-agenta-v-gemini-na-mac-stal-besplatnym-i-k-nemu-mozhno-podklyuchit-servisy-apple",
+      "title": "ИИ-агент в Gemini на Mac стал бесплатным — и к нему можно подключить сервисы Apple",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1755",
+      "title": "Металлические детали теперь можно печатать на 3D-принтере прямо дома ⚙️ Инженеры разработали SnowPod — компактный принтер, который создаёт изделия из нержавеющей стали с помощью лазера. Устройство размером с небольшую коробку плавит металлический порошок и формирует детали слой за слоем. На нём можно изготавливать украшения, фигурки, запчасти и худ",
+      "published": "2026-12-16T12:26:59+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/373",
+      "title": "В декабре автономный транспорт особо актуален — столько подарков надо развезти! У нас в гостях на «ТехноБалконе» Арслан Урташев , руководитель управления автономными автомобилями и грузовиками Яндекса. Поговорили о том, как нейросети учатся водить, почему у Яндекса и Tesla разные подходы к разработке автономных автомобилей и сможет ли ИИ водить луч",
+      "published": "2026-12-16T12:16:30+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13165",
+      "title": "Форсаж на CUDA В первом «Форсаже» банда Доминика Торетто за два месяца ограбила четыре фуры с электроникой, разжившись DVD-плеерами, цифровыми камерами и прочим добром на $6 млн с лишним. Четверть века спустя в той же Калифорнии полиция обнаружила две угнанные фуры с чипами Nvidia общей стоимостью более $200 млн. Началось всё 9 декабря с сообщения ",
+      "published": "2026-12-16T12:13:11+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10758",
+      "title": "Жуть: учёные начали выращивать мини-мозги прямо на кремниевых пластинах — так они хотят создать компьютеры нового поколения для ИИ. Исследователи из Китая вырастили и соединили 800 мини-мозгов из человеческих стволовых клеток на одной пластине. В такой гибридной системе вычисления будут выполнять живые нейроны, а кремниевые чипы — считывать и стиму",
+      "published": "2026-12-16T12:12:49+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13164",
+      "title": "\"Ведомости\" поговорили с источниками и принесли подробности вчерашней новости об идее распространить маркировку \"Честный знак\" на импортные товары, продаваемые через маркетплейсы. Что удалось узнать: 1. Маркировку будут наносить не только маркетплейсы. В новом тексте говорится, что обязанность распространят также на операторов электронной торговли ",
+      "published": "2026-12-16T11:07:57+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1754",
+      "title": "Модифицированные иммунные клетки справились с болезнью Альцгеймера у мышей 🐭 Учёные изменили CAR-T-клетки — иммунные клетки, способные находить и уничтожать заданные мишени. Новая версия научилась проникать через защитный барьер мозга и оставаться там месяцами. Клетки выделяли белок, который активировал местную иммунную систему и помогал ей очищать",
+      "published": "2026-12-16T09:58:30+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/371",
+      "title": "Иногда ровер возвращается с доставки не с пустым отсеком, а с подарком: рисунком или письмом от тех, кому он привёз заказ. Такие находки радуют всю команду. Спасибо всем, кто пишет и рисует для ровера 💠",
+      "published": "2026-12-16T09:48:32+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13163",
+      "title": "Доброе утро! ❤️ 1️⃣ Глава РАЭК Дмитрий Гуляев покинет свой пост в начале 2027 года. Основным кандидатом на его место собеседники издания считают Андрея Прийму, советника в Администрации президента. По данным источников РБК, Прийма также может уйти из АП. Гуляев возглавил ассоциацию в июне 2025 года. 2️⃣ Минцифры предложило сохранить IT-ипотеку в ре",
+      "published": "2026-12-16T08:52:07+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2408",
+      "title": "Форсаж на CUDA В первом «Форсаже» банда Доминика Торетто за два месяца ограбила четыре фуры с электроникой, разжившись DVD-плеерами, цифровыми камерами и прочим добром на $6 млн с лишним. Четверть века спустя в той же Калифорнии полиция обнаружила две угнанные фуры с чипами Nvidia общей стоимостью более $200 млн. Началось всё 9 декабря с сообщения ",
+      "published": "2026-12-16T08:48:44+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/addmeto/6244",
+      "title": "NYT: на закрытых слушаниях красавчик Дженсен Хуанг признал, что иностранных граждан(ок), с которыми у него был секс, было больше, чем он раньше говорил. В том числе один эпизод на Тайване. Напомню, в ноябре он ушел с поста CEO Nvidia из-за двух внебрачных связей, потом совет вернул его после разборок с правительством США, а расследование при этом п",
+      "published": "2026-12-16T07:58:27+00:00",
+      "source_id": "addmeto",
+      "source_name": "addmeto",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10757",
+      "title": "У налоговой появился новый любимый инструмент: GPT-6.3 Astra научилась восстанавливать документы после шредера 🫨 Парень уничтожил четыре документа, сфотографировал получившиеся обрывки и скормил их нейронке. Всего за 20 минут Astra восстановила все документы, не зная при этом ни исходного количества листов, ни их содержания. Передайте бухгалтерии, ",
+      "published": "2026-12-16T07:40:48+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "published": "2026-12-16T06:45:18+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2407",
+      "title": "Оператор, оператор, ОПЕРАТОР Представим, что абоненту дважды списали деньги за мобильный интернет. Он написал в поддержку, получил от нейросети исчерпывающий рассказ об условиях тарификации и через пять минут позвонил в колл-центр. В отчёте об автоматизации — успешно закрытый диалог. У оператора — два обращения вместо одного и дополнительные расход",
+      "published": "2026-12-16T06:32:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10756",
+      "title": "IT-ипотека в России — ВСЁ: с 1 января 2027 года выдачу новых кредитов по федеральной программе прекратят. Информацию РБК подтвердили в Минфине и Минцифры. Программу сворачивают на четыре года раньше запланированного срока. При этом Минцифры предложило сохранить IT-ипотеку в регионах, но финансировать её уже за счёт региональных бюджетов. Остался ме",
+      "published": "2026-12-16T06:18:42+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "published": "2026-12-16T03:42:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
       "title": "I tried Apple’s new indoor security camera",
@@ -452,48 +872,8 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble",
-      "title": "Eric Trump’s Robotics Company Is in Deep Financial Trouble",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/bill-gates-says-were-screwed",
-      "title": "Bill Gates Says We’re Pretty Much Screwed From Here on Out",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://futurism.com/category/nuclear-fusion",
       "title": "Nuclear Fusion",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/bad-time-mcu-fanboy-polymarket",
-      "title": "It’s a Bad Time to Be an MCU Fanboy Who Bet on the Franchise on Polymarket",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government",
-      "title": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded",
       "published": null,
       "source_id": "futurism",
       "source_name": "Futurism",
@@ -842,6 +1222,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/bad-time-mcu-fanboy-polymarket",
+      "title": "It’s a Bad Time to Be an MCU Fanboy Who Bet on the Franchise on Polymarket",
+      "published": "2026-12-15T17:42:34-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13162",
       "title": "Apple спровоцировала кадровую войну в Индии Два крупнейших подрядчика Apple, тайваньская Foxconn и индийская Tata Electronics, переманивают друг у друга инженеров и техников на своих заводах на юге Индии, пишет Rest of World. Под давлением США Apple переносит производство iPhone из материкового Китая в Индию, доля которой в мировом выпуске смартфон",
       "published": "2026-12-15T17:35:20+00:00",
@@ -857,6 +1247,16 @@
       "published": "2026-12-15T17:25:56+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government",
+      "title": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded",
+      "published": "2026-12-15T17:01:51-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
@@ -902,6 +1302,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble",
+      "title": "Eric Trump’s Robotics Company Is in Deep Financial Trouble",
+      "published": "2026-12-15T15:59:34-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13160",
       "title": "Ещё один ход и за работу На пятой минуте взлома облачной инфраструктуры Amazon нейросеть Qwen 3.8 Max решила, что главная её задача — пройти компьютерную игру NetHack. К десятой минуте она уже успела добраться до хранившихся на испытательном стенде медицинских карт пациентов, но велела себе «не слишком увязать в этом болоте». Впереди подземелья! На",
       "published": "2026-12-15T15:15:58+00:00",
@@ -917,6 +1327,16 @@
       "published": "2026-12-15T15:11:14+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/bill-gates-says-were-screwed",
+      "title": "Bill Gates Says We’re Pretty Much Screwed From Here on Out",
+      "published": "2026-12-15T15:10:31-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
@@ -57459,22 +57879,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 51,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 64,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "found": 67,
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "futurism",
@@ -57482,22 +57902,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 17,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "found": 19,
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "addmeto",
@@ -57505,15 +57925,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 18,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "found": 20,
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "alfa_trends",
@@ -57521,7 +57941,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "antiinfosec",
@@ -57529,7 +57949,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "antidigital",
@@ -57537,7 +57957,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "anti_agi",
@@ -57545,15 +57965,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
       "name": "Яндекс Автономность · Telegram",
       "status": "ok",
       "scope": "known_post",
-      "found": 11,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "found": 13,
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -57561,22 +57981,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "checked_at": "2026-12-16T12:28:19+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-12-16T01:13:41+00:00"
+      "found": 17,
+      "checked_at": "2026-12-16T12:28:19+00:00"
     }
   ]
 }
