@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-16T21:45:27+00:00",
+  "updated_at": "2026-12-17T02:27:18+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
+      "title": "Meta says its new Muse Video 2 model can generate and edit multiple clips from one prompt.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1057905/ai-ceos-get-their-first-invitation-to-capitol-hill-under-democrats",
+      "title": "AI CEOs get their first invitation to Capitol Hill under Democrats.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "published": "2026-12-17T01:25:21+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "published": "2026-12-17T01:09:22+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "published": "2026-12-17T00:21:58+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "published": "2026-12-16T22:40:04+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "published": "2026-12-16T22:30:49+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "published": "2026-12-16T22:01:11+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "published": "2026-12-16T21:51:20+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
@@ -515,6 +625,16 @@
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "published": "2026-12-16T20:48:54+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T21:45:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "published": "2026-12-16T20:40:08+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -1952,16 +2072,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "published": "2026-12-16",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T21:45:27+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "published": "2026-12-15T23:48:41+00:00",
@@ -3192,29 +3302,9 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
-      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "published": "2026-12-15T01:06:42+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-15T05:11:42+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
       "published": "2026-12-15T00:46:47+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-15T05:11:42+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "published": "2026-12-14T23:13:28+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3929,6 +4019,26 @@
       "source_name": "antidigital",
       "tier": "russia",
       "first_seen": "2026-12-14T07:56:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "published": "2026-12-14",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-15T05:11:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "published": "2026-12-14",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-15T05:11:42+00:00",
       "attribution": ""
     },
     {
@@ -58718,23 +58828,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "found": 59,
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 67,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "found": 64,
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "futurism",
@@ -58742,7 +58852,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 57,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "bbc",
@@ -58750,14 +58860,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "addmeto",
@@ -58765,7 +58875,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "xor_journal",
@@ -58773,7 +58883,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "alfa_trends",
@@ -58781,7 +58891,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "antiinfosec",
@@ -58789,7 +58899,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "antidigital",
@@ -58797,7 +58907,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "anti_agi",
@@ -58805,7 +58915,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -58813,7 +58923,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -58821,14 +58931,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     },
     {
       "id": "rozetked",
@@ -58836,7 +58946,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 15,
-      "checked_at": "2026-12-16T21:45:27+00:00"
+      "checked_at": "2026-12-17T02:27:18+00:00"
     }
   ]
 }
