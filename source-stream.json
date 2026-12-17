@@ -1,6 +1,446 @@
 {
-  "updated_at": "2026-12-17T16:37:13+00:00",
+  "updated_at": "2026-12-17T21:14:47+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1058583/the-bill-to-ban-chinese-cars-in-the-us-is-heading-to-trumps-desk",
+      "title": "The bill to ban Chinese cars in the US is heading to Trump’s desk.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada",
+      "title": "about Chinese cars",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face",
+      "title": "HeyGen says it will now block other people from generating AI avatars with your face.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/943187/ai-content-creators",
+      "title": "generate an avatar",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1058372/the-train-game-gets-a-music-mode",
+      "title": "The train game gets a music mode.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/961152/denshattack-review",
+      "title": "Denshattack!",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058287/dji-osmo-mobile-9-smartphone-stabilizer-tracking",
+      "title": "DJI’s new smartphone stabilizer gets improved tracking and a lighter design.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058339/hisense-teases-its-ces-2027-reveal-and-its-more-sky-blue",
+      "title": "Hisense teases its CES 2027 reveal, and it’s more sky blue.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/858366/the-best-tvs-of-ces-2026",
+      "title": "it debuted last year",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058055/google-finance-mobile-app-iphone-ios-now-available",
+      "title": "The Google Finance app is now available on iOS.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/956754/google-finance-has-its-own-app-now",
+      "title": "launching for Android nearly six months ago",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058274/linkedin-now-lets-you-show-off-that-book-you-once-read",
+      "title": "LinkedIn now lets you show off that book you once read.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1058273/muse-ai-agents-skydive-vergecast",
+      "title": "Today’s Vergecast: The AI world’s Muse moment is here.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/microsoft-ai-head-says-humans-are-frogs-boiling-in-water",
+      "title": "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
+      "title": "Hundreds of Shredded Epstein Documents Reassembled Using AI",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction",
+      "title": "City Announces New Plan to Treat Drug Addiction With Cocaine Vapes",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/tesla-suspend-cybercab-guardrail-crash",
+      "title": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/49890-top-10-srednebyudzhetnyh-smartfonov-2026-goda",
+      "title": "Топ-10 среднебюджетных смартфонов 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50127-apple-priznala-iphone-6s-plus-i-iphone-xs-ustarevshimi-ustroystvami",
+      "title": "Apple признала iPhone 6s Plus и iPhone XS устаревшими устройствами",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50126-v-steam-nachalas-novogodnyaya-rasprodazha-so-skidkami-na-control-resonant-forza-horizon-6-i-drugie-igry",
+      "title": "В Steam началась новогодняя распродажа со скидками на Control Resonant, Forza Horizon 6 и другие игры",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50125-insayd-pervym-ustroystvom-openai-stanet-kolonka-v-forme-ponchika-stoimost-yu-bolee-300-dollarov",
+      "title": "Инсайд: первым устройством OpenAI станет колонка в форме пончика стоимостью более 300 долларов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50124-honor-i-arri-predstavili-sovmestnuyu-laboratoriyu-tehnologiy-mobil-noy-s-emki",
+      "title": "Honor и Arri представили совместную лабораторию технологий мобильной съёмки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50123-v-spotify-teper-mozhno-zagruzhat-sobstvennye-fayly-v-oblako-dlya-proslushivaniya-na-lyubyh-ustroystvah",
+      "title": "В Spotify теперь можно загружать собственные файлы в «облако» для прослушивания на любых устройствах",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "published": "2026-12-17T21:03:48+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "published": "2026-12-17T20:58:38+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "published": "2026-12-17T20:52:29+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "published": "2026-12-17T19:30:32+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "published": "2026-12-17T19:01:29+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2414",
+      "title": "Google выпустила закрытую ИБ-модель Gemini Titanium ​Google DeepMind выкатили Gemini Titanium, свою первую отдельную модель под кибербезопасность, реверс-инжиниринг и поиск багов. В открытый доступ или обычный API её не пустили. Доступ к модели можно получить только через закрытую программу Fairwind Beacon: выдают госструктурам, операторам критичес",
+      "published": "2026-12-17T18:31:04+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "published": "2026-12-17T18:29:37+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "published": "2026-12-17T18:09:35+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "published": "2026-12-17T18:00:31+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "published": "2026-12-17T18:00:08+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13175",
+      "title": "Рампа на взлёт Американский финтех Ramp привлёк $3 млрд при оценке $78 млрд , оформив уже третий крупный раунд за 2026 год. Сделку возглавил фонд Coatue Management при участии Thrive Capital , Founders Fund и TPG . Речь идёт о первичном финансировании с выпуском новых акций, причём большинство крупных действующих инвесторов докупили бумаги, чтобы у",
+      "published": "2026-12-17T17:58:11+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "published": "2026-12-17T17:42:57+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "published": "2026-12-17T17:30:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "published": "2026-12-17T16:57:03+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
       "title": "Tesla spent 2026 quietly quitting the car business",
@@ -237,26 +677,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-17T16:37:13+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/openai-delays-reveal-ai-device-interest-ipo",
-      "title": "OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-17T16:37:13+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/openai-model-phone-password",
-      "title": "OpenAI’s New Model Can Easily Guess Your Phone Password Just By Looking at Your Thumb Movements",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-17T16:37:13+00:00",
       "attribution": ""
@@ -602,11 +1022,31 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/university-refuse-guarantee-human-teach-class",
+      "title": "Rutgers University Refuses to Guarantee That Every Class Will Be Taught By a Human",
+      "published": "2026-12-17T11:49:43-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10762",
       "title": "Стример xQc изобрёл рейджкодинг — это как вайбкодинг, но нужно просто ОРАТЬ на нейросети. Чувак, не написавший ни строчки кода, уже неделю разрабатывает игры на стримах и сходит с ума. За это время гений успел: — Создать целую игровую студию из ИИ-агентов, разделить их на отделы и построить для них виртуальный офис; — Заставить 23 нейронки работать",
       "published": "2026-12-17T11:18:53+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/openai-delays-reveal-ai-device-interest-ipo",
+      "title": "OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters",
+      "published": "2026-12-17T10:41:21-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-17T16:37:13+00:00",
       "attribution": ""
@@ -792,6 +1232,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/openai-model-phone-password",
+      "title": "OpenAI’s New Model Can Easily Guess Your Phone Password Just By Looking at Your Thumb Movements",
+      "published": "2026-12-17T09:50:10-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2412",
       "title": "🤖 AID — AI-дайджест от @anti_agi Дорога OpenAI к IPO розами точно не усеяна. Вроде бы сейчас обсуждается подача заявки в конце февраля, чтобы выйти на биржу весной, хотя пока это еще вилами на воде. Напомним, что компания подала конфиденциальную заявку еще в июне, но в сентябре Сэм Альтман заявил , что в 2026 году IPO не будет. С деньгами тоже напр",
       "published": "2026-12-17T09:35:17+00:00",
@@ -949,6 +1399,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
       "attribution": ""
     },
     {
@@ -3032,16 +3502,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "published": "2026-12-15T18:44:04+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/anti_agi/2406",
       "title": "Клод, согласуй с Клодом Или как изобрести Евросоюз с основ В Anthropic дали ИИ-агентам возможность самостоятельно организовывать свою работу. Что они сделали в первую очередь? Конечно же изобрели бюрократию. Один из инженеров компании заметил, что его команда нейросетей стала подозрительно долго справляться с рутинными поручениями. Выяснилось, что ",
       "published": "2026-12-15T18:25:37+00:00",
@@ -3072,31 +3532,11 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
-      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-      "published": "2026-12-15T17:25:56+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government",
       "title": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded",
       "published": "2026-12-15T17:01:51-05:00",
       "source_id": "futurism",
       "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "published": "2026-12-15T16:50:53+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
@@ -4179,6 +4619,36 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-15T05:11:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
     },
     {
@@ -59708,23 +60178,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "found": 68,
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 64,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "found": 73,
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "futurism",
@@ -59732,22 +60202,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 22,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "found": 20,
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "addmeto",
@@ -59755,7 +60225,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "xor_journal",
@@ -59763,7 +60233,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "alfa_trends",
@@ -59771,7 +60241,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "antiinfosec",
@@ -59779,7 +60249,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "antidigital",
@@ -59787,7 +60257,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "anti_agi",
@@ -59795,7 +60265,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -59803,7 +60273,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -59811,14 +60281,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     },
     {
       "id": "rozetked",
@@ -59826,7 +60296,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-17T16:37:13+00:00"
+      "checked_at": "2026-12-17T21:14:47+00:00"
     }
   ]
 }
