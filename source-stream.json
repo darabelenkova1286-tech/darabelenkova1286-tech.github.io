@@ -1,6 +1,626 @@
 {
-  "updated_at": "2026-12-17T09:53:52+00:00",
+  "updated_at": "2026-12-17T16:37:13+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057921/the-meta-quest-3-is-getting-3d-movies-from-peacock",
+      "title": "The Meta Quest 3 is getting 3D movies from Peacock.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1024879/meta-and-lionsgate-are-3d-converting-new-movies-for-metas-vr-glasses",
+      "title": "converting new movies to 3D",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/999517/meta-vr-glasses-connect-2026-hands-on",
+      "title": "Meta VR Glasses",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+      "title": "GTA VI had the biggest game launch in US history",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058036/howard-lutnick-is-about-to-face-congress",
+      "title": "Howard Lutnick is about to face Congress.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058024/annas-archive-enforcement-action-server-lockout-shut-down",
+      "title": "Anna’s Archive is shutting down.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/913007/spotify-annas-archive-music-scraping-lawsuit-judgement",
+      "title": "open-source library / pirate activist group Anna’s Archive",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-answer-to-the-senate-about-chip-export-controls",
+      "title": "Commerce Secretary Howard Lutnick is set to answer to the Senate about chip export controls.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058012/sphere-entertainment-venue-nbc-universal-orlando-universe-theme-park-florida",
+      "title": "Another Sphere could come to the Universal theme park in Orlando.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/864192/sphere-entertainment-mini-venue-maryland-national-harbor",
+      "title": "additional Spheres for Maryland",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/627566/mini-sphere-entertainment-vegas-immersive-venue",
+      "title": "mini-Spheres",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058006/boschs-new-in-vehicle-ai-assistant-can-tell-your-coworkers-if-traffic-is-making-you-late-for-a-meeting",
+      "title": "Bosch’s new in-vehicle AI assistant can tell your coworkers if traffic is making you late for a meeting.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057995/lgs-next-gaming-monitor-has-an-ai-sidekick",
+      "title": "LG’s next gaming monitor has an “AI sidekick.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057984/google-discover-no-longer-works-on-third-party-android-launchers",
+      "title": "Google Discover no longer works on third-party Android launchers.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/openai-delays-reveal-ai-device-interest-ipo",
+      "title": "OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/openai-model-phone-password",
+      "title": "OpenAI’s New Model Can Easily Guess Your Phone Password Just By Looking at Your Thumb Movements",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
+      "title": "England's esports team crowned champions of Europe",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjj810egjo",
+      "title": "Schools shut early for Christmas after malware attack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50114-xiaomi-vypustila-moschnyy-fonarik-s-dal-nost-yu-osvescheniya-bolee-400-metrov",
+      "title": "Xiaomi выпустила мощный фонарик с дальностью освещения более 400 метров",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50122-lg-predstavila-igrovoy-monitor-s-ii-pomoschnikom",
+      "title": "LG представила игровой монитор с ИИ-помощником",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50121-smi-rossiyskie-kinoteatry-smogut-prokatyvat-mstiteley-doktor-dum-i-tret-yu-dyunu-s-14-yanvarya-2027-goda",
+      "title": "СМИ: российские кинотеатры смогут прокатывать новых «Мстителей» и третью «Дюну» с 14 января 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50120-oneplus-predstavila-igrovuyu-lineyku-smartfonov-turbo-7",
+      "title": "OnePlus представила игровую линейку смартфонов Turbo 7",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50119-v-aeroportu-sheremet-evo-poyavilas-vozmozhnost-registracii-na-reysy-cherez-messendzher-max",
+      "title": "В аэропорту «Шереметьево» появилась возможность регистрации на рейсы через мессенджер Max",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50118-startap-superheat-predstavil-vodonagrevatel-s-videokartami-rtx-4090",
+      "title": "Стартап Superheat представил водонагреватель с видеокартами RTX 4090",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50116-ii-kompan-on-lyumen-ot-yandeksa-teper-est-v-kinopoiske-muzyke-i-knigah",
+      "title": "ИИ-компаньон «Люмен» от «Яндекса» теперь есть в «Кинопоиске», «Музыке» и «Книгах»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50115-ninkear-predstavila-14-dyuymovyy-noutbuk-transformer-ybook14-na-baze-intel-wildcat-lake",
+      "title": "Ninkear представила 14-дюймовый ноутбук-трансформер Ybook14 на базе Intel Wildcat Lake",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50112-google-slomala-dostup-k-lente-discover-dlya-storonnih-launcherov",
+      "title": "Google сломала доступ к ленте Discover для сторонних лаунчеров",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "published": "2026-12-17T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13174",
+      "title": "ОТП Банк обсуждает возможную выплату дивидендов Акционеры ОТП Банка 12 февраля 2027 года на внеочередном собрании снова будут решать вопрос о выплате дивидендов. Пока детали неизвестны, обсуждение продолжается, но общий вектор резонирует с позицией Петера Чани, главы OTP Group: «Мы не любим уходить ни из одной страны». @antidigital",
+      "published": "2026-12-17T15:50:33+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13173",
+      "title": "Kaspersky наращивает корпоративный бизнес на фоне усложнения киберугроз Зарубежные продажи Kaspersky за первые три квартала 2026 года выросли на 3–4%, а выручка Enterprise-направления при этом росла двузначными темпами почти во всех регионах, кроме Европы. Сейчас на международные рынки приходится около половины бизнеса Kaspersky . «Наша задача — ра",
+      "published": "2026-12-17T15:35:08+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "published": "2026-12-17T15:21:16+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "published": "2026-12-17T15:14:50+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10769",
+      "title": "Вежливость сегодня обходится дорого 😂 @xor_journal",
+      "published": "2026-12-17T15:14:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout",
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "published": "2026-12-17T15:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13172",
+      "title": "Три года спустя три года Савеловский райсуд Москвы отправил на три года в колонию общего режима бывших вице-президентов «Сирена-Трэвел» Александра Кальчука и Игоря Ройтмана. Обоих признали виновными по части 2 статьи 274 УК \"нарушение правил эксплуатации средств хранения и обработки компьютерной информации, повлекшее тяжкие последствия\". Под стражу",
+      "published": "2026-12-17T14:59:51+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices",
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "published": "2026-12-17T14:39:21+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "published": "2026-12-17T14:30:22+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10768",
+      "title": "35 млн человек смогут делегировать нейронке поиск товаров и услуг — Авито масштабирует своего ИИ-ассистента Ави 😎 Нейронку в течение года обучали понимать текстовые и голосовые запросы, искать товары по фотографиям, сравнивать предложения с учётом характеристик, цен и отзывов и даже составлять сообщения продавцам. По словам управляющего директора п",
+      "published": "2026-12-17T14:25:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antiinfosec/341",
+      "title": "Три года спустя три года Савеловский райсуд Москвы отправил на три года в колонию общего режима бывших вице-президентов «Сирена-Трэвел» Александра Кальчука и Игоря Ройтмана. Обоих признали виновными по части 2 статьи 274 УК \"нарушение правил эксплуатации средств хранения и обработки компьютерной информации, повлекшее тяжкие последствия\". Под стражу",
+      "published": "2026-12-17T14:23:56+00:00",
+      "source_id": "antiinfosec",
+      "source_name": "antiinfosec",
+      "tier": "russia",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1761",
+      "title": "Крупнейший нейтринный детектор в мире хотят увеличить в восемь раз 🐧 В Антарктиде готовят расширение обсерватории IceCube, которая улавливает нейтрино — почти неуловимые частицы из далёкого космоса. Они рождаются при взрывах звёзд и других мощных космических событиях. Поскольку нейтрино почти не взаимодействуют с веществом , они могут проходить скв",
+      "published": "2026-12-17T14:14:26+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10767",
+      "title": "Все этапы профессионального роста безопасника 😂 @xor_journal",
+      "published": "2026-12-17T13:56:17+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright",
+      "title": "Cybersecurity leaders are not alright",
+      "published": "2026-12-17T13:45:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10766",
+      "title": "Разраб запихнул нейронку прямо в механическую клавиатуру 😳 Крошечный трансформер весом всего 36 КБ работает на собственном чипе клавиатуры, исправляет опечатки и подсвечивает клавиши, которые юзер, вероятнее всего, нажмёт следующими. При этом в тестах нейронка даже обошла автокоррекцию macOS. И самое классное — модель выложили в опенсорс. Демо тут ",
+      "published": "2026-12-17T13:30:00+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13171",
+      "title": "Яндекс научил Алису программировать умный дом с помощью ИИ-агента «Действуй» Это избавит пользователей от нужды настраивать последовательность действий вручную. По промпту агент сам подберет подключенную технику и задаст параметры. Сценарий можно будет отредактировать в том же чате. Агент также будет находить причины сбоев, анализировать настройки.",
+      "published": "2026-12-17T13:18:52+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1760",
+      "title": "Учёные создали ткань из креветок, которая охлаждает кожу на 12 °C сильнее хлопка 🧊 Исследователи из Саудовской Аравии разработали материал Anti-B. Он отражает солнечный свет и отводит тепло от тела в виде инфракрасного излучения . В испытаниях под открытым солнцем искусственная кожа под Anti-B оказалась на 12,3 °C холоднее , чем под хлопком. Дополн",
+      "published": "2026-12-17T13:13:26+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/anti_agi/2413",
+      "title": "Веру променяли на перчик ​SemiAnalysis опубликовала на платформе InferenceX первые замеры кастомного ИИ-чипа OpenAI Jalapeño, созданного вместе с Broadcom. В тесте AgentX система гоняла реальные сессии кодинг-агентов Claude Code на модели Muse Spark Open (816B параметров, FP4). Результат любопытный: чип OpenAI обошёл флагманскую NVIDIA Vera Rubin N",
+      "published": "2026-12-17T13:13:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10765",
+      "title": "🤖 Зачем роверам звук? И правда ли, что они стали быстрее? Отвечаем на эти и многие другие вопросы пользователей про роботов-доставщиков — в YaC 2026 Live . ↘️ Собрали лучшие моменты пятичасового стрима на Кинопоиске , YouTube-канале Яндекса и в VK Видео . А полную запись — на Кинопоиске , Twitch и в VK Видео . Подписывайтесь 〰️ @yandex",
+      "published": "2026-12-17T13:00:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10764",
+      "title": "Вот мы и посмотрим, кто косячил 😁 @xor_journal",
+      "published": "2026-12-17T12:34:57+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10762",
+      "title": "Стример xQc изобрёл рейджкодинг — это как вайбкодинг, но нужно просто ОРАТЬ на нейросети. Чувак, не написавший ни строчки кода, уже неделю разрабатывает игры на стримах и сходит с ума. За это время гений успел: — Создать целую игровую студию из ИИ-агентов, разделить их на отделы и построить для них виртуальный офис; — Заставить 23 нейронки работать",
+      "published": "2026-12-17T11:18:53+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1759",
+      "title": "Первые в фантехе. Приложение Альфа-Банка признали ЛУЧШИМ в стране — по версии Markswebb 😂 Восьмой год подряд забираем награды в номинациях Digital Office и Daily Banking . За это время прошли путь от мобильного банка до целой фантех-платформы . Теперь в приложении можно не только управлять деньгами, но и смотреть премьеры Альфа-Шоу , заказывать про",
+      "published": "2026-12-17T10:33:16+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
     {
       "url": "https://www.theverge.com/tech/1057977/our-first-look-at-googles-next-gen-nest-cam-with-floodlight",
       "title": "Our first look at Google’s next-gen Nest Cam with Floodlight.",
@@ -209,6 +829,16 @@
       "source_name": "Яндекс Автономность · Telegram",
       "tier": "russia",
       "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/trump-family-dynasty-wealth-collapse-crypto",
+      "title": "The Trump Family’s Wealth Is Rapidly Disappearing Amid the Crypto Collapse",
+      "published": "2026-12-17T08:37:54-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T16:37:13+00:00",
       "attribution": ""
     },
     {
@@ -2572,16 +3202,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack",
-      "title": "MetLife confirms data breach after November cyberattack",
-      "published": "2026-12-15T14:28:43+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10752",
       "title": "Узнаём, за что можем получить налоговый вычет и сколько денег вернуть за этот год с помощью ИИ 💰 В СберБанк Онлайн работает налоговый помощник на базе ИИ, который покажет подходящие расходы у компаний-партнёров, рассчитает возможную сумму возврата и с вашего согласия запустит процесс оформления вычета. Компании, в которой вы тратили, останется пров",
       "published": "2026-12-15T14:12:02+00:00",
@@ -3559,6 +4179,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-15T05:11:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
     },
     {
@@ -59078,31 +59708,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 60,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "found": 58,
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 66,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "found": 64,
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 57,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "found": 58,
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "bbc",
@@ -59110,14 +59740,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "addmeto",
@@ -59125,15 +59755,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 20,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "found": 19,
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "alfa_trends",
@@ -59141,7 +59771,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "antiinfosec",
@@ -59149,15 +59779,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "found": 20,
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "anti_agi",
@@ -59165,7 +59795,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -59173,7 +59803,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -59181,14 +59811,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     },
     {
       "id": "rozetked",
@@ -59196,7 +59826,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-17T09:53:52+00:00"
+      "checked_at": "2026-12-17T16:37:13+00:00"
     }
   ]
 }
