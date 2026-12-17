@@ -1,6 +1,256 @@
 {
-  "updated_at": "2026-12-17T02:27:18+00:00",
+  "updated_at": "2026-12-17T09:53:52+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1057977/our-first-look-at-googles-next-gen-nest-cam-with-floodlight",
+      "title": "Our first look at Google’s next-gen Nest Cam with Floodlight.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/789412/new-nest-cams-nest-doorbell-launch-price-specs-release-date",
+      "title": "2025 Nest camera lineup refresh",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash",
+      "title": "Tesla Cybercabs suspended in Round Rock, Texas, following highway crash.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/692639/tesla-robotaxi-mistake-wrong-lane-phantom-braking",
+      "title": "many others occuring",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr3eglqg8ld7o",
+      "title": "The AI drones that could save farmers hundreds",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crp3egedj18po",
+      "title": "How AI and moth photography could help farmers protect wildlife",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm93rzzekvp6o",
+      "title": "Council told to reveal deputy leader complaint cost",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/reviews/49959-obzor-iqoo-16-moschnyy-universal-na-vse-den-gi",
+      "title": "Обзор iQOO 16: мощный универсал на все деньги",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50104-variety-vybral-16-luchshih-horror-fil-mov-2026-goda",
+      "title": "Variety выбрал 16 лучших хоррор-фильмов 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50111-aliexpress-preduprezhdaet-o-vozmozhnom-podorozhanii-tovarov-v-rossii-na-22",
+      "title": "AliExpress предупреждает пользователей из России о подорожании товаров из-за границы",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50110-realme-vnedrila-v-17-ultra-igrovuyu-sistemu-acefps-s-podderzhkoy-do-185-fps-dlya-20-igr",
+      "title": "realme внедрила в 17 Ultra игровую систему AceFPS с поддержкой до 185 fps для 20+ игр",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50109-mstiteli-doktor-dum-stali-samym-nizkoocenennym-fil-mom-kinovselennoy-marvel",
+      "title": "«Мстители: Доктор Дум» стали самым низкооценённым фильмом киновселенной Marvel",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50108-squadron-42-nakonec-to-poluchila-datu-reliza-shuter-po-star-citezen-vyydet-30-iyunya-2027-goda",
+      "title": "Squadron 42 наконец-то получила дату релиза: шутер по Star Citezen выйдет 30 июня 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50107-vyshla-shestaya-beta-android-17-qpr3-chto-izmenilos",
+      "title": "Вышла шестая бета Android 17 QPR3 — что изменилось?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50106-bloomberg-vision-pro-nedostupen-pochti-vo-vseh-magazinah-apple-v-ssha",
+      "title": "Bloomberg: Vision Pro сложно купить почти во всех магазинах Apple в США",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50105-google-poisk-teper-trebuet-voyti-v-akkaunt-chtoby-uvidet-vse-rezul-taty-poiska",
+      "title": "«Google Поиск» теперь требует войти в аккаунт, чтобы увидеть все результаты поиска",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2412",
+      "title": "🤖 AID — AI-дайджест от @anti_agi Дорога OpenAI к IPO розами точно не усеяна. Вроде бы сейчас обсуждается подача заявки в конце февраля, чтобы выйти на биржу весной, хотя пока это еще вилами на воде. Напомним, что компания подала конфиденциальную заявку еще в июне, но в сентябре Сэм Альтман заявил , что в 2026 году IPO не будет. С деньгами тоже напр",
+      "published": "2026-12-17T09:35:17+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13170",
+      "title": "\"М.Видео\" столкнулась с целой волной исков от поставщиков, дистрибьюторов и арендодателей: общая сумма требований к операционной компании сети на 16 декабря достигла 16,6 млрд рублей. С начала 2026 года ООО \"МВМ\" стало ответчиком по 329 арбитражным делам. Для сравнения: в 2025 году сумма претензий составляла 2,3 млрд рублей, в 2024-м - 509 млн, а в",
+      "published": "2026-12-17T09:26:11+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1757",
+      "title": "Водонагреватель с двумя видеокартами превратит тепло от ИИ-вычислений в горячую воду 💦 Компания Superheat разработала I2C — водонагреватель со встроенным компьютером на двух видеокартах RTX 4090. Пока они выполняют вычисления для ИИ, выделяемое тепло передаётся в бак объёмом 190 литров . Вода нагревается до 60 °C. Вычислительные мощности можно испо",
+      "published": "2026-12-17T09:23:16+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/374",
+      "title": "За каждым доставленным заказом стоит человек, который помогает вам успевать больше, не отвлекаться на лишнее и находить время для действительно важного. Курьеры Яндекса каждый день делают тысячи маленьких, но важных дел: привозят продукты, еду, посылки и всё, что нужно здесь и сейчас. Сегодня хотим сказать спасибо каждому, кто выбирает этот путь и ",
+      "published": "2026-12-17T09:20:01+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13169",
+      "title": "Доброе утро! ❤️ 1️⃣ Домашний интернет в России дорожает быстрее прогнозов операторов. Участники рынка ожидали повышения тарифов в 2027 году в пределах 5–10%, однако МТС уже увеличила стоимость для части московских абонентов на 13%, а «Билайн» в некоторых регионах — на 13–14%. Региональные провайдеры также объявляют о повышении цен на 10–15%. 2️⃣ Ми",
+      "published": "2026-12-17T08:27:40+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2411",
+      "title": "Фигня ваша GTA, я такую за лето соберу Почти десять лет Rockstar потратила на разработку GTA VI. А стоило просто немного подождать, пока нейросети поумнеют. Операционный директор Epic Games Дэниел Фогель считает , что уже в феврале-марте 2027 года можно будет сесть за разработку сопоставимой игры с помощью ИИ и через несколько месяцев выпустить её ",
+      "published": "2026-12-17T07:35:23+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10761",
+      "title": "GPT-6.3 Astra восстановила 182 уничтоженных в шредере документа Эпштейна — с задачей, если что, не смогло полностью справиться даже ФБР 😳 Через два дня после смерти Эпштейна ФБР обнаружило на его частном острове уничтоженные документы. В январе Минюст США опубликовал 109 страниц с фотографиями обрывков, но они были так и не прочитаны… до этого дня.",
+      "published": "2026-12-17T07:22:31+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "published": "2026-12-17T04:53:24+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
       "title": "Meta says its new Muse Video 2 model can generate and edit multiple clips from one prompt.",
@@ -58828,23 +59078,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 59,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "found": 60,
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 64,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "found": 66,
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "futurism",
@@ -58852,22 +59102,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 57,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 20,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "found": 22,
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "addmeto",
@@ -58875,7 +59125,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "xor_journal",
@@ -58883,15 +59133,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "alfa_trends",
       "name": "Альфа Тренды",
       "status": "ok",
       "scope": "known_post",
-      "found": 18,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "found": 17,
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "antiinfosec",
@@ -58899,7 +59149,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "antidigital",
@@ -58907,7 +59157,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "anti_agi",
@@ -58915,7 +59165,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -58923,7 +59173,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -58931,22 +59181,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "checked_at": "2026-12-17T09:53:52+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-17T02:27:18+00:00"
+      "found": 16,
+      "checked_at": "2026-12-17T09:53:52+00:00"
     }
   ]
 }
