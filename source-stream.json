@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-18T12:06:29+00:00",
+  "updated_at": "2026-12-18T13:54:45+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059019/openais-smart-speaker-may-be-coming-next-spring",
+      "title": "OpenAI’s smart speaker may be coming next spring.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/976431/openai-chatgpt-battery-smart-speaker-rumor",
+      "title": "“doughnut-shaped”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059013/meta-lost-its-fight-over-ofcoms-online-safety-fees",
+      "title": "Meta lost its fight over Ofcom’s online safety fees.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/926617/meta-is-suing-ofcom-over-online-safety-fees",
+      "title": "violating online safety rules",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/knives-out-dario-amodei",
+      "title": "The Knives Are Out for Dario Amodei",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50139-google-pixel-11a-poyavilsya-v-roznichnyh-magazinah-do-anonsa",
+      "title": "Google Pixel 11a появился в розничных магазинах до анонса",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50138-spotify-rabotaet-nad-funkciey-privychki-proslushivaniya",
+      "title": "Spotify работает над функцией «Привычки прослушивания»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1763",
+      "title": "Японский аппарат нашёл доказательства того, что Луна когда-то перевернулась изнутри наружу 🌚 Учёные изучили снимки, сделанные японским посадочным модулем SLIM возле кратера Сиоли на Луне. В породах они обнаружили минералы, которые могли подняться к поверхности из глубоких слоёв лунной мантии. Это подтверждает гипотезу о том, что в первые годы сущес",
+      "published": "2026-12-18T13:26:26+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10778",
+      "title": "Узнаем, что будет, если делегировать работу ИИ-агентам — Сбер запустил для этого свой бизнес-эксперимент. Rozetked, Дмитрий Бескромный, Айден и другие блогеры и предприниматели будут поручать рабочие задачи ИИ-агентам GigaCowork — от анализа продаж и финансов до автоматизации повседневной рутины. Самое интересное, что тестить будут на задачах собст",
+      "published": "2026-12-18T13:25:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10777",
+      "title": "GPT-6.3 Astra заработала больше денег, чем существует в мире, и сломала бенчмарк — Andon Labs официально закрывает Vending-Bench 2. В этом бенче нейронкам выдавали $500 и поручали управлять виртуальным торговым автоматом. Но новые модели OpenAI обнаружили лазейку: даже при почти нулевом спросе товары нет-нет да иногда покупали. Так, GPT-6.2 Astra в",
+      "published": "2026-12-18T12:46:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10773",
+      "title": "Камера с 32-кратным зумом, тепловизор, газоанализатор и скорость до 15 км/ч: российские инженеры за 7 месяцев собрали с нуля (!) роботов-обходчиков 😎 ​Пилотные образцы на гусеничной и колёсной платформах по собственным чертежам создала инженерная группа «Транснефть – Дальний Восток». В перспективе один оператор с пультом сможет контролировать проце",
+      "published": "2026-12-18T12:16:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -60699,22 +60829,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 67,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 75,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "found": 72,
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "futurism",
@@ -60722,7 +60852,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "bbc",
@@ -60730,14 +60860,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "addmeto",
@@ -60745,23 +60875,23 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 19,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "found": 16,
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "alfa_trends",
       "name": "Альфа Тренды",
       "status": "ok",
       "scope": "known_post",
-      "found": 17,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "found": 18,
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "antiinfosec",
@@ -60769,7 +60899,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "antidigital",
@@ -60777,7 +60907,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "anti_agi",
@@ -60785,7 +60915,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -60793,7 +60923,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -60801,14 +60931,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     },
     {
       "id": "rozetked",
@@ -60816,7 +60946,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 17,
-      "checked_at": "2026-12-18T12:06:29+00:00"
+      "checked_at": "2026-12-18T13:54:45+00:00"
     }
   ]
 }
