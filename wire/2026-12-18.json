@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "icecube-gen2-design-award-2026-12-15",
+      "published": "2026-12-15",
+      "rubric": "hardware",
+      "title_ru": "Проект IceCube-Gen2 получил $17,5 млн на проектирование",
+      "title_en": "IceCube-Gen2 receives $17.5 million for design work",
+      "summary_ru": "Новость обнаружена в «Альфа Тренды» и проверена по сообщению обсерватории IceCube от 15 декабря. Грант NSF финансирует разработку проекта, новых датчиков и буровой системы. Предлагаемый детектор охватил бы в восемь раз больший объём льда, но решение о строительстве ещё не объявлено.",
+      "summary_en": "Spotted via Alfa Trends and checked against IceCube's December 15 announcement. The NSF award funds design work on sensors, drilling, and the proposed observatory. IceCube-Gen2 would instrument eight times more ice, but construction has not been approved by this award.",
+      "source": "https://t.me/alfa_trends/1761",
+      "primary_source": "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/",
+      "primary_verified": true,
+      "via": "Новости из ТГ Альфы"
+    },
+    {
+      "id": "yandex-alice-business-professions-2026-12-17",
+      "published": "2026-12-17",
+      "rubric": "yandex",
+      "title_ru": "Алиса AI для бизнеса получила режимы для трёх профессий",
+      "title_en": "Yandex adds three professional modes to Alice AI for Business",
+      "summary_ru": "Обнаружено в пресс-центре Яндекса; его сообщение служит первоисточником. Режимы маркетолога, бухгалтера и юриста подключаются в разделе плагинов и работают со специализированными сервисами. Сейчас это функция корпоративной Алисы AI; расширение на обычную Алису обещано в следующем году.",
+      "summary_en": "Spotted and verified in Yandex's own December 17 release. Marketing, accounting, and legal modes connect through plugins and use specialist services. They are available in Alice AI for Business now; Yandex plans to bring them to the consumer assistant next year.",
+      "source": "https://ir.yandex.ru/press-releases?id=17-12-2026-01&year=2026",
+      "primary_source": "https://ir.yandex.ru/press-releases?id=17-12-2026-01&year=2026",
+      "primary_verified": true
+    },
+    {
+      "id": "yandex-lumen-entertainment-2026-12-17",
+      "published": "2026-12-17",
+      "rubric": "yandex",
+      "title_ru": "Яндекс расширил ИИ-компаньона Люмена на три сервиса",
+      "title_en": "Yandex expands its Lumen AI companion across three services",
+      "summary_ru": "Обнаружено и проверено в пресс-релизе Яндекса от 17 декабря. Люмен теперь доступен в Кинопоиске, Музыке и Книгах: напоминает сюжет сериала, рассказывает об артисте и помогает вернуться к книге после паузы. Эти сценарии заявлены компанией; качество ответов независимо не проверялось.",
+      "summary_en": "Spotted and verified in Yandex's December 17 release. Lumen now appears in Kinopoisk, Music, and Books to recap series, provide artist context, and help readers resume a book. These are company-described use cases; answer quality was not independently tested.",
+      "source": "https://ir.yandex.ru/press-releases?id=17-12-2026-03&year=2026",
+      "primary_source": "https://ir.yandex.ru/press-releases?id=17-12-2026-03&year=2026",
+      "primary_verified": true
+    },
+    {
+      "id": "lovable-native-mobile-apps-2026-12-17",
+      "published": "2026-12-17",
+      "rubric": "ai",
+      "title_ru": "Lovable добавил создание приложений для iOS и Android",
+      "title_en": "Lovable adds native iOS and Android app creation",
+      "summary_ru": "Повод обнаружен в TechCrunch и сверён с анонсом Lovable. Сервис собирает приложение на React Native и Expo из описания, даёт предпросмотр на виртуальном или собственном устройстве и помогает подготовить публикацию. Проверка магазинов и требования к аккаунтам разработчика остаются обязательными.",
+      "summary_en": "Spotted at TechCrunch and verified against Lovable's announcement. The service builds an Expo and React Native app from a description, previews it on cloud or personal devices, and helps prepare store submission. App-store review and developer-account requirements still apply.",
+      "source": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "primary_source": "https://lovable.dev/en/blog/native-mobile-apps-in-lovable",
+      "primary_verified": true
+    },
+    {
+      "id": "google-finance-ios-2026-12-17",
+      "published": "2026-12-17",
+      "rubric": "hardware",
+      "title_ru": "Google Finance выпустил приложение для iPhone",
+      "title_en": "Google Finance launches an iPhone app",
+      "summary_ru": "Обнаружено в TechCrunch и проверено в блоге Google от 17 декабря. Приложение показывает котировки, списки наблюдения и портфели с синхронизацией с веб-версией, а также ответы ИИ со ссылками. Компания объявила глобальный запуск на iOS после выхода версии для Android.",
+      "summary_en": "Spotted at TechCrunch and checked against Google's December 17 post. The iOS app offers market data, watchlists, portfolios synced with the web, and AI answers with links. Google says the iPhone app is launching globally after the Android version.",
+      "source": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "primary_source": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "primary_verified": true
+    },
+    {
+      "id": "spotify-personal-audio-cloud-2026-12-17",
+      "published": "2026-12-17",
+      "rubric": "hardware",
+      "title_ru": "Spotify разрешил переносить личные аудиофайлы между устройствами",
+      "title_en": "Spotify lets personal audio follow listeners across devices",
+      "summary_ru": "Обнаружено в TechCrunch и сверено с сообщением Spotify от 17 декабря. Импортированные файлы становятся доступны на разных устройствах, остаются закрытыми по умолчанию и могут быть открыты максимум десяти людям. Функция постепенно появляется у совершеннолетних пользователей в отдельных странах; загруженные записи не попадают в поиск и рекомендации.",
+      "summary_en": "Spotted at TechCrunch and checked against Spotify's December 17 announcement. Imported audio can follow a user across devices, stays private by default, and can be shared with up to ten people. The rollout is limited to adults in select markets; uploads do not enter search or recommendations.",
+      "source": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "primary_source": "https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/",
+      "primary_verified": true
+    }
+  ]
+}

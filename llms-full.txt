@@ -2,6 +2,170 @@
 
 
 
+===== EDITION 16 — 2026-12-18 =====
+
+## От редакции
+
+Сегодня три запуска ИИ-продуктов: открытые модели Mistral 5, специализированная модель Google для киберзащиты и новые голосовые функции Claude. В короткой ленте — мобильные приложения, новости Яндекса и финансирование проекта нейтринного телескопа. Для каждого анонса отделяем доступные функции от обещаний и результатов собственных испытаний компаний.
+
+## Editorial
+
+Today's edition examines three AI launches: Mistral 5 open-weight models, Google's specialized cyber-defense model, and Claude's new voice features. The short wire covers mobile apps, Yandex, and funding for a proposed neutrino telescope. Each story distinguishes available features from plans and company-run tests.
+
+
+----- 01-mistral-5 (ai) — primary: https://mistral.ai/news/mistral-5/ -----
+
+## Русская версия
+
+Французская Mistral [представила](https://mistral.ai/news/mistral-5/) 17 декабря семейство Mistral 5: модели Nano и Flash. Об анонсе мы узнали из TechCrunch и сверили параметры с публикацией разработчика. Обе модели доступны в предварительной версии: веса можно скачать, а сами модели — попробовать через сервисы Mistral и партнёров. Это запуск для экспериментов и внедрения с оговорками, а не утверждение о завершённой стабильной версии.
+
+Nano содержит 95 миллиардов параметров, из которых при обработке токена активны около 7 миллиардов. По словам Mistral, модель помещается на одном ускорителе NVIDIA Hopper. Более крупная Flash имеет 422 миллиарда параметров и около 24 миллиардов активных. Оба варианта созданы совместно с NVIDIA и относятся к архитектуре, в которой для каждого запроса используется часть общей модели. Разница важна для стоимости вычислений, хотя реальная скорость зависит от оборудования, длины запроса и способа размещения.
+
+Компания делает акцент на задачах программирования и агентной работе. В собственной проверке на 200 задачах, составленных из ранее слитых изменений внутреннего репозитория и исключённых из обучения, Flash решила 77% задач с первой попытки. Такая оценка полезна для понимания подхода Mistral, но не заменяет независимую проверку на рабочих задачах других организаций. Сравнения с конкурентами в пресс-материале тоже следует читать с учётом выбранных тестов и настроек.
+
+Веса распространяются по Mistral Ecosystem Open-Weight 5 — модифицированной MIT-лицензии с условиями для крупных коммерческих пользователей и провайдеров моделей. Поэтому «открытые веса» не означают отсутствие любых ограничений. Предварительные тарифы API начинаются с $0,105 за миллион входных токенов для Nano и $0,21 для Flash.
+
+### Почему это важно
+
+Новые модели расширяют выбор для команд, которым нужно разворачивать ИИ на своей инфраструктуре и контролировать расходы. Окончательный вывод об их качестве потребует независимых испытаний после предварительного запуска.
+
+## English version
+
+French AI company Mistral [introduced](https://mistral.ai/news/mistral-5/) the Mistral 5 family on December 17: Nano and Flash. We found the announcement through TechCrunch and checked the specifications against Mistral's own release. Both models are in preview. Their weights can be downloaded, and they can be tried through Mistral and partner services. This is a launch for testing and deployment with caveats, rather than a claim that the models have reached a final stable release.
+
+Nano has 95 billion total parameters, with about 7 billion active for a given token. Mistral says it can run on a single NVIDIA Hopper accelerator. The larger Flash has 422 billion total parameters and about 24 billion active. Both were developed with NVIDIA and use an architecture that activates only part of the full model for each request. That distinction matters for compute costs, although actual speed depends on hardware, prompt length, and deployment choices.
+
+Mistral emphasizes coding and agent work. In its internal evaluation of 200 tasks derived from merged changes to its own codebase and held out from training, Flash solved 77% on the first attempt. The test helps explain Mistral's approach but cannot replace independent evaluation on other organizations' work. Claims comparing the new models with rivals likewise depend on the chosen benchmarks and settings.
+
+The weights use the Mistral Ecosystem Open-Weight 5 license, a modified MIT license with conditions for large commercial users and model hosting providers. “Open-weight” therefore does not mean unrestricted use. Preview API pricing starts at $0.105 per million input tokens for Nano and $0.21 for Flash.
+
+### Why it matters
+
+The models give teams that want to host AI on their own infrastructure another choice on performance and cost. Their quality across real workloads still needs independent testing beyond the preview release.
+
+
+----- 02-gemini-titanium (security) — primary: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ -----
+
+## Русская версия
+
+Google [анонсировала](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) 16 декабря Gemini Titanium — специализированную модель для сложных задач кибербезопасности. Мы заметили повод в российском Telegram-канале anti_agi и проверили описание на сайте Google. Компания говорит о поиске уязвимостей, анализе программ, проверке цепочек эксплуатации и подготовке исправлений. Это модель с возможностями двойного назначения, поэтому её распространение устроено иначе, чем доступ к обычному чат-боту.
+
+Сейчас Titanium получают отдельные команды Google и одобренные внешние партнёры через новый уровень программы Fairwind под названием Beacon. Он предназначен для операторов критической инфраструктуры, уполномоченных исследователей безопасности и некоторых государственных организаций. Для участия предусмотрены дополнительная проверка, правила применения и технические ограничения. Доступ через API уже есть у части партнёров; интеграцию с агентом исправления кода CodeMender Google обещает в ближайшие недели. Следовательно, нельзя считать Titanium общедоступной моделью.
+
+В анонсе приводятся результаты тестов и отзывы партнёров, которые обнаруживали серьёзные ошибки в программном обеспечении. Google также сообщает о низкой доле успешных атак на модель через косвенные подсказки в отдельных бенчмарках. Но эти показатели относятся к выбранным тестам и не доказывают, что система не поддаётся другим видам атак или что все найденные уязвимости уже исправлены. Компания не публикует независимый аудит всех описанных результатов.
+
+Titanium должна помогать защитникам доводить работу от обнаружения ошибки до проверенного исправления. При этом решения о проверке систем, раскрытии уязвимостей и применении патчей остаются операционными задачами людей и организаций. Цена для доступного сейчас API указана как $6 за миллион входных и $30 за миллион выходных токенов.
+
+### Почему это важно
+
+Сильные агентные модели становятся инструментом исследователей защиты. Ограниченный доступ и проверка получателей здесь являются частью самого продукта, поскольку одни и те же навыки анализа кода могут использоваться для атаки.
+
+## English version
+
+Google [announced](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) Gemini Titanium on December 16, a specialized model for demanding cybersecurity work. We spotted the story in the Russian Telegram channel anti_agi and verified the description against Google's release. The company describes vulnerability discovery, software analysis, exploit-chain validation, and patching. These are dual-use capabilities, so distribution differs from that of a general chatbot.
+
+For now, selected Google teams and approved external partners receive Titanium through a new tier of the Fairwind program called Beacon. It is designed for critical infrastructure operators, authorized security researchers, and certain government organizations. Applicants face additional vetting, usage rules, and technical safeguards. Some partners already have API access; Google says integration with its CodeMender patching agent will follow in the coming weeks. Titanium should therefore not be treated as a generally available model.
+
+Google's announcement cites tests and partner accounts of finding serious software flaws. It also reports low success rates for indirect prompt-injection attacks in particular benchmarks. Those numbers belong to selected evaluations. They do not prove that the system resists every attack, or that every flaw found in a trial has been fixed. The release does not provide an independent audit of all its performance claims.
+
+Titanium is intended to help defenders carry work from finding a bug through validating a repair. Deciding which systems may be tested, how flaws are disclosed, and when patches are deployed remains an operational responsibility for people and organizations. Google lists current API pricing at $6 per million input tokens and $30 per million output tokens.
+
+### Why it matters
+
+Powerful agent models are becoming tools for defenders. Restricted access and recipient vetting are part of this product because the same code-analysis skills can also support attacks.
+
+
+----- 03-claude-voice (ai) — primary: https://claude.com/resources/articles/talk-instead-of-type -----
+
+## Русская версия
+
+Anthropic [представила](https://claude.com/resources/articles/talk-instead-of-type) 17 декабря Quick Write — бета-функцию настольного Claude для диктовки и редактирования текста в других приложениях. Повод появился в TechCrunch; условия и ограничения мы сверили с публикацией разработчика. Пользователь ставит курсор в поле ввода, удерживает клавиатурное сочетание и говорит. Текст вставляется в выбранное место. По другой команде Claude может составить черновик ответа или переработать выделенный фрагмент, например сократить его.
+
+Функция работает в приложениях на macOS, Windows и Linux с X11, но не в терминалах и полях для паролей. Она доступна в бета-версии на тарифах Free, Pro, Max и Ultra, пока без Team и Enterprise. Anthropic пишет, что Quick Write слушает только при удержании сочетания клавиш и не делает скриншотов. Если для работы нужно прочитать невыделенный текст окна, Claude запрашивает разрешение, кроме случаев, когда пользователь заранее разрешил это для сайта или приложения.
+
+Компания одновременно увеличила число языков диктовки с 23 до 60, а голосового режима — с 15 до 50. Языки, кроме английского, пока помечены как бета. На iPhone и Android запущен бета-перевод беседы между двумя людьми, говорящими на разных языках; он предназначен для Pro, Max и Ultra. Anthropic прямо советует перепроверять важные фразы, поскольку перевод может ошибаться.
+
+Звуковые записи, по заявлению Anthropic, не сохраняются, но запросы и отредактированная диктовка хранятся как текст. Компания утверждает, что эти данные обычно не используются для обучения моделей, с оговоркой о проверке безопасности. Поэтому при работе с чувствительными документами важны настройки разрешений и политика организации.
+
+### Почему это важно
+
+Голосовой интерфейс выходит за рамки отдельного чата и становится способом вводить текст в привычные рабочие программы. Практическая ценность будет зависеть от качества распознавания на нужном языке и от того, насколько понятно пользователю, какие данные видит помощник.
+
+## English version
+
+Anthropic [introduced](https://claude.com/resources/articles/talk-instead-of-type) Quick Write on December 17, a beta feature in the Claude desktop app for dictating and editing text in other applications. TechCrunch reported the launch; we checked the conditions and limits against Anthropic's own announcement. A user places the cursor in a text field, holds a keyboard shortcut, and speaks. The text appears at that cursor. Another command can ask Claude to draft a reply or revise selected text, such as shortening a paragraph.
+
+The feature works across apps on macOS, Windows, and Linux with X11, but not in terminals or password fields. It is in beta on Free, Pro, Max, and Ultra plans, while Team and Enterprise are not included yet. Anthropic says Quick Write listens only while the shortcut is held and does not take screenshots. If it needs to read unselected text in a window, Claude asks for permission unless the user has already granted standing access for that app or site.
+
+Anthropic also expanded dictation from 23 to 60 languages and voice mode from 15 to 50. Languages other than English remain in beta. On iPhone and Android, it launched beta live translation for a conversation between people speaking different languages; that feature is for Pro, Max, and Ultra users. Anthropic explicitly advises checking important translations because they can be wrong.
+
+According to the company, audio is not stored, but requests and cleaned-up dictation are saved as text. It says these are normally excluded from model training, with an exception for safety review. Permissions and organizational policies therefore matter when the feature is used around sensitive documents.
+
+### Why it matters
+
+Voice is moving beyond a separate chat window into the apps people already use for work. Its practical value will depend on recognition quality in the user's language and on clear control over what the assistant is allowed to see.
+
+
+----- yandex-lumen-entertainment-2026-12-17 (yandex) — primary: https://ir.yandex.ru/press-releases?id=17-12-2026-03&year=2026 -----
+
+Яндекс расширил ИИ-компаньона Люмена на три сервиса
+
+Обнаружено и проверено в пресс-релизе Яндекса от 17 декабря. Люмен теперь доступен в Кинопоиске, Музыке и Книгах: напоминает сюжет сериала, рассказывает об артисте и помогает вернуться к книге после паузы. Эти сценарии заявлены компанией; качество ответов независимо не проверялось.
+Yandex expands its Lumen AI companion across three services
+
+Spotted and verified in Yandex's December 17 release. Lumen now appears in Kinopoisk, Music, and Books to recap series, provide artist context, and help readers resume a book. These are company-described use cases; answer quality was not independently tested.
+
+
+----- yandex-alice-business-professions-2026-12-17 (yandex) — primary: https://ir.yandex.ru/press-releases?id=17-12-2026-01&year=2026 -----
+
+Алиса AI для бизнеса получила режимы для трёх профессий
+
+Обнаружено в пресс-центре Яндекса; его сообщение служит первоисточником. Режимы маркетолога, бухгалтера и юриста подключаются в разделе плагинов и работают со специализированными сервисами. Сейчас это функция корпоративной Алисы AI; расширение на обычную Алису обещано в следующем году.
+Yandex adds three professional modes to Alice AI for Business
+
+Spotted and verified in Yandex's own December 17 release. Marketing, accounting, and legal modes connect through plugins and use specialist services. They are available in Alice AI for Business now; Yandex plans to bring them to the consumer assistant next year.
+
+
+----- spotify-personal-audio-cloud-2026-12-17 (hardware) — primary: https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/ -----
+
+Spotify разрешил переносить личные аудиофайлы между устройствами
+
+Обнаружено в TechCrunch и сверено с сообщением Spotify от 17 декабря. Импортированные файлы становятся доступны на разных устройствах, остаются закрытыми по умолчанию и могут быть открыты максимум десяти людям. Функция постепенно появляется у совершеннолетних пользователей в отдельных странах; загруженные записи не попадают в поиск и рекомендации.
+Spotify lets personal audio follow listeners across devices
+
+Spotted at TechCrunch and checked against Spotify's December 17 announcement. Imported audio can follow a user across devices, stays private by default, and can be shared with up to ten people. The rollout is limited to adults in select markets; uploads do not enter search or recommendations.
+
+
+----- lovable-native-mobile-apps-2026-12-17 (ai) — primary: https://lovable.dev/en/blog/native-mobile-apps-in-lovable -----
+
+Lovable добавил создание приложений для iOS и Android
+
+Повод обнаружен в TechCrunch и сверён с анонсом Lovable. Сервис собирает приложение на React Native и Expo из описания, даёт предпросмотр на виртуальном или собственном устройстве и помогает подготовить публикацию. Проверка магазинов и требования к аккаунтам разработчика остаются обязательными.
+Lovable adds native iOS and Android app creation
+
+Spotted at TechCrunch and verified against Lovable's announcement. The service builds an Expo and React Native app from a description, previews it on cloud or personal devices, and helps prepare store submission. App-store review and developer-account requirements still apply.
+
+
+----- google-finance-ios-2026-12-17 (hardware) — primary: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/ -----
+
+Google Finance выпустил приложение для iPhone
+
+Обнаружено в TechCrunch и проверено в блоге Google от 17 декабря. Приложение показывает котировки, списки наблюдения и портфели с синхронизацией с веб-версией, а также ответы ИИ со ссылками. Компания объявила глобальный запуск на iOS после выхода версии для Android.
+Google Finance launches an iPhone app
+
+Spotted at TechCrunch and checked against Google's December 17 post. The iOS app offers market data, watchlists, portfolios synced with the web, and AI answers with links. Google says the iPhone app is launching globally after the Android version.
+
+
+----- icecube-gen2-design-award-2026-12-15 (hardware) — primary: https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/ -----
+
+Проект IceCube-Gen2 получил $17,5 млн на проектирование
+
+Новость обнаружена в «Альфа Тренды» и проверена по сообщению обсерватории IceCube от 15 декабря. Грант NSF финансирует разработку проекта, новых датчиков и буровой системы. Предлагаемый детектор охватил бы в восемь раз больший объём льда, но решение о строительстве ещё не объявлено.
+IceCube-Gen2 receives $17.5 million for design work
+
+Spotted via Alfa Trends and checked against IceCube's December 15 announcement. The NSF award funds design work on sensors, drilling, and the proposed observatory. IceCube-Gen2 would instrument eight times more ice, but construction has not been approved by this award.
+
+
 ===== EDITION 15 — 2026-12-14 =====
 
 ## От редакции
