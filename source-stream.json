@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-18T00:42:54+00:00",
+  "updated_at": "2026-12-18T06:37:41+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058893/nvidias-geforce-now-is-getting-samsungs-hdr10-plus-gaming-and-hdr10-plus-adaptive",
+      "title": "Nvidia’s GeForce Now is getting Samsung’s HDR10 Plus Gaming and HDR10 Plus Adaptive.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm868znjze1no",
+      "title": "University's cancer research boosted by irradiator",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crd6113gxz1lo",
+      "title": "Warning over Tesco drone delivery plans for town",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1123ewljo",
+      "title": "Residents' complaints over city phone signal",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50132-mincifry-uslozhnit-onlayn-pokupku-sim-kart-potrebuyutsya-biometriya-ili-elektronnaya-podpis",
+      "title": "Минцифры усложнит онлайн-покупку SIM-карт: потребуются биометрия и электронная подпись",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50131-ii-agenty-chatgpt-dots-teper-dostupny-na-apple-watch",
+      "title": "ИИ-агенты ChatGPT dots теперь доступны на Apple Watch",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50130-v-gollivude-snimut-fil-m-po-atake-titanov",
+      "title": "В Голливуде снимут фильм по «Атаке титанов»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50129-vyshla-pervaya-publichnaya-beta-ios-27-4-chto-novogo-i-kak-ustanovit",
+      "title": "Вышла первая публичная бета iOS 27.4 — что нового и как установить?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50128-v-prilozhenii-deepseek-dlya-ios-i-android-poyavilsya-golosovoy-rezhim",
+      "title": "В приложении DeepSeek для iOS и Android появился голосовой режим",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "published": "2026-12-18T01:02:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -1539,6 +1669,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
       "attribution": ""
     },
     {
@@ -3542,16 +3682,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders",
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "published": "2026-12-16T00:30:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b",
       "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
       "published": "2026-12-16T00:28:40+00:00",
@@ -4739,6 +4869,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-15T05:11:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
     },
     {
@@ -60319,7 +60459,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 67,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "theverge",
@@ -60327,14 +60467,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 71,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "futurism",
@@ -60342,22 +60482,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 20,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "found": 21,
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "addmeto",
@@ -60365,7 +60505,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "xor_journal",
@@ -60373,7 +60513,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "alfa_trends",
@@ -60381,7 +60521,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "antiinfosec",
@@ -60389,7 +60529,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "antidigital",
@@ -60397,7 +60537,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "anti_agi",
@@ -60405,7 +60545,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -60413,7 +60553,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -60421,22 +60561,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "checked_at": "2026-12-18T06:37:41+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-18T00:42:54+00:00"
+      "found": 15,
+      "checked_at": "2026-12-18T06:37:41+00:00"
     }
   ]
 }
