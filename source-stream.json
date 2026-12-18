@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-17T21:14:47+00:00",
+  "updated_at": "2026-12-18T00:42:54+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058817/spacexai-wrongful-death-gambling-lawsuit-grok",
+      "title": "A wrongful death lawsuit claims Grok gave a man gambling advice and instructions on how to end his life.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1058743/mark-zuckerberg-and-priscilla-chan-have-welcomed-their-fourth-child",
+      "title": "Mark Zuckerberg and Priscilla Chan have welcomed their fourth child.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "published": "2026-12-17T22:55:45+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "published": "2026-12-17T22:16:36+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10770",
+      "title": "Генерируем рекламные ролики прямо в Claude Code и Codex — вышел скилл Cinetic v3, созданный специально для моушн-дизайна. Скармливаем агенту бриф, а тот пишет сценарий, создаёт анимации и синхронизирует монтаж с музыкой. На выходе забираем шедевр готовый ролик в 1080p и редактируемый исходный код. Продвигаем проекты профессионально 😎 @xor_journal",
+      "published": "2026-12-17T21:32:34+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -177,46 +307,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/microsoft-ai-head-says-humans-are-frogs-boiling-in-water",
-      "title": "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
-      "title": "Hundreds of Shredded Epstein Documents Reassembled Using AI",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction",
-      "title": "City Announces New Plan to Treat Drug Addiction With Cocaine Vapes",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/tesla-suspend-cybercab-guardrail-crash",
-      "title": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-17T21:14:47+00:00",
       "attribution": ""
@@ -439,6 +529,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american",
+      "title": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
+      "published": "2026-12-17T16:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
       "attribution": ""
     },
     {
@@ -822,6 +922,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction",
+      "title": "City Announces New Plan to Treat Drug Addiction With Cocaine Vapes",
+      "published": "2026-12-17T15:52:28-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13174",
       "title": "ОТП Банк обсуждает возможную выплату дивидендов Акционеры ОТП Банка 12 февраля 2027 года на внеочередном собрании снова будут решать вопрос о выплате дивидендов. Пока детали неизвестны, обсуждение продолжается, но общий вектор резонирует с позицией Петера Чани, главы OTP Group: «Мы не любим уходить ни из одной страны». @antidigital",
       "published": "2026-12-17T15:50:33+00:00",
@@ -869,6 +979,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/tesla-suspend-cybercab-guardrail-crash",
+      "title": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+      "published": "2026-12-17T15:09:52-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
       "attribution": ""
     },
     {
@@ -942,6 +1062,16 @@
       "attribution": "Новости из ТГ Альфы"
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/microsoft-ai-head-says-humans-are-frogs-boiling-in-water",
+      "title": "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
+      "published": "2026-12-17T14:14:04-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10767",
       "title": "Все этапы профессионального роста безопасника 😂 @xor_journal",
       "published": "2026-12-17T13:56:17+00:00",
@@ -999,6 +1129,16 @@
       "source_name": "anti_agi",
       "tier": "russia",
       "first_seen": "2026-12-17T16:37:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
+      "title": "Hundreds of Shredded Epstein Documents Reassembled Using AI",
+      "published": "2026-12-17T13:07:37-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
       "attribution": ""
     },
     {
@@ -3422,16 +3562,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "published": "2026-12-15T23:48:41+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "published": "2026-12-15T23:35:00+00:00",
@@ -3457,16 +3587,6 @@
       "published": "2026-12-15T21:04:47+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "published": "2026-12-15T20:49:47+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
@@ -4619,6 +4739,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-15T05:11:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
     },
     {
@@ -60178,23 +60318,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 68,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "found": 67,
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 73,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "found": 71,
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "futurism",
@@ -60202,7 +60342,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "bbc",
@@ -60210,14 +60350,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "addmeto",
@@ -60225,7 +60365,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "xor_journal",
@@ -60233,7 +60373,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "alfa_trends",
@@ -60241,7 +60381,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "antiinfosec",
@@ -60249,7 +60389,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "antidigital",
@@ -60257,7 +60397,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "anti_agi",
@@ -60265,7 +60405,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -60273,7 +60413,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -60281,14 +60421,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     },
     {
       "id": "rozetked",
@@ -60296,7 +60436,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-17T21:14:47+00:00"
+      "checked_at": "2026-12-18T00:42:54+00:00"
     }
   ]
 }
