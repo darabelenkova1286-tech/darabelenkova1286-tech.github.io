@@ -1,6 +1,246 @@
 {
-  "updated_at": "2026-12-18T06:37:41+00:00",
+  "updated_at": "2026-12-18T12:06:29+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1059001/elizabeth-holmes-claims-new-evidence-could-prove-theranos-worked",
+      "title": "Elizabeth Holmes claims new evidence could prove Theranos worked.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058992/ho-ho-ho-chatgpt-santa-is-back",
+      "title": "Ho ho ho — ChatGPT Santa is back.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058982/openais-dots-now-work-on-apple-watches",
+      "title": "OpenAI’s Dots now work on Apple Watches.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058984/whatsapp-group-messages-now-have-shared-chat-themes",
+      "title": "WhatsApp group messages now have shared chat themes.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058976/ifixit-is-stoked-about-the-repairability-of-the-2026-ipad-mini",
+      "title": "iFixit is “stoked” about the repairability of the 2026 iPad mini.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1018233/ifixit-iphone-duo-teardown-repairability-hinge",
+      "title": "the iPhone Duo",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058971/newsweek-is-suing-openai-for-alleged-copyright-infringement",
+      "title": "Newsweek is suing OpenAI for alleged copyright infringement.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50137-insayd-shirokoformatnye-displei-stanut-trendom-2027-goda",
+      "title": "Инсайд: широкоформатные дисплеи станут трендом 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50136-microsoft-rekomenduet-pereustanovit-windows-11-pri-nevozmozhnosti-obnovit-sya",
+      "title": "Microsoft рекомендует переустановить Windows 11 при невозможности обновиться",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50135-gta-vi-smogli-zapustit-na-gtx-1050-ti-s-otnositel-no-komfortnoy-chastotoy-kadrov",
+      "title": "GTA VI смогли запустить на GTX 1050 Ti с относительно комфортной частотой кадров",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50134-google-vypustila-android-18-beta-2-chto-novogo",
+      "title": "Google выпустила Android 18 Beta 2 — что нового?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50133-podpiska-telegram-premium-stanet-dorozhe-v-yanvare-2027-goda",
+      "title": "Подписка Telegram Premium станет дороже в январе 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13178",
+      "title": "Rocket Lab нашла на орбите Iridium 17 декабря Rocket Lab официально завершила поглощение Iridium Communications (мы писали об одобрении сделки). Акционеры Iridium получили в итоге за каждую свою акцию $27 деньгами и ровно 0,4 акции Rocket Lab (расчёт прошёл по нижней границе коридора — $67,50). На балансе объединённой компании остались $1,775 млрд ",
+      "published": "2026-12-18T12:04:58+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2418",
+      "title": "🤖 AID — AI-дайджест от @anti_agi OpenAI снова сдвинула релиз своего первого «железного» устройства — «бубликообразной» ИИ-колонки дороже $300. Вместо февраля гаджет выйдет в марте или апреле 2027 года. Говорят, подводят цепочки поставок. А еще говорят, что Грег Брокман требует вшить в колонку хотя бы одно корпоративное приложение, чтобы как-то прод",
+      "published": "2026-12-18T11:34:58+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13177",
+      "title": "Atlas расправляет плечи Boston Dynamics планирует к 2028 году запустить в США завод мощностью до 30 000 роботов Atlas в год. Индустрия гуманоидов переходит от вирусных видосиков к unit economics . Инвесторам и заказчикам теперь важны две конкретные цифры: стоимость часа работы машины в сравнении с человеком и срок окупаемости парка из тысяч устройс",
+      "published": "2026-12-18T10:33:04+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1762",
+      "title": "Doom запустили на сенсорном выключателе света 2014 года 👹 Пользователь Reddit запустил культовый шутер на Wink Relay — умном выключателе с 4,3-дюймовым экраном. По факту игра работает на зашитом в выключатель Android , а управлять ею можно прямо касаниями дисплея. Чтобы запустить игру, энтузиасту пришлось обойти фирменную систему выключателя и адап",
+      "published": "2026-12-18T09:56:32+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/anti_agi/2417",
+      "title": "Чего ждать от ИИ-агентов в 2027 году? Этот пост подготовили вместе с Рексофт для спецпроекта «Технологии. Взгляд в 2027-й» . На обложке-ребусе нашу тему – ИИ и границы его полномочий в сделках – прячет Фемида с агентом в руке. 🤖 Мы считаем, что в 2027 году благодаря ИИ бизнесу станет выгодно торговаться даже по мелочам. Причём с обеих сторон. У Wal",
+      "published": "2026-12-18T09:33:05+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10772",
+      "title": "Anthropic пересмотрела лучшие практики работы с Claude Code и выпустила новый гайд 🍆 Модели стали настолько самостоятельными, что старые инструкции в CLAUDE.md могут только мешать их работе. Так что разрабы рекомендуют сосредоточиться на настройке окружения, задавать жёсткие ограничения и автоматизировать проверку кода. Всего внутри гайда 11 рекоме",
+      "published": "2026-12-18T09:26:22+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13176",
+      "title": "Доброе утро! ❤️ 1️⃣ Власти ужесточат правила дистанционной продажи eSIM-карт. Минцифры планирует обязать операторов проверять личность покупателей с помощью биометрии или усиленной электронной подписи. Техническую возможность такой проверки операторы должны обеспечить до 31 декабря. Кроме того, им предстоит проверить уже оформленные дистанционно eS",
+      "published": "2026-12-18T08:43:34+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2415",
+      "title": "Европейский ответ Китаю на деньгах и инженерах NVIDIA ​Mistral AI выпустила две первые модели пятого поколения с открытыми весами: Mistral 5 Flash и Mistral 5 Nano. Внутри компании их в шутку называют NemoChonks. Обе уже лежат на Hugging Face ( Flash и Nano ). Обучали их с нуля вместе с командой NVIDIA Nemotron на платформе DSX AI Factory. ​Старшая",
+      "published": "2026-12-18T07:13:02+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10771",
+      "title": "В ИТ из-за нейросетей появился еще один новый термин — техническая дефляция. Именно так создатель Claude Code Борис Черни назвал тенденцию, которую заметил в командах: инженеры начали откладывать реализацию сложных фич на месяц-другой (знакомо?) в ожидании более мощных нейронок. По сути, это противоположность технического долга — работу откладывают",
+      "published": "2026-12-18T06:45:32+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -644,6 +884,16 @@
     {
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
       "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
       "published": "2026-12-17T17:00:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
@@ -1684,16 +1934,6 @@
     {
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "published": "2026-12-17",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
       "published": "2026-12-17",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
@@ -2957,16 +3197,6 @@
       "published": "2026-12-16T07:40:48+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-16T12:28:19+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "published": "2026-12-16T06:45:18+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-16T12:28:19+00:00",
       "attribution": ""
@@ -4869,6 +5099,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-15T05:11:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T12:28:19+00:00",
       "attribution": ""
     },
     {
@@ -60459,22 +60699,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 67,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 71,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "found": 75,
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "futurism",
@@ -60482,7 +60722,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "bbc",
@@ -60490,14 +60730,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "addmeto",
@@ -60505,7 +60745,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "xor_journal",
@@ -60513,7 +60753,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "alfa_trends",
@@ -60521,7 +60761,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "antiinfosec",
@@ -60529,7 +60769,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "antidigital",
@@ -60537,15 +60777,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "anti_agi",
       "name": "anti_agi",
       "status": "ok",
       "scope": "known_post",
-      "found": 20,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "found": 19,
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -60553,7 +60793,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -60561,22 +60801,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "checked_at": "2026-12-18T12:06:29+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-18T06:37:41+00:00"
+      "found": 17,
+      "checked_at": "2026-12-18T12:06:29+00:00"
     }
   ]
 }
