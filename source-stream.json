@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-19T07:58:09+00:00",
+  "updated_at": "2026-12-19T14:13:12+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "Of course AI can’t make GTA VI",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "title": "Our favorite Installer things of 2026",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50152-openai-vypustila-agenta-skydive-dlya-upravleniya-pk-na-windows",
+      "title": "OpenAI выпустила агента Skydive для управления ПК на Windows",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50150-v-nachale-2027-goda-windows-nachnet-poluchat-obnovleniya-umen-shayuschie-rashod-ozu",
+      "title": "В начале 2027 года Windows начнёт получать обновления, уменьшающие расход ОЗУ",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50149-skydance-anonsirovala-serial-po-warcraft-i-polnometrazhnyy-fil-m-po-halo",
+      "title": "Skydance анонсировала сериал по Warcraft и полнометражный фильм по Halo",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50148-hmd-gotovit-smartfon-solo-2-s-dizaynom-ot-iphone-air",
+      "title": "HMD готовит смартфон Solo 2 с дизайном от iPhone Air",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10788",
+      "title": "Anthropic вставляет палки в колёса ИИ-исследователям — следующая Claude Opus откажется помогать в предобучении новых LLM 😖 Под ограничения попадут исследования архитектур моделей, токенизаторов, оптимизаторов и масштабирования. Более того, компания ещё с релиза Fable 5.2 намеренно сдерживает рост способностей публичных версий Claude в разработке не",
+      "published": "2026-12-19T10:46:40+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1765",
+      "title": "Квантовая гитара, ткань из креветок и DOOM на выключателе — в регулярной подборке новостей 🧘 Напоминаем о самых интересных технологичных событиях за неделю. 🔴 Физик создал квантовую гитару и играет на ней метал . Инструмент превращает состояния кубита в музыкальные эффекты. 🔴 ИИ-агенты получили грант 15 000 $ и одолжили часть денег своему создателю",
+      "published": "2026-12-19T08:59:01+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest",
+      "title": "A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month",
+      "published": "2026-12-19T08:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antiinfosec/344",
+      "title": "«Моё дело» правое Сервис онлайн-бухгалтерии «Моё дело» подтвердил инцидент информационной безопасности. Он произошел 14 декабря и затронул отдельные корпоративные системы компании и каналы связи с клиентами. Признание появилось через два дня после того, как хакеры сами рассказали о взломе. 16 декабря они опубликовали ) первую порцию данных — 84 200",
+      "published": "2026-12-19T08:13:01+00:00",
+      "source_id": "antiinfosec",
+      "source_name": "antiinfosec",
+      "tier": "russia",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/news/1018713/meta-muse-agentic-shopping-ai-the-realreal",
       "title": "The RealReal won’t let AI agents hog designer clothing",
@@ -32,6 +142,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition",
+      "title": "Completely Innocent Man Afraid He’ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition",
+      "published": "2026-12-19T07:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10787",
       "title": "OpenAI открыла Skydive для подписчиков Plus и заодно завезла его на Windows 😮 До 2 января подписчикам Plus на Windows и macOS дают по часу работы со Skydive в неделю без расходования (!) основных лимитов. А ещё в OpenAI пообещали 21 декабря сбросить лимиты Codex. Альтман решил красиво закрыть год 🤩 @xor_journal",
       "published": "2026-12-19T07:30:51+00:00",
@@ -49,6 +169,16 @@
       "source_name": "anti_agi",
       "tier": "russia",
       "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen",
+      "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
+      "published": "2026-12-19T06:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T14:13:12+00:00",
       "attribution": ""
     },
     {
@@ -61708,31 +61838,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 57,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "found": 56,
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 79,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "found": 76,
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "found": 59,
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "bbc",
@@ -61740,14 +61870,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "addmeto",
@@ -61755,7 +61885,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "xor_journal",
@@ -61763,7 +61893,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "alfa_trends",
@@ -61771,7 +61901,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "antiinfosec",
@@ -61779,7 +61909,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "antidigital",
@@ -61787,7 +61917,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "anti_agi",
@@ -61795,7 +61925,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -61803,7 +61933,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -61811,22 +61941,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "checked_at": "2026-12-19T14:13:12+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 18,
-      "checked_at": "2026-12-19T07:58:09+00:00"
+      "found": 12,
+      "checked_at": "2026-12-19T14:13:12+00:00"
     }
   ]
 }
