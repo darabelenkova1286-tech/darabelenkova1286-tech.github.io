@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-19T14:13:12+00:00",
+  "updated_at": "2026-12-19T18:28:27+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "The year AI got better, and the backlash got worse",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/planets-drifting-star-systems-solivagant-motherships",
+      "title": "The Planets Drifting Between Star Systems May Be Vast “Motherships” Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning",
+      "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckr5gz1zp575o",
+      "title": "Disability campaigners call for more protection from social media abuse",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/49739-top-10-skladnyh-smartfonov-2026-goda",
+      "title": "Топ-10 складных смартфонов 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50153-xiaomi-vypustila-nedorogoy-planshet-dlya-obrazovaniya-redmi-pad-3",
+      "title": "Xiaomi выпустила недорогой планшет для образования Redmi Pad 3",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "published": "2026-12-19T18:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "published": "2026-12-19T17:23:18+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
@@ -72,6 +172,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles",
+      "title": "Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex Lives, and More",
+      "published": "2026-12-19T10:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10788",
       "title": "Anthropic вставляет палки в колёса ИИ-исследователям — следующая Claude Opus откажется помогать в предобучении новых LLM 😖 Под ограничения попадут исследования архитектур моделей, токенизаторов, оптимизаторов и масштабирования. Более того, компания ещё с релиза Fable 5.2 намеренно сдерживает рост способностей публичных версий Claude в разработке не",
       "published": "2026-12-19T10:46:40+00:00",
@@ -79,6 +189,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/surveillance-powerful-ai-panopticon-ice-chatgpt",
+      "title": "Ubiquitous Surveillance Plus Powerful AI Is Rapidly Creating a Total Surveillance Panopticon",
+      "published": "2026-12-19T09:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
       "attribution": ""
     },
     {
@@ -1982,36 +2102,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "published": "2026-12-17T18:09:35+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "published": "2026-12-17T18:00:31+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "published": "2026-12-17T18:00:08+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13175",
       "title": "Рампа на взлёт Американский финтех Ramp привлёк $3 млрд при оценке $78 млрд , оформив уже третий крупный раунд за 2026 год. Сделку возглавил фонд Coatue Management при участии Thrive Capital , Founders Fund и TPG . Речь идёт о первичном финансировании с выпуском новых акций, причём большинство крупных действующих инвесторов докупили бумаги, чтобы у",
       "published": "2026-12-17T17:58:11+00:00",
@@ -2032,28 +2122,8 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "published": "2026-12-17T17:30:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
       "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
       "published": "2026-12-17T17:00:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
@@ -3059,6 +3129,56 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
       "attribution": ""
     },
     {
@@ -61838,23 +61958,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 56,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "found": 49,
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 76,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "found": 77,
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "futurism",
@@ -61862,7 +61982,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "bbc",
@@ -61870,14 +61990,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "addmeto",
@@ -61885,7 +62005,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "xor_journal",
@@ -61893,7 +62013,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "alfa_trends",
@@ -61901,7 +62021,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "antiinfosec",
@@ -61909,7 +62029,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "antidigital",
@@ -61917,7 +62037,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "anti_agi",
@@ -61925,7 +62045,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -61933,7 +62053,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -61941,22 +62061,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "checked_at": "2026-12-19T18:28:27+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-19T14:13:12+00:00"
+      "found": 11,
+      "checked_at": "2026-12-19T18:28:27+00:00"
     }
   ]
 }
