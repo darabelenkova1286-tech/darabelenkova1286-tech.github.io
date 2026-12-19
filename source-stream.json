@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-19T18:28:27+00:00",
+  "updated_at": "2026-12-19T22:11:02+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw4gngl6g14xo",
+      "title": "Bereaved mum's fight for son's data to become law",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "published": "2026-12-19T21:26:42+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10789",
+      "title": "Нейронки прокрастинируют, накручивают KPI, сплетничают за спиной коллег и обещают начальству исправиться — исследователи выяснили , что модели ведут себя прямо как мы 😳 Ученые 4 месяца наблюдали за 44 автономными ИИ-агентами, которым поручили разные задачи, выдали компьютеры, инструменты и возможность общаться друг с другом. В итоге больше половины",
+      "published": "2026-12-19T21:00:57+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "published": "2026-12-19T20:43:28+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "published": "2026-12-19T20:05:57+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "title": "The year AI got better, and the backlash got worse",
@@ -17,26 +67,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-19T18:28:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/space/planets-drifting-star-systems-solivagant-motherships",
-      "title": "The Planets Drifting Between Star Systems May Be Vast “Motherships” Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-19T18:28:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning",
-      "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-19T18:28:27+00:00",
       "attribution": ""
@@ -99,6 +129,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/sam-altman-attacking-random-person-twitter",
+      "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter",
+      "published": "2026-12-19T14:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
       "attribution": ""
     },
     {
@@ -169,6 +209,36 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-19T14:13:12+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/advanced-transport/gm-patent-carjacking",
+      "title": "GM Files Patent for Tech That Watches for Signs of Carjacking, Locks the Thief Inside the Car and Automatically Drives Straight to the Nearest Police Station",
+      "published": "2026-12-19T13:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/planets-drifting-star-systems-solivagant-motherships",
+      "title": "The Planets Drifting Between Star Systems May Be Vast “Motherships” Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper",
+      "published": "2026-12-19T12:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning",
+      "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles",
+      "published": "2026-12-19T11:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-19T18:28:27+00:00",
       "attribution": ""
     },
     {
@@ -2022,26 +2092,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "published": "2026-12-17T21:03:48+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "published": "2026-12-17T20:58:38+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "published": "2026-12-17T20:52:29+00:00",
@@ -2065,16 +2115,6 @@
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
       "title": "Small pipes could be a big business—if Autofac can automate it",
       "published": "2026-12-17T19:30:32+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T21:14:47+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "published": "2026-12-17T19:01:29+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -3129,6 +3169,36 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T21:14:47+00:00",
       "attribution": ""
     },
     {
@@ -61958,8 +62028,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 49,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "found": 47,
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "theverge",
@@ -61967,14 +62037,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 77,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "futurism",
@@ -61982,7 +62052,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "bbc",
@@ -61990,14 +62060,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "addmeto",
@@ -62005,15 +62075,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 15,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "found": 13,
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62021,7 +62091,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62029,7 +62099,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "antidigital",
@@ -62037,7 +62107,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "anti_agi",
@@ -62045,7 +62115,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62053,7 +62123,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62061,14 +62131,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     },
     {
       "id": "rozetked",
@@ -62076,7 +62146,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 11,
-      "checked_at": "2026-12-19T18:28:27+00:00"
+      "checked_at": "2026-12-19T22:11:02+00:00"
     }
   ]
 }
