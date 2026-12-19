@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-18T22:48:53+00:00",
+  "updated_at": "2026-12-19T02:13:41+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/games/1059841/somebody-got-doom-running-on-the-muse-charm",
+      "title": "Somebody got Doom running on the Muse Charm.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business",
+      "title": "Muse is going to share your “interests” to other Meta apps for advertising.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-now-respond-to-live-video",
+      "title": "ChatGPT’s voice mode can now respond to live video.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059773/the-army-soldier-accused-of-making-polymarket-bets-on-maduros-capture-was-convicted-of-wire-fraud",
+      "title": "The Army soldier accused of making Polymarket bets on Maduro’s capture was convicted of wire fraud.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1059751/a-concerning-story-about-a-playstation-account-hack",
+      "title": "A concerning story about a PlayStation account hack.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crkgvvv5gx2zo",
+      "title": "Can NI's first Strictly finalist bring home the glitterball trophy?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9y7rl7ydd33o",
+      "title": "Cyber slip-ups: The failings that saw data on 470,000 people stolen",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "published": "2026-12-19T01:10:18+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -97,26 +197,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-18T22:48:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/grok-gambling-addiction-suicide-lawsuit",
-      "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-18T22:48:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/startup-texas-highways-driverless-shipping-trucks",
-      "title": "AI Startup Unleashes Driverless Big Rigs Onto Texas Highways",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-18T22:48:53+00:00",
       "attribution": ""
@@ -392,46 +472,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/google-attempt-force-ai-children",
-      "title": "It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-18T18:56:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop",
-      "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They’re Creating Hopeless Corporate Gridlock",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-18T18:56:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
-      "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensify",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-18T18:56:10+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/hillary-clinton-trump-ai-slop",
-      "title": "Years After Hillary Clinton’s Bruising Defeat to Donald Trump, She’s Now Posting Hideous AI Slop Just Like Him",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-18T18:56:10+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
       "title": "007 will return - James Bond game sequel revealed to be in the works",
       "published": null,
@@ -592,6 +632,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/grok-gambling-addiction-suicide-lawsuit",
+      "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit",
+      "published": "2026-12-18T16:02:40-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T22:48:53+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
       "title": "OpenAI adds live video chat to ChatGPT",
       "published": "2026-12-18T16:00:00+00:00",
@@ -639,6 +689,16 @@
       "source_name": "antidigital",
       "tier": "russia",
       "first_seen": "2026-12-18T18:56:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/startup-texas-highways-driverless-shipping-trucks",
+      "title": "AI Startup Unleashes Driverless Big Rigs Onto Texas Highways",
+      "published": "2026-12-18T14:52:28-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T22:48:53+00:00",
       "attribution": ""
     },
     {
@@ -782,6 +842,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
+      "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensify",
+      "published": "2026-12-18T13:48:30-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T18:56:10+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1763",
       "title": "Японский аппарат нашёл доказательства того, что Луна когда-то перевернулась изнутри наружу 🌚 Учёные изучили снимки, сделанные японским посадочным модулем SLIM возле кратера Сиоли на Луне. В породах они обнаружили минералы, которые могли подняться к поверхности из глубоких слоёв лунной мантии. Это подтверждает гипотезу о том, что в первые годы сущес",
       "published": "2026-12-18T13:26:26+00:00",
@@ -799,6 +869,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-18T13:54:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/hillary-clinton-trump-ai-slop",
+      "title": "Years After Hillary Clinton’s Bruising Defeat to Donald Trump, She’s Now Posting Hideous AI Slop Just Like Him",
+      "published": "2026-12-18T12:51:25-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T18:56:10+00:00",
       "attribution": ""
     },
     {
@@ -982,6 +1062,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/google-attempt-force-ai-children",
+      "title": "It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded",
+      "published": "2026-12-18T11:59:22-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T18:56:10+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2418",
       "title": "🤖 AID — AI-дайджест от @anti_agi OpenAI снова сдвинула релиз своего первого «железного» устройства — «бубликообразной» ИИ-колонки дороже $300. Вместо февраля гаджет выйдет в марте или апреле 2027 года. Говорят, подводят цепочки поставок. А еще говорят, что Грег Брокман требует вшить в колонку хотя бы одно корпоративное приложение, чтобы как-то прод",
       "published": "2026-12-18T11:34:58+00:00",
@@ -989,6 +1079,16 @@
       "source_name": "anti_agi",
       "tier": "russia",
       "first_seen": "2026-12-18T12:06:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop",
+      "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They’re Creating Hopeless Corporate Gridlock",
+      "published": "2026-12-18T10:46:34-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-18T18:56:10+00:00",
       "attribution": ""
     },
     {
@@ -1319,6 +1419,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "published": "2026-12-18",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T02:13:41+00:00",
       "attribution": ""
     },
     {
@@ -2747,16 +2857,6 @@
       "published": null,
       "source_id": "bbc",
       "source_name": "BBC Technology",
-      "tier": "main",
-      "first_seen": "2026-12-17T02:27:18+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "published": "2026-12-17T01:25:21+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
       "attribution": ""
@@ -4689,6 +4789,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-16T01:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "published": "2026-12-16",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T02:27:18+00:00",
       "attribution": ""
     },
     {
@@ -61538,23 +61648,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 59,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "found": 58,
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 74,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "found": 76,
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "futurism",
@@ -61562,7 +61672,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "bbc",
@@ -61570,14 +61680,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "addmeto",
@@ -61585,7 +61695,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "xor_journal",
@@ -61593,7 +61703,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "alfa_trends",
@@ -61601,7 +61711,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "antiinfosec",
@@ -61609,7 +61719,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "antidigital",
@@ -61617,7 +61727,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "anti_agi",
@@ -61625,7 +61735,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -61633,7 +61743,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -61641,14 +61751,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     },
     {
       "id": "rozetked",
@@ -61656,7 +61766,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-18T22:48:53+00:00"
+      "checked_at": "2026-12-19T02:13:41+00:00"
     }
   ]
 }
