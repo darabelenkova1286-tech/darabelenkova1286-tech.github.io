@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-19T02:13:41+00:00",
+  "updated_at": "2026-12-19T07:58:09+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/news/1018713/meta-muse-agentic-shopping-ai-the-realreal",
+      "title": "The RealReal won’t let AI agents hog designer clothing",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o",
+      "title": "Pupils in NI use AI for work much less than global average, study finds",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50101-pereezd-s-iphone-na-android-osobennosti-i-nyuansy",
+      "title": "Переезд с iPhone на Android: особенности и нюансы",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10787",
+      "title": "OpenAI открыла Skydive для подписчиков Plus и заодно завезла его на Windows 😮 До 2 января подписчикам Plus на Windows и macOS дают по часу работы со Skydive в неделю без расходования (!) основных лимитов. А ещё в OpenAI пообещали 21 декабря сбросить лимиты Codex. Альтман решил красиво закрыть год 🤩 @xor_journal",
+      "published": "2026-12-19T07:30:51+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2423",
+      "title": "У Клода появился свой язык программирования Anthropic без лишнего шума выложила на GitHub исходники собственного языка программирования Rattle. Разрабатывали его с прицелом на то, что в обозримом будущем большую часть софта будут писать нейросети. Причём на новом языке от ИИ можно потребовать заодно математически доказать, что написанная им програм",
+      "published": "2026-12-19T07:26:58+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+      "title": "Cybersecurity leaders are not alright",
+      "published": "2026-12-19T02:45:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T07:58:09+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/games/1059841/somebody-got-doom-running-on-the-muse-charm",
       "title": "Somebody got Doom running on the Muse Charm.",
@@ -2812,16 +2872,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "published": "2026-12-17T04:53:24+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-17T09:53:52+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
       "title": "Meta says its new Muse Video 2 model can generate and edit multiple clips from one prompt.",
       "published": null,
@@ -3395,16 +3445,6 @@
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "published": "2026-12-16T20:48:54+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T21:45:27+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "published": "2026-12-16T20:40:08+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -4792,6 +4832,16 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "published": "2026-12-16",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-17T09:53:52+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
       "published": "2026-12-16",
@@ -4839,6 +4889,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "published": "2026-12-16",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T21:45:27+00:00",
       "attribution": ""
     },
     {
@@ -61648,23 +61708,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "found": 57,
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 76,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "found": 79,
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "futurism",
@@ -61672,7 +61732,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "bbc",
@@ -61680,14 +61740,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "addmeto",
@@ -61695,7 +61755,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "xor_journal",
@@ -61703,7 +61763,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "alfa_trends",
@@ -61711,7 +61771,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "antiinfosec",
@@ -61719,7 +61779,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "antidigital",
@@ -61727,15 +61787,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "anti_agi",
       "name": "anti_agi",
       "status": "ok",
       "scope": "known_post",
-      "found": 19,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "found": 18,
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -61743,7 +61803,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -61751,22 +61811,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "checked_at": "2026-12-19T07:58:09+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-12-19T02:13:41+00:00"
+      "found": 18,
+      "checked_at": "2026-12-19T07:58:09+00:00"
     }
   ]
 }
