@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-20T18:24:28+00:00",
+  "updated_at": "2026-12-20T22:25:15+00:00",
   "items": [
+    {
+      "url": "https://futurism.com/future-society/donald-trump-smart-border-wall-dhs-surveillance-john-carpenter",
+      "title": "Trump’s Smart Border Wall Has Entire Towns Looking Like the Set From “Escape From New York”",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "published": "2026-12-20T21:48:42+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "title": "US Senate passes new chip export controls",
+      "published": "2026-12-20T21:05:06+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10798",
+      "title": "В России перехватывают запросы к зарубежным DNS 🫨 Раньше для обхода некоторых ограничений было достаточно прописать в настройках интернета DNS от Google ( 8.8.8.8 ) или Cloudflare ( 1.1.1.1 ). Теперь даже такие запросы перехватывают и подменяют ответы. Исследователь Red Atlas проанализировал 122 тысячи DNS-ответов в 265 российских сетях: в 41% случ",
+      "published": "2026-12-20T21:01:37+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1060017/hbomberguy-adobe",
       "title": "“Adobe isn’t unique. They’re just the worst. Everything else is getting bad in the exact same way.”",
@@ -47,56 +87,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-20T18:24:28+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/robots-and-machines/violence-dirt-cheap-drones-warfare",
-      "title": "Violence Skyrocketing Around the World Thanks to Dirt-Cheap Drones",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-20T18:24:28+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/space/scientists-detect-signal-closest-star-host-planets",
-      "title": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-20T18:24:28+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai",
-      "title": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-20T18:24:28+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids",
-      "title": "Grisly Ad Campaign Shows What It Would Be Like If Parents Talked to Their Kids Like AI Is Doing Without Their Knowledge",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-20T18:24:28+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/future-society/restaurants-serving-lab-grown-cultured-meat",
-      "title": "Increasing Numbers of Restaurants Are Serving Lab-Grown Meat",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-20T18:24:28+00:00",
       "attribution": ""
@@ -252,6 +242,56 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids",
+      "title": "Grisly Ad Campaign Shows What It Would Be Like If Parents Talked to Their Kids Like AI Is Doing Without Their Knowledge",
+      "published": "2026-12-20T12:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/restaurants-serving-lab-grown-cultured-meat",
+      "title": "Increasing Numbers of Restaurants Are Serving Lab-Grown Meat",
+      "published": "2026-12-20T11:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/robots-and-machines/violence-dirt-cheap-drones-warfare",
+      "title": "Violence Skyrocketing Around the World Thanks to Dirt-Cheap Drones",
+      "published": "2026-12-20T10:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/scientists-detect-signal-closest-star-host-planets",
+      "title": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets",
+      "published": "2026-12-20T09:47:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai",
+      "title": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
+      "published": "2026-12-20T08:44:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10795",
       "title": "Запускаем мощную нейронку для кодинга всего на 24 ГБ видеопамяти — Meta* выпустила Muse Glimmer 1.5 на 30 млрд параметров 😎 Новинка заняла первое место в рейтинге Artificial Analysis среди моделей с открытыми весами и менее чем 40 млрд параметров. А в бенче по программированию обошла даже Kimi K3.1 Pro, которая в 90 раз (!) крупнее неё. Собственно,",
       "published": "2026-12-20T08:30:30+00:00",
@@ -329,6 +369,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-20T00:59:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio",
+      "title": "The underrated pleasures of an internet radio",
+      "published": "2026-12-20",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
       "attribution": ""
     },
     {
@@ -975,16 +1025,6 @@
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "published": "2026-12-18T20:48:26+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-18T22:48:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "published": "2026-12-18T19:29:10+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2109,6 +2149,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "published": "2026-12-18",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T22:48:53+00:00",
       "attribution": ""
     },
     {
@@ -62369,7 +62419,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 47,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "theverge",
@@ -62377,22 +62427,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 75,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "found": 57,
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "bbc",
@@ -62400,14 +62450,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "addmeto",
@@ -62415,7 +62465,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "xor_journal",
@@ -62423,7 +62473,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62431,7 +62481,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62439,7 +62489,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "antidigital",
@@ -62447,7 +62497,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "anti_agi",
@@ -62455,7 +62505,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62463,7 +62513,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62471,14 +62521,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     },
     {
       "id": "rozetked",
@@ -62486,7 +62536,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-20T18:24:28+00:00"
+      "checked_at": "2026-12-20T22:25:15+00:00"
     }
   ]
 }
