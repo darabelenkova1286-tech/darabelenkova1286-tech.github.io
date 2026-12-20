@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-20T06:21:56+00:00",
+  "updated_at": "2026-12-20T13:21:21+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "title": "The US is supercharging car dependency",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/ai-causing-staggering-increase-global-carbon-emissions",
+      "title": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwg5rr08g698o",
+      "title": "Survey 'reinforces' school smartphone policy",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/reviews/50069-test-drayv-tenet-plus-l6-vse-smotryat-na-oranzhevyy",
+      "title": "Тест-драйв Tenet Plus L6: все смотрят на оранжевый",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50155-jolla-predstavila-planshet-smartpad-na-sailfish-os",
+      "title": "Jolla представила планшет SmartPad на Sailfish OS",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50158-predstavlen-dvuhmatrichnyy-proektor-redmi-projector-5-pro",
+      "title": "Представлен двухматричный проектор Redmi Projector 5 Pro",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50157-na-youtube-poyavilis-zhivye-oblozhki-kanalov",
+      "title": "На YouTube появились живые обложки каналов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50156-prodolzhenie-cheloveka-benzopily-startuet-sleduyuschim-letom-treyler",
+      "title": "Продолжение «Человека-бензопилы» стартует следующим летом — трейлер",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10795",
+      "title": "Запускаем мощную нейронку для кодинга всего на 24 ГБ видеопамяти — Meta* выпустила Muse Glimmer 1.5 на 30 млрд параметров 😎 Новинка заняла первое место в рейтинге Artificial Analysis среди моделей с открытыми весами и менее чем 40 млрд параметров. А в бенче по программированию обошла даже Kimi K3.1 Pro, которая в 90 раз (!) крупнее неё. Собственно,",
+      "published": "2026-12-20T08:30:30+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10793",
+      "title": "Заглядываем в свой исходный код и узнаем, что заложено в генах за 4990р весь декабрь 😒 «Генетический паспорт» Genotek анализирует 650 тысяч маркеров ДНК . В отчёте — предрасположенность к непереносимости лактозы и 187 заболеваниям, особенности обмена витаминов, возможная реакция на лекарства и оценка происхождения. Для любителей дойти до самой сути",
+      "published": "2026-12-20T07:30:00+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/utility-giant-rolling-blackouts-2027-data-center",
+      "title": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers",
+      "published": "2026-12-20T06:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
       "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -62069,7 +62199,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 46,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "theverge",
@@ -62077,22 +62207,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 76,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 59,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "found": 58,
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "bbc",
@@ -62100,14 +62230,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "addmeto",
@@ -62115,7 +62245,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "xor_journal",
@@ -62123,7 +62253,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62131,7 +62261,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62139,7 +62269,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "antidigital",
@@ -62147,7 +62277,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "anti_agi",
@@ -62155,7 +62285,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62163,7 +62293,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62171,22 +62301,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "checked_at": "2026-12-20T13:21:21+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 11,
-      "checked_at": "2026-12-20T06:21:56+00:00"
+      "found": 12,
+      "checked_at": "2026-12-20T13:21:21+00:00"
     }
   ]
 }
