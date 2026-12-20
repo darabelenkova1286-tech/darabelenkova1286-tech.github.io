@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T22:11:02+00:00",
+  "updated_at": "2026-12-20T00:59:21+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-20T00:59:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-20T00:59:21+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cw4gngl6g14xo",
       "title": "Bereaved mum's fight for son's data to become law",
@@ -1812,16 +1832,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "published": "2026-12-17T22:55:45+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-18T00:42:54+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "published": "2026-12-17T22:16:36+00:00",
@@ -3169,6 +3179,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T00:42:54+00:00",
       "attribution": ""
     },
     {
@@ -62028,8 +62048,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 47,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "found": 46,
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "theverge",
@@ -62037,14 +62057,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 77,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "futurism",
@@ -62052,22 +62072,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "found": 21,
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "addmeto",
@@ -62075,7 +62095,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "xor_journal",
@@ -62083,7 +62103,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62091,7 +62111,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62099,7 +62119,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "antidigital",
@@ -62107,7 +62127,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "anti_agi",
@@ -62115,7 +62135,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62123,7 +62143,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62131,14 +62151,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     },
     {
       "id": "rozetked",
@@ -62146,7 +62166,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 11,
-      "checked_at": "2026-12-19T22:11:02+00:00"
+      "checked_at": "2026-12-20T00:59:21+00:00"
     }
   ]
 }
