@@ -1,6 +1,166 @@
 {
-  "updated_at": "2026-12-20T13:21:21+00:00",
+  "updated_at": "2026-12-20T18:24:28+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1060017/hbomberguy-adobe",
+      "title": "“Adobe isn’t unique. They’re just the worst. Everything else is getting bad in the exact same way.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/873621/adobe-animate-maintenance-mode-reverse-course",
+      "title": "stint in purgatory",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/913765/adobe-rivals-free-creative-software-app-updates",
+      "title": "escape the Adobe ecosystem.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/podcast/1059960/commodore-pet-pc-version-history",
+      "title": "On Version History: The original personal computer, the Commodore PET.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/robots-and-machines/violence-dirt-cheap-drones-warfare",
+      "title": "Violence Skyrocketing Around the World Thanks to Dirt-Cheap Drones",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/scientists-detect-signal-closest-star-host-planets",
+      "title": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai",
+      "title": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids",
+      "title": "Grisly Ad Campaign Shows What It Would Be Like If Parents Talked to Their Kids Like AI Is Doing Without Their Knowledge",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/restaurants-serving-lab-grown-cultured-meat",
+      "title": "Increasing Numbers of Restaurants Are Serving Lab-Grown Meat",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50043-top-10-planshetov-2026-goda",
+      "title": "Топ-10 планшетов 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50161-novye-mstiteli-sobrali-v-prokate-pochti-milliard-dollarov",
+      "title": "Новые «Мстители» собрали в прокате почти миллиард долларов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50160-htc-vypustila-smartfon-wildfire-e9",
+      "title": "HTC выпустила смартфон Wildfire E9",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50159-v-elektrobusah-moskvy-poyavilas-oplata-s-pomosch-yu-biometrii",
+      "title": "В электробусах Москвы появилась оплата с помощью биометрии",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "published": "2026-12-20T17:26:34+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "published": "2026-12-20T17:05:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
       "title": "The US is supercharging car dependency",
@@ -17,16 +177,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-20T13:21:21+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/science-energy/ai-causing-staggering-increase-global-carbon-emissions",
-      "title": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-20T13:21:21+00:00",
       "attribution": ""
@@ -112,6 +262,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/science-energy/ai-causing-staggering-increase-global-carbon-emissions",
+      "title": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds",
+      "published": "2026-12-20T07:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T13:21:21+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10793",
       "title": "Заглядываем в свой исходный код и узнаем, что заложено в генах за 4990р весь декабрь 😒 «Генетический паспорт» Genotek анализирует 650 тысяч маркеров ДНК . В отчёте — предрасположенность к непереносимости лактозы и 187 заболеваниям, особенности обмена витаминов, возможная реакция на лекарства и оценка происхождения. Для любителей дойти до самой сути",
       "published": "2026-12-20T07:30:00+00:00",
@@ -169,6 +329,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-20T00:59:21+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "published": "2026-12-20",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T18:24:28+00:00",
       "attribution": ""
     },
     {
@@ -1142,16 +1312,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "published": "2026-12-18T17:04:15+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-18T18:56:10+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10781",
       "title": "ИИ-стартапы борются за 30 млн рублей — Сбер подвёл промежуточные итоги Sber500 × DISRUPT, первой в России программы по поиску массовых сценариев применения ИИ-помощников в повседневной жизни. Участники разработали 88 MVP, из них 40 решений получили бюджет на маркетинговое тестирование. На питч-сессии 17 декабря свои продукты представили 13 команд. ",
       "published": "2026-12-18T17:00:04+00:00",
@@ -1189,16 +1349,6 @@
       "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-18T22:48:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "published": "2026-12-18T16:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-18T18:56:10+00:00",
       "attribution": ""
     },
     {
@@ -1959,6 +2109,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "published": "2026-12-18",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T18:56:10+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "published": "2026-12-18",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T18:56:10+00:00",
       "attribution": ""
     },
     {
@@ -62198,23 +62368,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 46,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "found": 47,
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 76,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "found": 75,
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "futurism",
@@ -62222,7 +62392,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "bbc",
@@ -62230,14 +62400,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "addmeto",
@@ -62245,7 +62415,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "xor_journal",
@@ -62253,7 +62423,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62261,7 +62431,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62269,7 +62439,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "antidigital",
@@ -62277,7 +62447,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "anti_agi",
@@ -62285,7 +62455,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62293,7 +62463,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62301,14 +62471,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     },
     {
       "id": "rozetked",
@@ -62316,7 +62486,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-20T13:21:21+00:00"
+      "checked_at": "2026-12-20T18:24:28+00:00"
     }
   ]
 }
