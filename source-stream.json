@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-20T00:59:21+00:00",
+  "updated_at": "2026-12-20T06:21:56+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-20T06:21:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10792",
+      "title": "Менеджер паролей 1Password взломали через … фейк собеседование — оказалось, разраб компании попался на типичную уловку с тестовым заданием 🧠 Мошенник связался с инженером в LinkedIn, предложил сладкие условия и работу в крупной европейской финтех-компании. В тестовое же встроили вредонос, из-за которого хакер и украл GitHub-токен сотрудника, скачал",
+      "published": "2026-12-20T06:20:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-20T06:21:56+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -1702,26 +1722,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "published": "2026-12-18T01:32:25+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-18T06:37:41+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "published": "2026-12-18T01:02:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-18T06:37:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
       "published": null,
@@ -3179,6 +3179,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-17T02:27:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "published": "2026-12-17",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T06:37:41+00:00",
       "attribution": ""
     },
     {
@@ -62049,22 +62069,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 46,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 77,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "found": 76,
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "futurism",
@@ -62072,7 +62092,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "bbc",
@@ -62080,14 +62100,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "addmeto",
@@ -62095,7 +62115,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "xor_journal",
@@ -62103,7 +62123,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62111,7 +62131,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62119,7 +62139,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "antidigital",
@@ -62127,7 +62147,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "anti_agi",
@@ -62135,7 +62155,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62143,7 +62163,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62151,14 +62171,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     },
     {
       "id": "rozetked",
@@ -62166,7 +62186,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 11,
-      "checked_at": "2026-12-20T00:59:21+00:00"
+      "checked_at": "2026-12-20T06:21:56+00:00"
     }
   ]
 }
