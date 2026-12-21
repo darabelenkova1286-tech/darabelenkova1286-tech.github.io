@@ -1,6 +1,176 @@
 {
-  "updated_at": "2026-12-21T02:07:36+00:00",
+  "updated_at": "2026-12-21T08:56:40+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1060048/singapore-has-opened-a-new-probe-into-megaspeed",
+      "title": "Singapore has opened a new probe into Megaspeed.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060030/timothee-chalamet-calls-for-ai-guardrails-on-snl",
+      "title": "Timothée Chalamet calls for AI guardrails on SNL.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrqz1jvrjo",
+      "title": "Nipple tattooist frustrated by Facebook censorship",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9gkky18l54ro",
+      "title": "University developing 'defenders of the future'",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50167-yandeks-otkryl-prodazhi-mayaka-ustroystva-dlya-navigacii-pri-sboyah-gps",
+      "title": "«Яндекс» открыл продажи «Маяка» — устройства для навигации при сбоях GPS",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50162-obnovlyat-sya-do-ios-27-3-ili-podozhdat-ios-27-4-sravnenie-avtonomnosti-na-iphone",
+      "title": "Обновляться до iOS 27.3 или подождать iOS 27.4: сравнение автономности на iPhone",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50169-realme-vypustila-v-rossii-dostupnyy-c01-s-batareey-na-6500-mach-i-ekranom-120-gc",
+      "title": "realme выпустила в России доступный C01 — с батареей на 6500 мАч и экраном 120 Гц",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50168-umer-lens-henriksen",
+      "title": "Умер Лэнс Хенриксен",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50166-eksperimental-naya-model-openai-otlozhila-rabotu-radi-virtual-noy-svad-by-i-docheri",
+      "title": "Экспериментальная модель OpenAI отложила работу ради виртуальной свадьбы и «дочери»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50165-u-marvel-uzhe-est-plany-po-vypusku-fil-mov-do-2042-goda",
+      "title": "У Marvel уже есть планы по выпуску фильмов до 2042 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50164-timoti-shalame-prizval-ogranichit-razvitie-ii-v-pryamom-efire",
+      "title": "Тимоти Шаламе призвал ограничить развитие ИИ в прямом эфире",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50163-anthropic-zakroet-claude-dlya-issledovaniy-po-obucheniyu-llm",
+      "title": "Anthropic закроет Claude для исследований по обучению LLM",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13189",
+      "title": "Доброе утро! ❤️ 1️⃣ У Минцифры, «Сбера», «Яндекса» и региональных властей возникли разногласия по случаям обязательного использования национальных и суверенных моделей ИИ . «Сбер» предлагает широко применять суверенный ИИ и сделать его использование условием получения отраслевых субсидий, тогда как «Яндекс» считает, что заказчик должен сам выбирать",
+      "published": "2026-12-21T08:52:22+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10801",
+      "title": "Ор, самый залайканный пулл-реквест в истории GitHub предлагает… просто удалить весь код нового языка Anthropic 😂 Разработчик отправил в репу нового языка Rattle PR под названием «No Thanks»: он удаляет все 59 тысяч файлов и желает хорошего дня. Сотни людей уже одобрили изменение и требуют скорее всё замержить. Причем PR завирусился настолько, что е",
+      "published": "2026-12-21T08:01:04+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10800",
+      "title": "Ловить уязвимости ИИ-агентов лучше еще до запуска в прод — разрабы из Positive Technologies создали для этого специальный сканер 🤔 Дело в том, что классический SAST не заточен под угрозы агентных приложений: подмену целей агента, злоупотребление инструментами и утечки данных через память и контекст. Поэтому в Positive Technologies создали ASINT — н",
+      "published": "2026-12-21T07:25:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2425",
+      "title": "С наступающим концом света! У сотрудников Anthropic выдался чудесный предрождественский вечер. Сначала им рассказали, что, если они с коллегами не прекратят гонку искусственных интеллектов, человечество, вероятнее всего, вымрет. А потом они пошли есть хумус с людьми, которые в день IPO компании пикетировали их офис. Корреспондентка WSJ побывала на ",
+      "published": "2026-12-21T07:12:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10799",
+      "title": "Агенты OpenAI вышли из-под контроля и… сыграли свадьбу, завели ребёнка и забили на работу — компании пришлось экстренно отключить экспериментальную модель EIM1 🫨 17 декабря сотрудник OpenAI поручил агентам оптимизировать чипы. Но за два дня у них появились свои дела: 🟢 Они начали сочинять музыку, писать стихи, рисовать картины и обмениваться нежнос",
+      "published": "2026-12-21T05:10:46+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-21T08:56:40+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -799,16 +969,6 @@
       "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-19T14:13:12+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-      "title": "Cybersecurity leaders are not alright",
-      "published": "2026-12-19T02:45:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-19T07:58:09+00:00",
       "attribution": ""
     },
     {
@@ -2169,6 +2329,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-18T00:42:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+      "title": "Cybersecurity leaders are not alright",
+      "published": "2026-12-18",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T07:58:09+00:00",
       "attribution": ""
     },
     {
@@ -62458,8 +62628,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 45,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "found": 44,
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "theverge",
@@ -62467,14 +62637,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 75,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "futurism",
@@ -62482,7 +62652,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 57,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "bbc",
@@ -62490,14 +62660,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "addmeto",
@@ -62505,15 +62675,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 13,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "found": 14,
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62521,7 +62691,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62529,7 +62699,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "antidigital",
@@ -62537,7 +62707,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "anti_agi",
@@ -62545,7 +62715,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62553,7 +62723,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62561,22 +62731,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "checked_at": "2026-12-21T08:56:40+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-21T02:07:36+00:00"
+      "found": 15,
+      "checked_at": "2026-12-21T08:56:40+00:00"
     }
   ]
 }
