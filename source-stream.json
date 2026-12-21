@@ -1,14 +1,44 @@
 {
-  "updated_at": "2026-12-20T22:25:15+00:00",
+  "updated_at": "2026-12-21T02:07:36+00:00",
   "items": [
     {
-      "url": "https://futurism.com/future-society/donald-trump-smart-border-wall-dhs-surveillance-john-carpenter",
-      "title": "Trump’s Smart Border Wall Has Entire Towns Looking Like the Set From “Escape From New York”",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
+      "source_id": "theverge",
+      "source_name": "The Verge",
       "tier": "main",
-      "first_seen": "2026-12-20T22:25:15+00:00",
+      "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "published": "2026-12-21T01:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-21T02:07:36+00:00",
       "attribution": ""
     },
     {
@@ -149,6 +179,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-20T18:24:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/donald-trump-smart-border-wall-dhs-surveillance-john-carpenter",
+      "title": "Trump’s Smart Border Wall Has Entire Towns Looking Like the Set From “Escape From New York”",
+      "published": "2026-12-20T13:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
       "attribution": ""
     },
     {
@@ -988,16 +1028,6 @@
       "source_id": "rozetked",
       "source_name": "Rozetked",
       "tier": "backup",
-      "first_seen": "2026-12-18T22:48:53+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "published": "2026-12-18T22:30:13+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-18T22:48:53+00:00",
       "attribution": ""
     },
@@ -2149,6 +2179,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "published": "2026-12-18",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-18T22:48:53+00:00",
       "attribution": ""
     },
     {
@@ -5682,16 +5722,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-      "title": "AI agents are running into a busywork problem",
-      "published": "2026-12-15T19:48:51+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-16T01:13:41+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog",
       "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
       "published": "2026-12-15T18:55:14+00:00",
@@ -6829,6 +6859,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-16T12:28:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "title": "AI agents are running into a busywork problem",
+      "published": "2026-12-15",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-16T01:13:41+00:00",
       "attribution": ""
     },
     {
@@ -62418,8 +62458,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 47,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "found": 45,
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "theverge",
@@ -62427,14 +62467,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 75,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "futurism",
@@ -62442,7 +62482,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 57,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "bbc",
@@ -62450,14 +62490,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 21,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "addmeto",
@@ -62465,7 +62505,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "xor_journal",
@@ -62473,7 +62513,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "alfa_trends",
@@ -62481,7 +62521,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "antiinfosec",
@@ -62489,7 +62529,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "antidigital",
@@ -62497,7 +62537,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "anti_agi",
@@ -62505,7 +62545,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -62513,7 +62553,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -62521,14 +62561,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     },
     {
       "id": "rozetked",
@@ -62536,7 +62576,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-20T22:25:15+00:00"
+      "checked_at": "2026-12-21T02:07:36+00:00"
     }
   ]
 }
