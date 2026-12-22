@@ -1,6 +1,226 @@
 {
-  "updated_at": "2026-12-21T18:59:00+00:00",
+  "updated_at": "2026-12-22T01:27:30+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1060563/top-democrats-warn-nvidias-hugging-face-deal-could-consolidate-its-power",
+      "title": "Top Democrats warn Nvidia’s Hugging Face deal could consolidate its power.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/985474/nvidia-buying-hugging-face-deal",
+      "title": "$13 billion deal",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060488/european-space-agency-esa-second-generation-galileo-navigation-satellites",
+      "title": "The second generation Galileo satellites will be more upgradeable.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060404/spcx-trump-accounts",
+      "title": "SpaceX shares are arriving in kids’ Trump Accounts.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1014115/elon-musk-spacex-trump-account",
+      "title": "donated by SpaceX and matched by Elon Musk",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1060381/new-york-surveillance-pricing-ban",
+      "title": "New York Governor Kathy Hochul vetoed a bill that would ban surveillance pricing.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50182-v-app-store-i-google-play-vyshlo-prilozhenie-google-antigravity",
+      "title": "В App Store и Google Play вышло приложение Google Antigravity",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50183-anthropic-predstavila-opus-5-6-i-sonnet-5-6-a-takzhe-vremenno-uvelichila-limity-v-dva-raza",
+      "title": "Anthropic представила Opus 5.6 и Sonnet 5.6, а также временно увеличила лимиты в два раза",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "published": "2026-12-21T21:46:02+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "published": "2026-12-21T21:35:40+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "published": "2026-12-21T21:31:09+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10807",
+      "title": "Рождественский мастрид для вайбкодеров: Anthropic выпустила гайды по промптингу свежих моделей. 😎 Внутри готовые промпты для работы с агентами, советы по оптимизации расходов, ускорению выполнения команд и улучшению качества ответов. Некоторые рекомендации, по словам разрабов, позволяют сократить расходы на 10–33% , а другие — уменьшить среднее вре",
+      "published": "2026-12-21T21:15:07+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "published": "2026-12-21T20:14:47+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10806",
+      "title": "⚡️ Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 — старшая модель обошла даже GPT-6.3 Astra в кодинге. Особенно сильно прокачали программирование, научные исследования, 3D-моделирование и робототехнику. Обе модели вышли такими мощными, что получили дополнительные ограничения: Anthropic запретила им помогать в разработке других нейросетей. Модели",
+      "published": "2026-12-21T19:32:10+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "published": "2026-12-21T19:30:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "title": "When we look at AI all we see is ourselves",
@@ -292,26 +512,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning",
-      "title": "Tech Bros Furious Over Timothée Chalamet’s AI Warning",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-21T18:59:00+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/openais-lenders-financial-situation-deteriorates",
-      "title": "OpenAI’s Lenders Are Asking Tough Questions as Its Financial Situation Deteriorates",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-21T18:59:00+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
       "title": "China vows measures against US laws to restrict AI chip exports",
       "published": null,
@@ -502,6 +702,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/openai-selling-access-frontier-models-millions-dollars",
+      "title": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
+      "published": "2026-12-21T16:58:55-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
       "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
       "published": "2026-12-21T16:42:11+00:00",
@@ -522,6 +732,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic",
+      "title": "$45 Billion Data Center Collapses in on Itself During High Winds",
+      "published": "2026-12-21T16:18:45-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1768",
       "title": "В GTA VI теперь можно играть на телевизорах Samsung без приставки 📺 Samsung добавила поддержку GTA VI в приложение Xbox Cloud Gaming на некоторых моделях Smart TV. Игра запускается на удалённых серверах Xbox и передаётся на экран через интернет. Поэтому мощная приставка не нужна — достаточно совместимого телевизора и геймпада. Для игры потребуется ",
       "published": "2026-12-21T16:10:09+00:00",
@@ -539,6 +759,16 @@
       "source_name": "antiinfosec",
       "tier": "russia",
       "first_seen": "2026-12-21T18:59:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/ai-steal-video-game-anti-ai",
+      "title": "An AI Bro Used AI to Rip Off a Game that an Indie Developer Spent Five Years of His Life Making to Punish Him For Being Against AI",
+      "published": "2026-12-21T15:27:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
       "attribution": ""
     },
     {
@@ -592,6 +822,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/science-energy/fda-approves-conspiracy-theory-bleach-trial-cancer",
+      "title": "FDA Approves Random Guy Who Isn’t a Licensed Physician to Inject Cancer Patients With Bleach",
+      "published": "2026-12-21T14:26:59-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2428",
       "title": "Связаны одной цепью Собрать передовые системы в единый оборонительный фронт предлагает гендиректор Microsoft Сатья Наделла. По его словам, модели уже находят уязвимости быстрее, чем компании успевают выпускать патчи. Атакующему достаточно одной дыры, защитникам нужно закрыть их все. Поэтому Наделла хочет ограничить самые опасные возможности ИИ и сд",
       "published": "2026-12-21T14:22:48+00:00",
@@ -617,6 +857,16 @@
       "published": "2026-12-21T13:35:03+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-21T18:59:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/tech-bros-furious-over-timothee-chalamets-ai-warning",
+      "title": "Tech Bros Furious Over Timothée Chalamet’s AI Warning",
+      "published": "2026-12-21T13:17:55-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-21T18:59:00+00:00",
       "attribution": ""
@@ -658,6 +908,16 @@
       "source_id": "autonomy_yandex_tg",
       "source_name": "Яндекс Автономность · Telegram",
       "tier": "russia",
+      "first_seen": "2026-12-21T18:59:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/openais-lenders-financial-situation-deteriorates",
+      "title": "OpenAI’s Lenders Are Asking Tough Questions as Its Financial Situation Deteriorates",
+      "published": "2026-12-21T10:46:31-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-21T18:59:00+00:00",
       "attribution": ""
     },
@@ -909,6 +1169,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
       "attribution": ""
     },
     {
@@ -1312,31 +1592,11 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "published": "2026-12-19T21:26:42+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-19T22:11:02+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10789",
       "title": "Нейронки прокрастинируют, накручивают KPI, сплетничают за спиной коллег и обещают начальству исправиться — исследователи выяснили , что модели ведут себя прямо как мы 😳 Ученые 4 месяца наблюдали за 44 автономными ИИ-агентами, которым поручили разные задачи, выдали компьютеры, инструменты и возможность общаться друг с другом. В итоге больше половины",
       "published": "2026-12-19T21:00:57+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-19T22:11:02+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "published": "2026-12-19T20:43:28+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T22:11:02+00:00",
       "attribution": ""
@@ -1769,6 +2029,26 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "published": "2026-12-19",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "published": "2026-12-19",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
       "attribution": ""
     },
     {
@@ -63328,46 +63608,46 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 49,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "found": 52,
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 61,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "found": 69,
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "found": 59,
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 21,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "found": 22,
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "addmeto",
@@ -63375,15 +63655,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 14,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "found": 13,
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "alfa_trends",
@@ -63391,7 +63671,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "antiinfosec",
@@ -63399,7 +63679,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "antidigital",
@@ -63407,7 +63687,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "anti_agi",
@@ -63415,7 +63695,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -63423,7 +63703,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -63431,22 +63711,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "checked_at": "2026-12-22T01:27:30+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-21T18:59:00+00:00"
+      "found": 15,
+      "checked_at": "2026-12-22T01:27:30+00:00"
     }
   ]
 }
