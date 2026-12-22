@@ -1,6 +1,156 @@
 {
-  "updated_at": "2026-12-22T01:27:30+00:00",
+  "updated_at": "2026-12-22T08:56:15+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0d9d6y73o",
+      "title": "Facial recognition scans 2m people but does it work?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50113-lozhnaya-slepota-v-detalyah-chitaem-umnuyu-knigu-vmeste-s-ii-v-yandeks-knigah",
+      "title": "«Ложная слепота» в деталях: читаем умную книгу вместе с ИИ в «Яндекс Книгах»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50189-v-new-york-post-rasskazali-o-bunkere-sema-al-tmana-na-sluchay-konca-sveta",
+      "title": "В New York Post рассказали о бункере Сэма Альтмана «на случай конца света»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50188-proton-zapustil-ii-perevodchik-kotoryy-shifruet-zaprosy-i-ne-hranit-dannye-pol-zovateley",
+      "title": "Proton запустил ИИ-переводчик, который шифрует запросы и не хранит данные пользователей",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50154-foto-ot-profi-na-profi-ru-teper-mozhno-iskat-specialistov-po-primeram-rabot",
+      "title": "«Фото от профи»: на «Профи.ру» теперь можно искать специалистов по примерам работ",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50187-poyavilis-pervye-kadry-perezapuska-seriala-pobeg-s-podzagolovkom-blek-krik",
+      "title": "Появились первые кадры перезапуска сериала «Побег» — с подзаголовком «Блэк-Крик»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50186-odin-doma-prevratili-v-anime-pri-pomoschi-ii",
+      "title": "«Один дома» превратили в аниме при помощи ИИ",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50185-honor-predstavila-global-nuyu-versiyu-magic-9-pro-max-s-sistemoy-kamer-ot-arri",
+      "title": "Honor представила глобальную версию Magic 9 Pro Max с системой камер от Arri",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50184-ikko-anonsirovala-mindone-ii-vtoroe-pokolenie-kvadratnogo-smartfona-s-otkidnoy-kameroy",
+      "title": "iKKO анонсировала MindOne II — второе поколение квадратного мини-смартфона",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2431",
+      "title": "В одну реку нельзя войти дважды Особенно если вы пытаетесь выйти сухим из IT Пока мы с вами высматриваем в статистике массовых увольнений следы искусственного интеллекта, он потихоньку оставляет без работы тех, у кого её ещё не было. Как пишет The New York Times, за последние пару месяцев даже у американских экономистов, скептически относившихся к ",
+      "published": "2026-12-22T07:28:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10811",
+      "title": "Anthropic завезла в Claude генерацию 3D-моделей, сразу готовых для печати 😮 Новая фича Claude 3D Builds позволяет создавать модели по текстовому описанию, фотографии, эскизу или уже на основе существующего CAD-файла. Причем прямо в чате можно все редактировать, устраивать стресс-тесты механизмов в симуляции с реалистичной физикой и проверять, где д",
+      "published": "2026-12-22T06:24:23+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1769",
+      "title": "⚡️ ⚡️ ДАРИМ НОВЕЙШИЕ IPHONE DUO И SAMSUNG Z FOLD 8 — ЗА ОБНОВЛЕНИЕ ПРИЛОЖЕНИЯ В ОТДЕЛЕНИЯХ АЛЬФА-БАНКА ⚡️ ⚡️ БОЛЬШЕ НЕ НУЖНО ЛОВИТЬ ПРИЛОЖЕНИЕ В APP STORE. Самая свежая версия — уже во всех отделениях Альфа-Банка . Внутри — ВСЯ МОЩЬ ФАНТЕХА: горячие премьеры Альфа-Шоу со звёздами, доставка продуктов, ИИ-агенты и многое другое. Обновляйтесь на IOS и",
+      "published": "2026-12-22T06:01:14+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-22T08:56:15+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -152,9 +302,29 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "published": "2026-12-21T21:55:48+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "published": "2026-12-21T21:46:02+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "published": "2026-12-21T21:41:00+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -1169,26 +1339,6 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-21T02:07:36+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "published": "2026-12-21",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "published": "2026-12-21",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
       "attribution": ""
     },
     {
@@ -63609,7 +63759,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 52,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "theverge",
@@ -63617,14 +63767,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 69,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "futurism",
@@ -63632,7 +63782,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "bbc",
@@ -63640,14 +63790,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "addmeto",
@@ -63655,15 +63805,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 13,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "found": 12,
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "alfa_trends",
@@ -63671,7 +63821,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "antiinfosec",
@@ -63679,7 +63829,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "antidigital",
@@ -63687,7 +63837,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "anti_agi",
@@ -63695,7 +63845,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -63703,7 +63853,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -63711,14 +63861,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     },
     {
       "id": "rozetked",
@@ -63726,7 +63876,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 15,
-      "checked_at": "2026-12-22T01:27:30+00:00"
+      "checked_at": "2026-12-22T08:56:15+00:00"
     }
   ]
 }
