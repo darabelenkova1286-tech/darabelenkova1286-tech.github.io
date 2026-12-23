@@ -1,6 +1,196 @@
 {
-  "updated_at": "2026-12-23T17:19:58+00:00",
+  "updated_at": "2026-12-23T22:58:19+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1062282/jsaux-magnetic-chargeplate-valve-steam-machine-controller",
+      "title": "Jsaux’s Chargeplate sticks your Steam Controller to your Steam Machine.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/998770/jsaux-valve-steam-machine-e-ink-pixel-matrix-magnetic-faceplate",
+      "title": "magnetic faceplates expanding the Steam Machine’s",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/918610/valve-steam-controller-review",
+      "title": "Steam Controller",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1062172/trump-world-liberty-financial-payments",
+      "title": "Trump’s crypto slush fund has been revealed.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50217-brauzer-arc-prekratil-suschestvovanie",
+      "title": "Браузер Arc прекратил существование и работу",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50230-trevis-skott-vypustil-klip-na-pesnyu-burn-this-shit-down-zapisannuyu-dlya-gta-vi",
+      "title": "Трэвис Скотт выпустил клип на песню Burn This Shit Down, записанную для GTA VI",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50229-v-youtube-music-nachali-raskatyvat-polnoekrannye-oblozhki",
+      "title": "В YouTube Music начали раскатывать полноэкранные обложки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50228-utechka-izobrazhenie-nothing-phone-4c-byudzhetnogo-smartfona-kompanii-bez-glifov-i-prozrachnoy-zadney-kryshki",
+      "title": "Утечка: изображение Nothing Phone (4c) — бюджетного смартфона компании без «глифов» и прозрачной задней крышки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "published": "2026-12-23T22:19:38+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/addmeto/6246",
+      "title": "«Яндекс» заменил военный объект на спутниковой карте изображением леса, пишет «Новая газета Европа» со ссылкой на активиста Даниила Чебыкина. На месте узла связи «Трибуна» под Омском в спутниковом слое Яндекс Карт видна роща, тогда как на снимках других сервисов… Ну теперь мы уже просто знаем: Яндекс.Карты системно подменяют спутниковые снимки, зак",
+      "published": "2026-12-23T21:32:32+00:00",
+      "source_id": "addmeto",
+      "source_name": "addmeto",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10843",
+      "title": "Google выпустила скилл, который превращает исследования в понятные иллюстрации 👌 Research Visuals строит графики и схемы с помощью HTML/SVG, а картинки и карты создаёт с помощью Nano Banana 3. По словам команды, в слепом тесте отчёты, созданные с помощью этого скилла, предпочли в 97,5% случаев. Попробовать можно одной командой: npx skills add googl",
+      "published": "2026-12-23T21:10:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "published": "2026-12-23T19:27:01+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "published": "2026-12-23T18:51:10+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "published": "2026-12-23T18:12:10+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13205",
+      "title": "Запчасти в суперпозиции 448-е крыло управления цепочками поставок ВВС США на авиабазе Тинкер, отвечающее за склад авиазапчастей объёмом более $71 млрд , отчиталось о внедрении «первого в мире коммерческого квантового решения» . Речь идёт о программном комплексе Q-AIM , разработанном стартапом Quantum Research Sciences (получившим в 2024 году контра",
+      "published": "2026-12-23T18:03:02+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "title": "No human in the loop: the bleak reality inside an ‘AI-driven’ school",
@@ -262,16 +452,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
-      "title": "Gen Z Is Reacting to AI Slop With Visceral and Overwhelming Disgust",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-23T17:19:58+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/c5m22yd4gerno",
       "title": "Council keeps watch on emerging cyber risks",
       "published": null,
@@ -422,6 +602,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/space/spacex-admits-kneecapped-ukrainian-drones",
+      "title": "SpaceX Admits It Deliberately Kneecapped Ukrainian Drones",
+      "published": "2026-12-23T16:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "published": "2026-12-23T16:43:29+00:00",
@@ -472,6 +662,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
+      "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
+      "published": "2026-12-23T15:50:47-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10836",
       "title": "Пу-пу-пу: GPT-6.3 Astra помогла обнаружить нестыковку в записях с камер наблюдения в тюрьме Эпштейна 🤔 Исследователь с помощью нейронки проанализировал едва заметное мерцание ламп на видеозаписях. Дело в том, что частота электросети постоянно немного колеблется, а вместе с ней меняется и частота мерцания ламп. Это создаёт своеобразный «отпечаток вр",
       "published": "2026-12-23T15:44:14+00:00",
@@ -499,6 +699,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-23T17:19:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/group-monitoring-anthropic-catastrophe",
+      "title": "Anthropic Reportedly Doesn’t Understand or Even Meaningfully Monitor Its Frontier AIs, and They’re Running Wildly Amok",
+      "published": "2026-12-23T14:51:02-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
       "attribution": ""
     },
     {
@@ -539,6 +749,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-23T17:19:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/trumps-crypto-venture-funnel-massive-amounts-money-political-favors",
+      "title": "Trump’s Crypto Venture Has Been Used to Funnel Massive Amounts of Money From People Who Need Political Favors Straight to the President’s Coffers",
+      "published": "2026-12-23T14:06:52-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
       "attribution": ""
     },
     {
@@ -592,6 +812,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/science-energy/village-kyrgyzstan-artificial-glaciers-ice-stupa-climate-change",
+      "title": "Rural Village Engineering Its Own Artificial Glaciers as Natural Ones Fall to Climate Change",
+      "published": "2026-12-23T12:56:21-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10828",
       "title": "Над переводом еще стоит поработать 🤔 @xor_journal",
       "published": "2026-12-23T12:45:13+00:00",
@@ -617,6 +847,16 @@
       "published": "2026-12-23T12:01:03+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-23T17:19:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
+      "title": "Gen Z Is Reacting to AI Slop With Visceral and Overwhelming Disgust",
+      "published": "2026-12-23T11:54:10-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-23T17:19:58+00:00",
       "attribution": ""
@@ -2242,49 +2482,9 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "published": "2026-12-21T21:55:48+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "published": "2026-12-21T21:46:02+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "published": "2026-12-21T21:41:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "published": "2026-12-21T21:35:40+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "published": "2026-12-21T21:31:09+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -2802,16 +3002,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "published": "2026-12-21T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-21T18:59:00+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://futurism.com/artificial-intelligence/openai-selling-access-frontier-models-millions-dollars",
       "title": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
       "published": "2026-12-21T16:58:55-05:00",
@@ -3249,6 +3439,56 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-21T18:59:00+00:00",
       "attribution": ""
     },
     {
@@ -65698,23 +65938,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 53,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "found": 46,
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 65,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "found": 66,
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "futurism",
@@ -65722,7 +65962,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "bbc",
@@ -65730,14 +65970,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "addmeto",
@@ -65745,7 +65985,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "xor_journal",
@@ -65753,7 +65993,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "alfa_trends",
@@ -65761,7 +66001,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "antiinfosec",
@@ -65769,7 +66009,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "antidigital",
@@ -65777,7 +66017,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "anti_agi",
@@ -65785,7 +66025,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -65793,7 +66033,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -65801,22 +66041,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "checked_at": "2026-12-23T22:58:19+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 17,
-      "checked_at": "2026-12-23T17:19:58+00:00"
+      "found": 16,
+      "checked_at": "2026-12-23T22:58:19+00:00"
     }
   ]
 }
