@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-22T21:58:54+00:00",
+  "updated_at": "2026-12-23T02:23:18+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T02:23:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+      "title": "Why TV prices are beating inflation",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-23T02:23:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3rrrldkvx00o",
+      "title": "AI slop at Christmas markets is ruining my livelihood",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-23T02:23:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://autonomy.yandex.ru/blog/podvodim-itogi-robodostavki-v-2026-godu",
+      "title": "Подводим итоги рободоставки в 2026 году",
+      "published": null,
+      "source_id": "autonomy_yandex",
+      "source_name": "Яндекс Автономность",
+      "tier": "russia",
+      "first_seen": "2026-12-23T02:23:18+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/science/1061441/watch-spacex-try-to-complete-double-catch-as-starship-returns-to-starbase",
       "title": "Watch SpaceX complete its“double catch” as Starship successfully returns to Starbase.",
@@ -2342,26 +2382,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "published": "2026-12-21T01:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-21T02:07:36+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "published": "2026-12-20T21:48:42+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-20T22:25:15+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10798",
       "title": "В России перехватывают запросы к зарубежным DNS 🫨 Раньше для обхода некоторых ограничений было достаточно прописать в настройках интернета DNS от Google ( 8.8.8.8 ) или Cloudflare ( 1.1.1.1 ). Теперь даже такие запросы перехватывают и подменяют ответы. Исследователь Red Atlas проанализировал 122 тысячи DNS-ответов в 265 российских сетях: в 41% случ",
       "published": "2026-12-20T21:01:37+00:00",
@@ -2702,6 +2722,26 @@
       "attribution": ""
     },
     {
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "published": "2026-12-20",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "published": "2026-12-20",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-20T22:25:15+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
       "title": "US Senate passes new chip export controls",
       "published": "2026-12-20",
@@ -2757,16 +2797,6 @@
       "published": "2026-12-19T21:00:57+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-19T22:11:02+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "published": "2026-12-19T20:05:57+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T22:11:02+00:00",
       "attribution": ""
@@ -3189,6 +3219,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-19T02:13:41+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "published": "2026-12-19",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-19T22:11:02+00:00",
       "attribution": ""
     },
     {
@@ -64768,8 +64808,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 56,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "found": 55,
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "theverge",
@@ -64777,14 +64817,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 73,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "futurism",
@@ -64792,30 +64832,30 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "found": 18,
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "addmeto",
       "name": "addmeto",
-      "status": "ok",
-      "scope": "known_post",
-      "found": 20,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "status": "partial",
+      "scope": "empty_listing",
+      "found": 0,
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "xor_journal",
@@ -64823,7 +64863,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "alfa_trends",
@@ -64831,7 +64871,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "antiinfosec",
@@ -64839,7 +64879,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "antidigital",
@@ -64847,7 +64887,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "anti_agi",
@@ -64855,7 +64895,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -64863,7 +64903,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 12,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -64871,14 +64911,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     },
     {
       "id": "rozetked",
@@ -64886,7 +64926,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 17,
-      "checked_at": "2026-12-22T21:58:54+00:00"
+      "checked_at": "2026-12-23T02:23:18+00:00"
     }
   ]
 }
