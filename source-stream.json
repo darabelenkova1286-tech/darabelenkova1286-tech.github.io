@@ -1,6 +1,226 @@
 {
-  "updated_at": "2026-12-23T02:23:18+00:00",
+  "updated_at": "2026-12-23T10:04:26+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/news/1061900/samsung-display-is-bringing-the-first-83-inch-qd-oled-to-ces",
+      "title": "Samsung Display is bringing the first 83-inch QD-OLED to CES.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1061897/soon-youll-be-able-to-connect-your-bluetooth-headphones-to-in-flight-entertainment-via-android",
+      "title": "Soon you’ll be able to connect your Bluetooth headphones to in-flight entertainment via Android.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1061892/clint-eastwood-has-died",
+      "title": "Clint Eastwood has died.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://autonomy.yandex.ru/blog/kak-my-uchim-nashe-robotaksi-ustupat-dorogu-skoroj-pomoshi",
+      "title": "Как мы учим наше роботакси уступать дорогу скорой помощи",
+      "published": null,
+      "source_id": "autonomy_yandex",
+      "source_name": "Яндекс Автономность",
+      "tier": "russia",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50216-yandeks-vypustil-obnovlenie-alisy-i-umnyh-ustroystv-k-novomu-godu-chto-novogo",
+      "title": "«Яндекс» выпустил обновление «Алисы» и умных устройств к Новому году — что нового?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50215-na-netflix-vyshli-novye-pohozhdeniya-kliffa-buta",
+      "title": "На Netflix вышли «Новые похождения Клиффа Бута»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50214-smi-v-2026-godu-sutochnaya-auditoriya-telegram-v-rossii-upala-bolee-chem-v-dva-raza",
+      "title": "Аналитики: в 2026 году суточная аудитория Telegram в России упала более чем в два раза",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50198-t-bank-zapustil-telefonnuyu-liniyu-deda-moroza-ona-budet-rabotat-do-15-yanvarya-2027-goda",
+      "title": "«Т-Банк» запустил телефонную линию Деда Мороза — она будет работать до 15 января",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50213-ios-27-smogli-zapustit-na-galaxy-s26-ultra-bez-pereproshivki-no-s-ogranicheniyami",
+      "title": "iOS 27 смогли запустить на Galaxy S26 Ultra — без перепрошивки, но с ограничениями",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50212-nothing-hochet-vypustit-esche-odin-smartfon-do-konca-2026-goda",
+      "title": "Nothing хочет выпустить ещё один смартфон до конца 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50211-dlya-hollow-knight-silksong-anonsirovali-vtoroe-syuzhetnoe-dopolnenie",
+      "title": "Для Hollow Knight: Silksong анонсировали второе сюжетное дополнение",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50210-sony-podala-patent-na-geympad-kotoryy-zaranee-ugadyvaet-nazhatiya-knopok",
+      "title": "Sony подала патент на геймпад, который заранее угадывает нажатия кнопок",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50209-porsche-snyala-prodolzhenie-kul-tovoy-reklamy-s-mal-chikom-22-goda-spustya",
+      "title": "Porsche сняла продолжение культовой рекламы 22 года спустя",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1775",
+      "title": "36-летний Macintosh Classic пережил два года на крыше под дождём и снегом ⛈ Блогер оставил компьютер 1990 года выпуска на крыше в Канаде 1 ноября 2024 года. За это время он пережил морозы, летнюю жару выше 38 °C , осадки и воздействие диких животных. Спустя два года Macintosh включился прямо на крыше — для этого понадобилось лишь подключить удлинит",
+      "published": "2026-12-23T09:33:45+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/anti_agi/2437",
+      "title": "Закончив с китайцами, сегодня ночью Вэнь добрался до Цукерберга . Его Muse Glimmer 1.5 на 30 млрд параметров ужали в восемь раз, до 7 ГБ, сохранив в среднем 85% результатов оригинала на восьми публичных бенчмарках. Выложили под No Anthropic License v1.0. Компании Амодеи и всем её «дочкам» пользоваться разработкой запрещено. Всем остальным запрещено",
+      "published": "2026-12-23T09:32:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/384",
+      "title": "Публикация с медиа без подписи",
+      "published": "2026-12-23T09:25:01+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2436",
+      "title": "56 ярдов на запястье У основателя ИИ-стартапа Loyal AI Сигила Вэня есть занятное хобби — испытывать на прочность собственные Apple Watch. В сентябре 2023 года в день покупки новеньких Ultra 2 он первым делом запустил на них облегчённую версию GPT-2 на 82 млн параметров. На прошлой неделе на запястье у Вэня разместилась китайская Qwen на 27 млрд пар",
+      "published": "2026-12-23T09:15:34+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13200",
+      "title": "Послушали интервью гендиректора Билайна Сергея Анохина в программе «Траектория лидера» на Радио РБК. В разговоре обсуждали конкуренцию на российском телеком-рынке, качество связи и то, как операторы могут развиваться в условиях насыщенного рынка. Собрали несколько интересных тезисов ⤵️ В России почти вдвое больше SIM-карт и номеров, чем жителей По ",
+      "published": "2026-12-23T09:10:11+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10825",
+      "title": "Казахстан введёт «золотые визы» для айтишников и диджитал-специалистов — парламент уже принял соответствующие поправки 😳 При выдаче виз будут учитывать квалификацию, опыт работы и наличие уникальных компетенций. Из плюшек — работа без дополнительных разрешений и квот, а президентским указом предусмотрено ещё и освобождение от налогов на доходы, иму",
+      "published": "2026-12-23T08:26:57+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13199",
+      "title": "Доброе утро аудитории Telegram, снизившейся, но не сдавшейся! ❤️ 1️⃣ Суточная аудитория Telegram в России за год упала более чем вдвое — до 30,5 млн человек старше 12 лет в ноябре 2026 г.; месячный охват снизился на 28%, до 65,5 млн. Эксперты считают, что мессенджер потерял региональных и более возрастных пользователей . 2️⃣ Объединённой микроэлект",
+      "published": "2026-12-23T08:14:20+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10824",
+      "title": "Добавляем новогоднего вайба прямо на рабочий стол — разраб создал Snowhush, который устраивает полный джингл белс на вашем ПК ❄️ Снежинки скапливаются на открытых окнах, разлетаются от курсора и осыпаются, если потрясти окно. Можно поставить ёлку с подарками, повесить гирлянду, любоваться фейерверками и даже устроить онлайн-битву снежками с друзьям",
+      "published": "2026-12-23T06:03:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-23T10:04:26+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -64809,7 +65029,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 55,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "theverge",
@@ -64817,14 +65037,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 73,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "futurism",
@@ -64832,30 +65052,30 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 18,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "found": 19,
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "addmeto",
       "name": "addmeto",
-      "status": "partial",
-      "scope": "empty_listing",
-      "found": 0,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "status": "ok",
+      "scope": "known_post",
+      "found": 20,
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "xor_journal",
@@ -64863,7 +65083,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "alfa_trends",
@@ -64871,7 +65091,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "antiinfosec",
@@ -64879,15 +65099,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 14,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "found": 16,
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "anti_agi",
@@ -64895,15 +65115,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
       "name": "Яндекс Автономность · Telegram",
       "status": "ok",
       "scope": "known_post",
-      "found": 12,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "found": 13,
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -64911,14 +65131,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     },
     {
       "id": "rozetked",
@@ -64926,7 +65146,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 17,
-      "checked_at": "2026-12-23T02:23:18+00:00"
+      "checked_at": "2026-12-23T10:04:26+00:00"
     }
   ]
 }
