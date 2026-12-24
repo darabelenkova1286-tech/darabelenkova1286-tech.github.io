@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T22:58:19+00:00",
+  "updated_at": "2026-12-24T03:16:37+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery",
+      "title": "Meta AI lawsuit quotes employees saying “we are disintermediating websites.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T03:16:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-24T03:16:37+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
       "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
@@ -65939,22 +65959,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 46,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 66,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "found": 67,
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "futurism",
@@ -65962,7 +65982,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "bbc",
@@ -65970,14 +65990,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "addmeto",
@@ -65985,7 +66005,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "xor_journal",
@@ -65993,7 +66013,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "alfa_trends",
@@ -66001,7 +66021,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "antiinfosec",
@@ -66009,7 +66029,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "antidigital",
@@ -66017,7 +66037,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "anti_agi",
@@ -66025,7 +66045,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -66033,7 +66053,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -66041,14 +66061,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     },
     {
       "id": "rozetked",
@@ -66056,7 +66076,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-23T22:58:19+00:00"
+      "checked_at": "2026-12-24T03:16:37+00:00"
     }
   ]
 }
