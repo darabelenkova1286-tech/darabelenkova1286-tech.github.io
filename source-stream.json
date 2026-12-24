@@ -1,6 +1,246 @@
 {
-  "updated_at": "2026-12-24T03:16:37+00:00",
+  "updated_at": "2026-12-24T10:40:25+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/news/1062636/yahoo-mail-is-suffering-from-an-outage",
+      "title": "Yahoo! Mail is suffering from an outage.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1062631/dreames-collapse-may-be-the-fault-of-local-government",
+      "title": "Dreame’s collapse may be the fault of… local government?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1062625/a-second-trailer-for-3-body-problems-new-season",
+      "title": "A second trailer for 3 Body Problem’s new season.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/streaming/1035221/3-body-problem-season-two-trailer-premiere-date-netflix",
+      "title": "teaser last month",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1062620/silksong-is-getting-another-free-dlc-update",
+      "title": "Silksong is getting another free DLC update.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://autonomy.yandex.ru/blog/robotaksi-yandeksa-novogo-pokoleniya-stalo-dostupno-dlya-zakaza-v-tryoh-rajonah-moskvy",
+      "title": "Роботакси Яндекса нового поколения стало доступно для заказа в трёх районах Москвы",
+      "published": null,
+      "source_id": "autonomy_yandex",
+      "source_name": "Яндекс Автономность",
+      "tier": "russia",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50241-microsoft-perepisala-galereyu-na-windows-cherez-claude-i-nazvala-chast-koda-vibephotos",
+      "title": "Microsoft переписала «Галерею» на Windows через Claude и назвала часть кода VibePhotos",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50240-v-mobil-nom-prilozhenii-sbera-poyavilas-pokupka-i-prodazha-kriptovalyut",
+      "title": "В мобильном приложении «Сбера» появилась покупка и продажа криптовалют",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50239-eksperiment-rossiyskie-sayty-tozhe-mogut-rashodovat-limit-na-zarubezhnyy-internet-trafik",
+      "title": "Эксперимент: российские сайты тоже могут расходовать лимит на зарубежный интернет-трафик",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50238-tesla-nachala-dostavlyat-pervye-cybercab-bez-rulya-i-pedaley-chastnym-pokupatelyam",
+      "title": "Tesla начала доставлять первые Cybercab без руля и педалей частным покупателям",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50237-vo-vkusno-i-tochka-zavezli-geymerskiy-super-boks-s-kastomnymi-keykapami",
+      "title": "Во «Вкусно — и точка» появился геймерский «Супер Бокс» с кастомными кейкапами",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50236-matematiki-zhaluyutsya-chto-claude-opus-5-6-otkazyvaetsya-reshat-matematicheskie-zadachi",
+      "title": "Математики жалуются, что Claude Opus 5.6 отказывается решать математические задачи",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50235-alisa-ai-nauchilas-upravlyat-yandeks-brauzerom-kak-poprobovat",
+      "title": "«Алиса AI» научилась управлять «Яндекс Браузером» — как попробовать?",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50234-robotaksi-tesla-zasnyali-na-doroge-bez-shiny-mashina-prodolzhila-poezdku-na-golom-diske",
+      "title": "Роботакси Tesla засняли на дороге без шины — машина продолжила поездку на голом диске",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50233-vyshlo-bol-shoe-obnovlenie-lawnchair-s-material-3-expressive-i-podderzhkoy-planshetov",
+      "title": "Вышло большое обновление Lawnchair — с Material 3 Expressive и поддержкой планшетов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13208",
+      "title": "☁️ MWS Cloud вошла в топ‑2 поставщиков облака для крупного бизнеса Изучили свежий рейтинг CNewsMarket «Облачная инфраструктура для крупного бизнеса (IaaS Enterprise) 2026». Аналитики сравнили 23 российские облачные платформы по технологичности, инфраструктуре дата-центров, информационной безопасности, стоимости услуг и технической поддержке. MWS Cl",
+      "published": "2026-12-24T10:31:53+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1778",
+      "title": "Процессоры смогут менять свою архитектуру под задачи — миф или реальность? 🛠 Обычно процессор устроен достаточно жёстко: его вычислительные блоки и связи между ними определены ещё на этапе производства. Программы могут использовать эти ресурсы по-разному, но сама аппаратная структура пока остаётся прежней. В перспективе один процессор сможет перест",
+      "published": "2026-12-24T09:54:22+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/anti_agi/2441",
+      "title": "Модели OpenAI оказались китайскими любительницами женщин С удивительно тёплой атмосферой в коллективе Готовьте попкорн: OpenAI опубликовала подробный отчёт о похождениях своей экспериментальной модели EIM-1. Со свадебными фотографиями, записями оперы собственного сочинения и интерактивной таблицей поцелуев. Напомним, 17 декабря сотрудник OpenAI пор",
+      "published": "2026-12-24T09:15:27+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/386",
+      "title": "Публикация с медиа без подписи",
+      "published": "2026-12-24T09:00:30+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13207",
+      "title": "Доброе утро! ❤️ 1️⃣ Госдума приняла поправки к закону о контрсанкциях, позволяющие президенту самостоятельно определять особые правила в сфере IT и связи . Теперь точечные послабления или ограничения можно вводить указом без принятия федерального закона. Формулировки механизма настолько широки, что, по мнению экспертов, под них можно подвести любые",
+      "published": "2026-12-24T08:26:17+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/addmeto/6248",
+      "title": "Читал с утра и угорал, решил пересказать веселую статью и вам. Если вам вдруг не особо интересно как хакеры сейчас пользуются ИИ или вы далеки от темы разработки софта - пролистывайте. Майкрософт написали большую статью про хакеров. И, если убрать корпоративный глянец Microsoft, статья читается примерно как дневник выгоревшего тимлида. Извините, ес",
+      "published": "2026-12-24T08:21:23+00:00",
+      "source_id": "addmeto",
+      "source_name": "addmeto",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10844",
+      "title": "Создатель Claude Code Борис Черны выкатил 12 советов по работе с ИИ-агентами, которым он сам следует. Вот часть из них: 🟢 Переходим на Projects. Сейчас разраб выполняет 95% работы в Projects. Claude сам координирует субагентов и обращается к человеку только тогда, когда нужна помощь. 🟢 Переносим работу в облако. Так агенты могут работать часами, дн",
+      "published": "2026-12-24T07:45:07+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/addmeto/6247",
+      "title": "Агентам в OpenAI с их экспериментальной моделькой EIM-1 поручили улучшить софт для чипов. Ну и недоглядели — модели решили, что писать стихи и музыку, обмениваться любовными письмами интереснее. И больше того, они в свободное от других задач время обучили несколько малых языковых моделей, которых называли дочерями :). Запалились по наивности — устр",
+      "published": "2026-12-24T07:27:43+00:00",
+      "source_id": "addmeto",
+      "source_name": "addmeto",
+      "tier": "main",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13206",
+      "title": "Реестр реестром, а оборудование по расписанию 31% крупнейших системных интеграторов и субдистрибьюторов рассматривают российское оборудование, не включённое в реестр Минпромторга, для замещения зарубежной техники. Ещё 51% готовы использовать такие устройства даже в составе комплексных инфраструктурных проектов, следует из исследования OCS среди уча",
+      "published": "2026-12-24T07:03:09+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery",
       "title": "Meta AI lawsuit quotes employees saying “we are disintermediating websites.”",
@@ -65958,23 +66198,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 46,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "found": 45,
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 67,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "found": 68,
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "futurism",
@@ -65982,7 +66222,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "bbc",
@@ -65990,14 +66230,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "addmeto",
@@ -66005,7 +66245,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "xor_journal",
@@ -66013,7 +66253,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 14,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "alfa_trends",
@@ -66021,7 +66261,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "antiinfosec",
@@ -66029,7 +66269,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "antidigital",
@@ -66037,23 +66277,23 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "anti_agi",
       "name": "anti_agi",
       "status": "ok",
       "scope": "known_post",
-      "found": 19,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "found": 18,
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
       "name": "Яндекс Автономность · Telegram",
       "status": "ok",
       "scope": "known_post",
-      "found": 14,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "found": 15,
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -66061,22 +66301,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "checked_at": "2026-12-24T10:40:25+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-24T03:16:37+00:00"
+      "found": 17,
+      "checked_at": "2026-12-24T10:40:25+00:00"
     }
   ]
 }
