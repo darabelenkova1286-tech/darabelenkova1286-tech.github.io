@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-12-24T17:45:51+00:00",
+  "updated_at": "2026-12-24T22:57:05+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062731/new-york-city-might-crack-down-on-ai-slop-apartment-listings",
+      "title": "New York City might crack down on AI slop apartment listings.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060361/tsmc-expands-in-us-arizona-texas",
+      "title": "TSMC is doubling down.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027",
+      "title": "New York’s data center moratorium has been extended through 2027.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/965110/new-york-ai-data-center-moratorium",
+      "title": "signed in July",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1059520/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-to-show-in-congress",
+      "title": "Social media reform advocates end the year with legal wins, but little to show in Congress.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/985032/meta-state-ag-kids-online-safety-settlement",
+      "title": "major settlement",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/810874/kosa-kids-online-safety-house-package",
+      "title": "clamoring for new federal laws",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/880375/meta-ceo-mark-zuckerberg-testimony-los-angeles-social-media-addiction-trial",
+      "title": "Meta CEO Mark Zuckerberg testified",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/893930/social-media-addiction-trial-los-angeles-zuckerberg-instagram-youtube",
+      "title": "What it was like to watch grieving parents stare down Mark Zuckerberg in court",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1061655/considering-your-qd-oled-gaming-monitor-options",
+      "title": "Considering your QD-OLED gaming monitor options?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/916277/alienware-aw2726dm-qdoled-gaming-monitor-specs-hands-on",
+      "title": "hands-on with it",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50254-deadline-apple-ne-stala-prodlevat-serialy-shugar-brat-ya-zvezdnyy-gorodok-i-temnaya-materiya",
+      "title": "Deadline: Apple не стала продлевать сериалы «Шугар», «Братья», «Звёздный городок» и «Тёмная материя»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50255-kinopoisk-predstavil-stranicu-s-personal-nymi-itogami-goda",
+      "title": "«Кинопоиск» представил страницу с персональными итогами года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50253-insayd-harakteristiki-smartfona-moto-g88",
+      "title": "Инсайд: характеристики смартфона Moto G88",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "published": "2026-12-24T22:32:42+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10852",
+      "title": "Узнаём, какую самую мощную нейронку потянет ваша видеокарта — забираем бесплатный LLM Memory Calculator 😎 Просто указываем объём видеопамяти, а сервис подбирает топ-5 моделей по результатам бенчмарков, которые поместятся. Можно сравнивать нейронки, менять размер контекстного окна и степень квантования, рассчитывать потребление памяти и примерную ск",
+      "published": "2026-12-24T21:05:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13212",
+      "title": "Ноутбуки и смартфоны дорожают из-за ИИ Бытовая электроника перестаёт дешеветь. Ноутбуки, смартфоны и игровые консоли дорожают , причём производители не всегда предлагают покупателям новые функции взамен. Во всем, как и всегда, виноват искусственный интеллект, а вернее дата-центры, которые забирают все больше комплектующих, необходимых для обычных у",
+      "published": "2026-12-24T18:03:09+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "title": "The night sky is not your server farm",
@@ -242,46 +422,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
-      "title": "Finland Shoots Down Unidentified Flying Object",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
-      "title": "Signs Are Growing of a Massive AI Backlash",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/advanced-transport/tesla-robotaxi-driving-missing-tire",
-      "title": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/ceos-ai-addiction-worse",
-      "title": "CEOs’ Addiction to AI Chatbots Is Even Worse Than You Thought",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "published": null,
@@ -482,6 +622,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/christmas-wealth-hoard-starve-tech-billionaires",
+      "title": "This Christmas, Consider What Jesus Said About People Who Hoard Wealth While Others Starve",
+      "published": "2026-12-24T14:48:07-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2445",
       "title": "Ученые выкинули умножение матриц из LLM и запустили ее на старом... ​Инженеры Калифорнийского университета в Санта-Круз (UCSC) совместно с Intel запустили языковую модель на нейроморфном чипе Loihi 2 без необходимости умножения матриц. По данным исследования, опубликованного в Nature Computational Science, система генерирует около 100 токенов в сек",
       "published": "2026-12-24T14:39:23+00:00",
@@ -532,6 +682,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal",
+      "title": "Jensen Huang Was Pounding “Large Glasses” of Whiskey Onstage Right Before Scandal Broke",
+      "published": "2026-12-24T13:50:46-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
       "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
       "published": "2026-12-24T13:45:26+00:00",
@@ -562,6 +722,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "title": "It Turns Out That Story About OpenAI’s Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+      "published": "2026-12-24T12:54:17-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antiinfosec/348",
       "title": "Хакеры все помнят Сервис по продаже инди-игр itch.io сообщил об утечке данных. Злоумышленник взломал один из старых серверов и похитил копию базы данных за апрель 2015 года, а заодно и исходный код сайта образца 2013. Казалось бы, за 11 лет информация должна была несколько потерять в цене. Однако в itch.io весьма бережно относятся к обратной совмес",
       "published": "2026-12-24T12:37:37+00:00",
@@ -572,12 +742,32 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/advanced-transport/tesla-robotaxi-driving-missing-tire",
+      "title": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing",
+      "published": "2026-12-24T11:56:15-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2444",
       "title": "Локальный Qwen догоняет GPT-5 за год Если вам очень хочется пользоваться самой умной в мире нейросетью, но совершенно не хочется платить за подписку и делиться своими данными с американскими корпорациями, есть вариант немного подождать. Как подсчитали в Epoch AI , с начала 2024 года достижения передовых ИИ-лабораторий в среднем за 11,2 месяца добир",
       "published": "2026-12-24T11:32:01+00:00",
       "source_id": "anti_agi",
       "source_name": "anti_agi",
       "tier": "russia",
+      "first_seen": "2026-12-24T17:45:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/ceos-ai-addiction-worse",
+      "title": "CEOs’ Addiction to AI Chatbots Is Even Worse Than You Thought",
+      "published": "2026-12-24T10:52:54-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-24T17:45:51+00:00",
       "attribution": ""
     },
@@ -742,6 +932,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
+      "title": "Finland Shoots Down Unidentified Flying Object",
+      "published": "2026-12-24T09:58:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1778",
       "title": "Процессоры смогут менять свою архитектуру под задачи — миф или реальность? 🛠 Обычно процессор устроен достаточно жёстко: его вычислительные блоки и связи между ними определены ещё на этапе производства. Программы могут использовать эти ресурсы по-разному, но сама аппаратная структура пока остаётся прежней. В перспективе один процессор сможет перест",
       "published": "2026-12-24T09:54:22+00:00",
@@ -769,6 +969,16 @@
       "source_name": "Яндекс Автономность · Telegram",
       "tier": "russia",
       "first_seen": "2026-12-24T10:40:25+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
+      "title": "Signs Are Growing of a Massive AI Backlash",
+      "published": "2026-12-24T08:44:42-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
       "attribution": ""
     },
     {
@@ -2162,31 +2372,11 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "published": "2026-12-22T21:13:30+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T21:58:54+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10823",
       "title": "В Китае благодаря ИИ сотрудникам сократят рабочую неделю и повысят зарплату 😨 С 1 января компания мечты китайский производитель алкоголя Jing Brand переводит всех сотрудников на 4,5-дневную рабочую неделю и повышает зарплаты на 6000 юаней в год. Более того, руководство пообещало никого не увольнять из-за внедрения ИИ. Вместо сокращения штата компан",
       "published": "2026-12-22T21:02:02+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-22T21:58:54+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-      "title": "AI agents are asking questions about their consciousness",
-      "published": "2026-12-22T20:43:51+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-22T21:58:54+00:00",
       "attribution": ""
@@ -3269,6 +3459,26 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-22T01:27:30+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "published": "2026-12-22",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T21:58:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "title": "AI agents are asking questions about their consciousness",
+      "published": "2026-12-22",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T21:58:54+00:00",
       "attribution": ""
     },
     {
@@ -66778,23 +66988,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 45,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "found": 44,
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 77,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "found": 84,
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "futurism",
@@ -66802,7 +67012,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "bbc",
@@ -66810,14 +67020,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "addmeto",
@@ -66825,7 +67035,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "xor_journal",
@@ -66833,7 +67043,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "alfa_trends",
@@ -66841,7 +67051,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "antiinfosec",
@@ -66849,7 +67059,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "antidigital",
@@ -66857,7 +67067,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "anti_agi",
@@ -66865,7 +67075,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -66873,7 +67083,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -66881,14 +67091,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     },
     {
       "id": "rozetked",
@@ -66896,7 +67106,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 18,
-      "checked_at": "2026-12-24T17:45:51+00:00"
+      "checked_at": "2026-12-24T22:57:05+00:00"
     }
   ]
 }
