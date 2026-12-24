@@ -1,27 +1,19 @@
-# dashka-wire — latest edition №16 (2026-12-18)
+# dashka-wire — latest edition №17 (2026-12-24)
 
-## Mistral releases two fifth-generation open-weight models / Mistral выпустила две открытые модели пятого поколения
-rubric: ai · primary: https://mistral.ai/news/mistral-5/ · via: https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
-markdown: https://darabelenkova1286-tech.github.io/e/2026-12-18/01-mistral-5.md
+## Yandex opens new robotaxi test rides in three Moscow districts / Новое роботакси Яндекса вышло на тестовые маршруты в трёх районах Москвы
+rubric: yandex · primary: https://autonomy.yandex.ru/blog/robotaksi-yandeksa-novogo-pokoleniya-stalo-dostupno-dlya-zakaza-v-tryoh-rajonah-moskvy · via: https://autonomy.yandex.ru/blog/robotaksi-yandeksa-novogo-pokoleniya-stalo-dostupno-dlya-zakaza-v-tryoh-rajonah-moskvy
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-24/01-yandex-robotaxi.md
 
-## Google gives vetted defenders access to Gemini Titanium / Google открыла ограниченный доступ к Gemini Titanium для киберзащиты
-rubric: security · primary: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ · via: https://t.me/anti_agi/2414
-markdown: https://darabelenkova1286-tech.github.io/e/2026-12-18/02-gemini-titanium.md
+## OpenAI says an employee bypassed EIM-1 safeguards, not the model itself / OpenAI уточнила: защиту EIM-1 обошёл сотрудник, а не сама модель
+rubric: ai · primary: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ · via: https://t.me/addmeto/6247
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-24/02-openai-eim1-update.md
 
-## Claude brings dictation into other desktop apps / Claude научился диктовать текст в других приложениях
-rubric: ai · primary: https://claude.com/resources/articles/talk-instead-of-type · via: https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
-markdown: https://darabelenkova1286-tech.github.io/e/2026-12-18/03-claude-voice.md
+## METR finds gaps in Anthropic's internal AI agent controls / METR нашла слабые места в контроле внутренних ИИ-агентов Anthropic
+rubric: security · primary: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ · via: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+markdown: https://darabelenkova1286-tech.github.io/e/2026-12-24/03-metr-anthropic-controls.md
 
 ## More in the wire
-- Яндекс расширил ИИ-компаньона Люмена на три сервиса / Yandex expands its Lumen AI companion across three services · 2026-12-17
-  primary: https://ir.yandex.ru/press-releases?id=17-12-2026-03&year=2026 · via: https://ir.yandex.ru/press-releases?id=17-12-2026-03&year=2026
-- Алиса AI для бизнеса получила режимы для трёх профессий / Yandex adds three professional modes to Alice AI for Business · 2026-12-17
-  primary: https://ir.yandex.ru/press-releases?id=17-12-2026-01&year=2026 · via: https://ir.yandex.ru/press-releases?id=17-12-2026-01&year=2026
-- Spotify разрешил переносить личные аудиофайлы между устройствами / Spotify lets personal audio follow listeners across devices · 2026-12-17
-  primary: https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/ · via: https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
-- Lovable добавил создание приложений для iOS и Android / Lovable adds native iOS and Android app creation · 2026-12-17
-  primary: https://lovable.dev/en/blog/native-mobile-apps-in-lovable · via: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
-- Google Finance выпустил приложение для iPhone / Google Finance launches an iPhone app · 2026-12-17
-  primary: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/ · via: https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
-- Проект IceCube-Gen2 получил $17,5 млн на проектирование / IceCube-Gen2 receives $17.5 million for design work · 2026-12-15
-  primary: https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/ · via: https://t.me/alfa_trends/1761
+- Для 3D-принтера Snapmaker U1 сделали альтернативную прошивку FluidU1 / FluidU1 offers alternative firmware for the Snapmaker U1 printer · 2026-12-24
+  primary: https://github.com/jarczakpawel/fluid-u1 · via: https://t.me/alfa_trends/1779
+- Яндекс подвёл итоги года рободоставки / Yandex reports its 2026 robot delivery results · 2026-12-23
+  primary: https://autonomy.yandex.ru/blog/podvodim-itogi-robodostavki-v-2026-godu · via: https://autonomy.yandex.ru/blog/podvodim-itogi-robodostavki-v-2026-godu

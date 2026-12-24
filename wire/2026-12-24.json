@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "yandex-rover-2026-results-2026-12-23",
+      "published": "2026-12-23",
+      "rubric": "yandex",
+      "title_ru": "Яндекс подвёл итоги года рободоставки",
+      "title_en": "Yandex reports its 2026 robot delivery results",
+      "summary_ru": "Обнаружено и проверено в блоге автономного транспорта Яндекса от 23 декабря. Компания сообщает о почти 2 млн доставок роверами за год, запуске в 11 новых городах и увеличении зоны работы примерно в 14 раз. Это показатели компании; независимую статистику блог не приводит.",
+      "summary_en": "Spotted and verified in Yandex's autonomous transport blog on December 23. The company reports nearly 2 million rover deliveries this year, expansion into 11 new cities, and roughly a fourteenfold increase in service area. The post does not provide independently audited figures.",
+      "source": "https://autonomy.yandex.ru/blog/podvodim-itogi-robodostavki-v-2026-godu",
+      "primary_source": "https://autonomy.yandex.ru/blog/podvodim-itogi-robodostavki-v-2026-godu",
+      "primary_verified": true
+    },
+    {
+      "id": "fluidu1-snapmaker-firmware-2026-12-24",
+      "published": "2026-12-24",
+      "rubric": "hardware",
+      "title_ru": "Для 3D-принтера Snapmaker U1 сделали альтернативную прошивку FluidU1",
+      "title_en": "FluidU1 offers alternative firmware for the Snapmaker U1 printer",
+      "summary_ru": "Новость обнаружена в «Альфа Тренды» 24 декабря и проверена по репозиторию разработчиков. FluidU1 обещает ускоренный интерфейс на штатном графическом процессоре, 3D-предпросмотр и удалённое управление. Демонстрацию Doom из сообщения канала репозиторий не подтверждает, поэтому её в заметку не включаем.",
+      "summary_en": "Spotted via Alfa Trends on December 24 and checked against the developers' repository. FluidU1 offers a GPU-accelerated interface, 3D previews, and remote control on the Snapmaker U1. The repository does not establish the channel's Doom performance claim, which is omitted here.",
+      "source": "https://t.me/alfa_trends/1779",
+      "primary_source": "https://github.com/jarczakpawel/fluid-u1",
+      "primary_verified": true,
+      "via": "Новости из ТГ Альфы"
+    }
+  ]
+}
