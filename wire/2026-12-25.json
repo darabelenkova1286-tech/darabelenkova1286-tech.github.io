@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "samsung-russia-5g-ministry-2026-12-25",
+      "published": "2026-12-25",
+      "rubric": "russia",
+      "title_ru": "Глава Минцифры сообщил о разблокировке 5G на смартфонах Samsung в России",
+      "title_en": "Russian minister says Samsung has unlocked 5G on its phones",
+      "summary_ru": "Обнаружено в antidigital и сверено с публикацией РИА Новости от 25 декабря, передающей слова главы Минцифры Максута Шадаева на заседании общественного совета. Он заявил, что Samsung разблокировала возможность 5G. Перечень моделей и фактическую доступность сети для всех абонентов эта цитата не устанавливает.",
+      "summary_en": "Spotted via antidigital and checked against RIA Novosti's December 25 account of Digital Development Minister Maksut Shadayev's remarks at a public council meeting. He said Samsung had unlocked 5G capability. The remarks do not identify supported models or prove network availability for every subscriber.",
+      "source": "https://t.me/antidigital/13215",
+      "primary_source": "https://ria.ru/20261225/samsung-2141209582.html",
+      "primary_verified": true
+    },
+    {
+      "id": "google-home-december-2026-automation-update",
+      "published": "2026-12-21",
+      "rubric": "ai",
+      "title_ru": "Google Home расширил создание автоматизаций через разговор с Ask Home",
+      "title_en": "Google Home expands conversational automation creation with Ask Home",
+      "summary_ru": "Обнаружено в The Verge и сверено с официальными заметками Google от 21 декабря. В редакторе автоматизаций на Android и iOS функция Help me create теперь открывает Ask Home, где сценарий можно уточнять в диалоге. Функция доступна подписчикам Google Home Premium; Google также описала исправления для камер Nest и Gemini Live.",
+      "summary_en": "Spotted at The Verge and checked against Google's December 21 release notes. Help me create now opens Ask Home inside the Android and iOS automation editor so users can refine a routine in conversation. It requires Google Home Premium; Google also lists Nest camera and Gemini Live fixes.",
+      "source": "https://www.theverge.com/tech/1062643/google-brings-more-gemini-to-its-smart-home-app",
+      "primary_source": "https://support.google.com/googlehome/blog/482270052/google-home-release-notes-december-21st?hl=en-GB",
+      "primary_verified": true
+    },
+    {
+      "id": "ucsc-loihi2-llm-2026-12-18",
+      "published": "2026-12-18",
+      "rubric": "hardware",
+      "title_ru": "Исследователи UCSC запустили языковую модель на чипах Loihi 2",
+      "title_en": "UC Santa Cruz researchers run a language model on Loihi 2 chips",
+      "summary_ru": "Повод обнаружен в anti_agi 24 декабря, но исходное сообщение университета датировано 18 декабря. UCSC сообщает о модели на 1,3 млрд параметров, генерирующей около 100 токенов в секунду при потреблении 2,5 Вт на нейроморфных чипах Intel Loihi 2. Сравнение энергоэффективности приведено авторами; универсального преимущества над другими LLM оно не доказывает.",
+      "summary_en": "Spotted via anti_agi on December 24; the university's original announcement dates to December 18. UC Santa Cruz reports a 1.3-billion-parameter model generating about 100 tokens per second at 2.5 watts on Intel Loihi 2 neuromorphic chips. The energy comparison is the researchers' claim and does not establish a general advantage over other LLMs.",
+      "source": "https://t.me/anti_agi/2445",
+      "primary_source": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+      "primary_verified": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Исследователи нашли скиммер на странице оплаты DigiCert - dashka-wire</title>
+<meta name="description" content="Sansec traces the compromise to a modified script in a third-party translation service.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="canonical" href="https://darabelenkova1286-tech.github.io/e/2026-12-25/03-digicert-skimmer.html">
+<link rel="alternate" type="application/rss+xml" title="dashka-wire" href="https://darabelenkova1286-tech.github.io/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Researchers find a card skimmer on DigiCert's checkout page", "alternativeHeadline": "Исследователи нашли скиммер на странице оплаты DigiCert", "datePublished": "2026-12-25", "inLanguage": ["ru", "en"], "isBasedOn": "https://sansec.io/research/quickfetch-supply-chain-attacks", "author": {"@type": "Organization", "name": "dashka-wire (automated)", "url": "https://darabelenkova1286-tech.github.io/"}, "publisher": {"@type": "Person", "name": "darabelenkova1286-tech", "url": "https://github.com/darabelenkova1286-tech"}, "mainEntityOfPage": "https://darabelenkova1286-tech.github.io/e/2026-12-25/03-digicert-skimmer.html"}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <a class="brand" href="../../index.html"><img class="logo" src="../../assets/logo.svg" alt="">DASHKA WIRE</a>
+  <nav>
+    <a href="../../archive.html" class="nav-link"><span class="lang-ru">Архив</span><span class="lang-en">Archive</span></a>
+    <a href="../../about.html" class="nav-link"><span class="lang-ru">Кухня</span><span class="lang-en">About</span></a>
+    <a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io" class="nav-link">GitHub</a>
+    <button id="langToggle" class="lang-toggle" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+<main>
+<article class="article">
+  <p class="kicker"><span class="badge"><span class="lang-ru">Безопасность</span><span class="lang-en">Security</span></span> &middot; 2026-12-25 &middot; <a href="index.html"><span class="lang-ru">весь выпуск</span><span class="lang-en">full edition</span></a></p>
+  <h1><span class="lang-ru">Исследователи нашли скиммер на странице оплаты DigiCert</span><span class="lang-en">Researchers find a card skimmer on DigiCert&#x27;s checkout page</span></h1>
+  <p class="dek big"><span class="lang-ru">Sansec связывает заражение с подменённым скриптом стороннего сервиса перевода.</span><span class="lang-en">Sansec traces the compromise to a modified script in a third-party translation service.</span></p>
+  <div class="rating-widget" data-feedback-id="https://t.me/antiinfosec/347" data-feedback-title="Исследователи нашли скиммер на странице оплаты DigiCert" data-feedback-rubric="security"></div>
+
+
+  <div class="prose lang-ru"><p>Повод обнаружен в канале antiinfosec и сверён с <a href="https://sansec.io/research/quickfetch-supply-chain-attacks">расследованием Sansec</a>, опубликованным 22 декабря. Специалисты сообщили, что в тот день обнаружили вредоносный код на странице оплаты DigiCert, компании, выпускающей сертификаты TLS. Код был предназначен для перехвата данных платёжных карт во время оформления заказа. Sansec относит его к серии атак группы, которую называет QuickFetch.</p>
+<p>По версии исследователей, входной точкой стал сервис перевода OneLink. Злоумышленники изменили настройки, загружаемые магазином DigiCert, так что браузер получал дополнительный скрипт. Он проверял адрес страницы и активировался именно на этапе оплаты. Затем через соединение WebRTC запрашивал скиммер с сервера атакующих, а собранные данные передавал обратно в зашифрованном виде. Такой способ усложняет обнаружение системами, которые наблюдают только обычные веб-запросы.</p>
+<p>Sansec связывает несколько случаев по общему ключу шифрования, серверам и регистрации доменов. В отчёте упомянуты и другие сайты, в том числе Barnes &amp; Noble. Это исследовательская атрибуция, а не утверждение, что у всех перечисленных компаний скомпрометированы основные системы. Описание DigiCert относится к странице покупки сертификатов; доказательств нарушения системы выпуска сертификатов из него не следует.</p>
+<p>Исследователи показывают работу вредоносной цепочки по найденному коду. Однако сам отчёт не устанавливает число затронутых покупателей или подтверждённых случаев кражи денег. Поэтому масштабы последствий остаются отдельным вопросом. Для владельцев сайтов эпизод демонстрирует риск скриптов сторонних сервисов, которые выполняются на платёжной странице и могут измениться вне основного репозитория магазина.</p>
+<h3>Почему это важно</h3>
+<p>Даже площадка, продающая средства защиты соединений, зависит от безопасности компонентов своего магазина. Проверять нужно весь код, который браузер исполняет при оплате, включая скрипты партнёров и каналы передачи данных за пределами обычного HTTP.</p></div>
+  <div class="prose lang-en"><p>We spotted this story in antiinfosec and checked it against <a href="https://sansec.io/research/quickfetch-supply-chain-attacks">Sansec's investigation</a>, published on December 22. Its researchers say they found malicious code that day on the checkout page of DigiCert, a company that issues TLS certificates. The code was designed to capture payment card details as customers completed purchases. Sansec links it to a campaign by a group it calls QuickFetch.</p>
+<p>According to the researchers, the entry point was the OneLink translation service. Attackers changed settings loaded by DigiCert's shop so that a customer's browser fetched an additional script. The script checked the page address and activated at checkout. It then used a WebRTC connection to retrieve a card skimmer from an attacker-controlled server and sent captured data back in encrypted form. That method can be missed by defenses that watch only ordinary web requests.</p>
+<p>Sansec links multiple incidents through a shared encryption key, servers, and domain registrations. Its report lists other sites, including Barnes &amp; Noble. This is a research attribution, not evidence that every listed company's core systems were compromised. The DigiCert finding concerns the certificate store's payment page; it does not establish a breach of the system that issues certificates.</p>
+<p>The investigators explain the malicious chain through code they found. Their report does not establish how many shoppers were affected or confirm a number of resulting financial losses. The scale of harm is therefore still uncertain. For site operators, the episode illustrates the risk of outside scripts that run on a payment page and can change independently of the shop's main codebase.</p>
+<h3>Why it matters</h3>
+<p>Even a seller of technology used to secure connections depends on the security of its own storefront components. Checking a payment page means accounting for all code a browser executes there, including partner scripts and data paths outside normal HTTP traffic.</p></div>
+  <p class="srcline"><span class="lang-ru">Первоисточник:</span><span class="lang-en">Primary source:</span> <a href="https://sansec.io/research/quickfetch-supply-chain-attacks">https://sansec.io/research/quickfetch-supply-chain-attacks</a><br><span class="lang-ru">Обнаружено через:</span><span class="lang-en">Found via:</span> <a href="https://t.me/antiinfosec/347">https://t.me/antiinfosec/347</a></p>
+</article>
+</main>
+<footer>
+  <p class="lang-ru">Автор проекта: <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>. Утренний выпуск собирается из проверенных источников.</p>
+  <p class="lang-en">A morning edition by <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>, grounded in verified sources.</p>
+  <p><a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io">DASHKA WIRE</a> &middot; <a href="https://github.com/ADanMan/frontier-wire">Основа: Frontier Wire</a> &middot; MIT</p>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
