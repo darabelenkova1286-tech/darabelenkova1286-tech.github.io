@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-25T17:48:05+00:00",
+  "updated_at": "2026-12-25T22:57:17+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/gadgets/1060910/your-fitness-tracker-could-help-you-do-less",
+      "title": "Your fitness tracker could help you do less.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/features/889835/fitness-trackers-chronic-illness-visible-whoop",
+      "title": "Misusing my fitness tracker to do less, not more",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1059539/for-people-who-do-engage-its-meaningful",
+      "title": "“For people who do engage, it’s meaningful.”",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1061226/i-spy-with-my-wearable-eyes",
+      "title": "I spy with my wearable eyes…",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50277-google-podelilas-oboyami-dlya-smartfonov-s-vnutrennostyami-vseh-google-pixel",
+      "title": "Google поделилась обоями для смартфонов с внутренностями всех Google Pixel",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50278-kritiki-teplo-prinyali-garri-pottera-ot-hbo-u-pervyh-seriy-83-svezhesti-na-rotten-tomatoes",
+      "title": "Критики тепло приняли «Гарри Поттера» от HBO — у первых серий 83% «свежести» на Rotten Tomatoes",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10862",
+      "title": "У GLM-5.4 появилась версия без цензуры 😘 Команда AtomicChat сжала модель на 743 млрд параметров до 185 ГБ и сократила число отказов. На английском бенче остался всего 1 отказ из 32, а на русском — вообще ни одного. Плюс авторы обещают запуск с видеокартой на 16 ГБ, так как остальные веса отправляются в оперативку или на SSD. Уже ждет вас тут ☺️ @xo",
+      "published": "2026-12-25T21:02:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13225",
+      "title": "⚡️ Суверенитет для всех, кроме Москвы Минцифры наконец определилось, кого в России обяжут пользоваться суверенным искусственным интеллектом. На регулейшн выложили долгожданный проект постановления правительства. Обязательное применение отечественных моделей предлагается ввести в четырёх сферах — образовании, здравоохранении, госуправлении и на объе",
+      "published": "2026-12-25T18:15:11+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2450",
+      "title": "⚡️ Суверенитет для всех, кроме Москвы Минцифры наконец определилось, кого в России обяжут пользоваться суверенным искусственным интеллектом. На регулейшн выложили долгожданный проект постановления правительства. Обязательное применение отечественных моделей предлагается ввести в четырёх сферах — образовании, здравоохранении, госуправлении и на объе",
+      "published": "2026-12-25T18:14:51+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-25T22:57:17+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -1762,16 +1852,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "published": "2026-12-23T22:19:38+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-23T22:58:19+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/addmeto/6246",
       "title": "«Яндекс» заменил военный объект на спутниковой карте изображением леса, пишет «Новая газета Европа» со ссылкой на активиста Даниила Чебыкина. На месте узла связи «Трибуна» под Омском в спутниковом слое Яндекс Карт видна роща, тогда как на снимках других сервисов… Ну теперь мы уже просто знаем: Яндекс.Карты системно подменяют спутниковые снимки, зак",
       "published": "2026-12-23T21:32:32+00:00",
@@ -1787,36 +1867,6 @@
       "published": "2026-12-23T21:10:03+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-23T22:58:19+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "published": "2026-12-23T19:27:01+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-23T22:58:19+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "published": "2026-12-23T18:51:10+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-23T22:58:19+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "published": "2026-12-23T18:12:10+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-23T22:58:19+00:00",
       "attribution": ""
@@ -2789,6 +2839,46 @@
       "source_name": "Яндекс Автономность",
       "tier": "russia",
       "first_seen": "2026-12-23T02:23:18+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "published": "2026-12-23",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "published": "2026-12-23",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "published": "2026-12-23",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "published": "2026-12-23",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-23T22:58:19+00:00",
       "attribution": ""
     },
     {
@@ -67579,22 +67669,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 43,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 88,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "found": 90,
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "futurism",
@@ -67602,7 +67692,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "bbc",
@@ -67610,14 +67700,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "addmeto",
@@ -67625,7 +67715,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "xor_journal",
@@ -67633,7 +67723,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "alfa_trends",
@@ -67641,7 +67731,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "antiinfosec",
@@ -67649,7 +67739,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "antidigital",
@@ -67657,7 +67747,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "anti_agi",
@@ -67665,7 +67755,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -67673,7 +67763,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -67681,22 +67771,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "checked_at": "2026-12-25T22:57:17+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 17,
-      "checked_at": "2026-12-25T17:48:05+00:00"
+      "found": 15,
+      "checked_at": "2026-12-25T22:57:17+00:00"
     }
   ]
 }
