@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T22:57:05+00:00",
+  "updated_at": "2026-12-25T03:09:17+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-services-are-experiencing-issues-after-a-payment-processor-was-hacked",
+      "title": "Formula 1, Comcast, Dish, Spectrum, and other services are experiencing issues after a payment processor was hacked.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T03:09:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059442/help-your-parents-over-the-holidays-by-fixing-their-tv-settings",
+      "title": "Help your parents over the holidays by fixing their TV settings.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T03:09:17+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062731/new-york-city-might-crack-down-on-ai-slop-apartment-listings",
       "title": "New York City might crack down on AI slop apartment listings.",
@@ -66988,23 +67008,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 44,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "found": 43,
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 84,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "found": 85,
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "futurism",
@@ -67012,7 +67032,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "bbc",
@@ -67020,14 +67040,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "addmeto",
@@ -67035,7 +67055,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "xor_journal",
@@ -67043,7 +67063,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "alfa_trends",
@@ -67051,7 +67071,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "antiinfosec",
@@ -67059,7 +67079,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "antidigital",
@@ -67067,7 +67087,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "anti_agi",
@@ -67075,7 +67095,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -67083,7 +67103,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -67091,14 +67111,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     },
     {
       "id": "rozetked",
@@ -67106,7 +67126,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 18,
-      "checked_at": "2026-12-24T22:57:05+00:00"
+      "checked_at": "2026-12-25T03:09:17+00:00"
     }
   ]
 }
