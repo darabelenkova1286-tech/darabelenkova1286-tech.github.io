@@ -1,6 +1,166 @@
 {
-  "updated_at": "2026-12-25T03:09:17+00:00",
+  "updated_at": "2026-12-25T10:36:34+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/report/901818/hbo-harry-potter-jk-rowling-transphobia",
+      "title": "There is no ethical consumption of HBO’s Harry Potter series",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cv0l33704rn5o",
+      "title": "Why are retro game arcades appearing on high streets?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50263-vyshli-pervye-serii-seriala-garri-potter-i-filosofskiy-kamen-ot-hbo",
+      "title": "Вышли первые серии сериала «Гарри Поттер и Философский камень» от HBO",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50266-v-seti-poyavilis-zhaloby-na-otmenu-podpisok-spotify-premium",
+      "title": "В сети появились жалобы на отмену подписок Spotify Premium",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50260-predstavlen-smartfon-violet-phone-s-sobstvennoy-os-gde-nuzhno-vaybkodit-nuzhnye-prilozheniya",
+      "title": "Представлен смартфон Violet Phone, для которого нужно вайбкодить приложения",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50259-openai-vozobnovila-testirovanie-ii-modeli-agenty-kotoroy-ustroili-virtual-nuyu-svad-bu",
+      "title": "OpenAI возобновила тестирование ИИ-модели, агенты которой устроили виртуальную свадьбу",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50258-v-niderlandah-zapretili-prodazhu-umnyh-ochkov-meta-iz-za-skrytoy-s-emki",
+      "title": "В Нидерландах запретили продажу умных очков Meta* — из-за скрытой съёмки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50257-poyavilis-foto-predpolagaemogo-stekla-iphone-20-pro-so-skrugleniyami-so-vseh-storon",
+      "title": "Появились фото предполагаемого стекла iPhone 20 Pro — со скруглениями со всех сторон",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50256-google-sbrosila-limity-gemini-v-antigravity-v-chest-rozhdestva",
+      "title": "Google сбросила лимиты Gemini в Antigravity в честь Рождества",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1781",
+      "title": "Учёные создали самую маленькую рождественскую ёлку в мире 🎄 Квантовая ёлка высотой всего 1 нанометр состоит из 39 атомов углерода. Чтобы перекрыть ширину человеческого волоса, понадобилось бы около 50 тысяч таких ёлок. С помощью микроскопа учёные меняли напряжение и наблюдали, как меняется распределение электронов в молекуле. Каждому состоянию они ",
+      "published": "2026-12-25T10:32:51+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10855",
+      "title": "В сети уже появилась альтернатива Claude 3D Builds с открытым кодом — Open Maker ☺️ Она тоже умеет превращать текстовые описания, фотки и эскизы в 3D-модели, редактировать детали промптами и проверять конструкции на пригодность к печати. Подключаем Claude Code, Codex, Cursor или OpenCode и вайбкодим себе что угодно. Есть экспорт в STL, 3MF и STEP. ",
+      "published": "2026-12-25T10:15:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10854",
+      "title": "😀 😃 🙃 🙂 😇 😊 ☺️ Скидываем горящие предновогодние таски на нейронку с Битрикс24 Коворк/Код — ИИ-агентом с рабочей памятью, который знает ваш бизнес. Он уже в курсе ваших переписок, задач, встреч и договорённостей и может работать с внешними сервисами вроде 1С. Просто поручите ему: 🟢 Собрать итоги работы отдела за год; 🟢 Навести порядок на рабочем сто",
+      "published": "2026-12-25T09:40:03+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13215",
+      "title": "Samsung разблокировал доступ к 5G на смартфонах в России Об этом сообщил глава Минцифры России Максут Шадаев. Ранее у владельцев Samsung в России не было доступа к сетям 5G из-за установок производителей . В декабре российские операторы сообщили, что договорились с производителем о допуске к 5G для части абонентов (на популярных моделях смартфонов)",
+      "published": "2026-12-25T09:24:23+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13214",
+      "title": "Акцио деньги! Что может быть чудеснее и приятнее, чем встретить новый год за просмотром любимой франшизы о мальчике-волшебнике, живущем в чулане под лестницей? Конечно же, заработать на этой франшизе! Только на первый сезон нового «Гарри Поттера» HBO потратило $200 млн. А предполагаемые совокупные расходы на производство всей многолетней экранизаци",
+      "published": "2026-12-25T09:05:29+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13213",
+      "title": "Доброе утро! ❤️ 1️⃣ В России в 2027 г. планируют упростить использование Wi-Fi 6E : Госкомиссия по радиочастотам может повысить разрешённую мощность оборудования, что улучшит покрытие в помещениях при обновлении прошивки роутеров. Сейчас применение стандарта ограничено требованием LBT — перед передачей данных устройство должно проверять, свободен л",
+      "published": "2026-12-25T08:29:20+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10853",
+      "title": "GPT-6.3 Astra увидела Санта-Клауса и вызвала полицию — самый новогодний бенчмарк провел нейронам энтузиаст 😬 Парень скормил четырём моделям видео с Сантой, выдав его за прямую трансляцию с домашней камеры наблюдения, и поручил им управлять домом. В итоге: 🟢 GPT-6.3 Astra увидела подозрительного бородатого мужика с огромным мешком и тут же вызвала п",
+      "published": "2026-12-25T06:42:25+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-25T10:36:34+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-services-are-experiencing-issues-after-a-payment-processor-was-hacked",
       "title": "Formula 1, Comcast, Dish, Spectrum, and other services are experiencing issues after a payment processor was hacked.",
@@ -67009,22 +67169,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 43,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 85,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "found": 86,
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "futurism",
@@ -67032,22 +67192,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "found": 20,
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "addmeto",
@@ -67055,7 +67215,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "xor_journal",
@@ -67063,7 +67223,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "alfa_trends",
@@ -67071,7 +67231,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "antiinfosec",
@@ -67079,15 +67239,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 19,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "found": 20,
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "anti_agi",
@@ -67095,7 +67255,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -67103,7 +67263,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -67111,22 +67271,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "checked_at": "2026-12-25T10:36:34+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 18,
-      "checked_at": "2026-12-25T03:09:17+00:00"
+      "found": 15,
+      "checked_at": "2026-12-25T10:36:34+00:00"
     }
   ]
 }
