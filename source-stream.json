@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-26T03:03:00+00:00",
+  "updated_at": "2026-12-26T10:02:24+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw777x781363o",
+      "title": "Council pulled web pages after cyber agency alert",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c62kl40g501go",
+      "title": "'You can't replace childcare with AI' - nannies on their tech-resistant jobs",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm36g9gg9e5zo",
+      "title": "How Yorkshire changed television forever",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
+      "title": "Are influencers changing the way we see car boot sales?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c5dj113zmxz3o",
+      "title": "The South West locations on screen this Christmas",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/reviews/50262-obzor-kinoteatra-sber-serii-9000-na-chto-sposoben-pervyy-rossiyskiy-televizor-s-rgb-miniled",
+      "title": "Обзор телевизора «Сбер» серии 9000: на что способен первый российский ТВ с RGB miniLED",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50267-apple-zapatentovala-innovacionnyy-mehanizm-peremennoy-diafragmy",
+      "title": "Apple запатентовала инновационный механизм переменной диафрагмы",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50281-v-app-store-vyshlo-obnovlennoe-prilozhenie-vk-video",
+      "title": "В App Store вышло обновлённое приложение «VK Видео»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50280-mincifry-predlozhilo-predustanavlivat-otechestvennyh-ii-pomoschnikov-na-smartfony",
+      "title": "Минцифры предложило предустанавливать отечественных ИИ-помощников на смартфоны",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50279-openai-obnulila-limity-codex-v-chest-prazdnikov",
+      "title": "OpenAI обнулила лимиты Codex в честь праздников",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1784",
+      "title": "Лазерная резка в открытом космосе, съедобная батарейка и наноёлка к Новому году — в регулярной подборке новостей 🧘 Напоминаем о самых интересных технологичных событиях за неделю. 🔴 Китай впервые испытал лазерную резку в открытом космосе . Тайконавты проверили технологию во время работ за пределами станции. 🔴 Альфа-Банк создал фундаментальную ИИ-мод",
+      "published": "2026-12-26T09:38:01+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/antidigital/13226",
+      "title": "VK Видео снова на iPhone Но конечно же партизанским способом, так что качайте сейчас, а то будет поздно! Новое приложение для IOS с обновлённым дизайном доступно в App Store под названием WatchFlow. Директор по продукту ВКонтакте и VK Видео Евгений Васильев так комментирует изменение дизайна: «Мы пересмотрели элементы оформления: типографику, цвето",
+      "published": "2026-12-26T07:31:25+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10863",
+      "title": "Есть повод повайбкодить на каникулах: Y Combinator и OpenAI раздают $8500 кредитами за игры и 3D-миры на Astra 😨 До 5 января собираем проект и отправляем на конкурс, где трем победителям дадут $5000, $2500 и $1000 на API OpenAI. Кстати, за открытые промпты и код обещают доп баллы при оценке. Даже если не хотите участвовать — рекомендую поизучать га",
+      "published": "2026-12-26T06:23:22+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1059361/its-not-your-tv-the-odyssey-4k-blu-ray-you-got-as-a-gift-is-supposed-to-look-like-that",
       "title": "It’s not your TV, the Odyssey 4K Blu-ray you got as a gift is supposed to look like that.",
@@ -67729,7 +67859,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 44,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "theverge",
@@ -67737,14 +67867,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 91,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "futurism",
@@ -67752,22 +67882,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 20,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "found": 22,
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "addmeto",
@@ -67775,7 +67905,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "xor_journal",
@@ -67783,7 +67913,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "alfa_trends",
@@ -67791,7 +67921,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "antiinfosec",
@@ -67799,7 +67929,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "antidigital",
@@ -67807,7 +67937,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "anti_agi",
@@ -67815,7 +67945,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -67823,7 +67953,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -67831,22 +67961,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "checked_at": "2026-12-26T10:02:24+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-26T03:03:00+00:00"
+      "found": 12,
+      "checked_at": "2026-12-26T10:02:24+00:00"
     }
   ]
 }
