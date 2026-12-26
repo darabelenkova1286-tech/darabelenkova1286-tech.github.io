@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-26T16:26:54+00:00",
+  "updated_at": "2026-12-26T20:55:15+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1060908/christmas-is-over-time-to-read-about-the-antichrist",
+      "title": "Christmas is over, time to read about the Antichrist.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1061666/enjoying-gta-vi-or-still-holding-out-for-the-pc-version",
+      "title": "Enjoying GTA VI, or still holding out for the PC version?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants",
+      "title": "McKinsey Cracks Down on AI Use by Its Consultants",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50286-entuziast-s-pomosch-yu-claude-opus-5-6-sozdal-interaktivnyy-sankt-peterburg-v-masshtabe-1-1",
+      "title": "Энтузиаст с помощью Claude Opus 5.6 создал интерактивный Санкт-Петербург в масштабе 1:1",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T20:55:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "published": "2026-12-26T18:25:12+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10864",
+      "title": "Студенты вышли на новый уровень обмана преподов — появился сервис, который имитирует многочасовую работу над текстом в Google Docs 😏 Закидываем в Dripwriter готовый текст и выбираем, сколько времени якобы потратили на его написание. Сервис постепенно переносит текст в документ, создавая правдоподобную историю изменений, даже удаляя и исправляя что-",
+      "published": "2026-12-26T17:02:32+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -129,6 +189,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/congress-law-prohibit-ai-health-insurance-denials",
+      "title": "Congress Considering Law to Illegalize AI Making Health Insurance Denials",
+      "published": "2026-12-26T11:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
       "attribution": ""
     },
     {
@@ -1632,16 +1702,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "published": "2026-12-24T16:38:02+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13210",
       "title": "Сколько может потерять российская экономика из-за сбора за обучение ИИ на контенте Продолжается обсуждение обязательных выплат правообладателям за использование их произведений при обучении нейросетей. Изучили свежий отчёт Ассоциации больших данных (АБД ) о возможных экономических последствиях такого сбора. ℹ️ С весны представители креативных индус",
       "published": "2026-12-24T15:40:40+00:00",
@@ -2069,6 +2129,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-24T03:16:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "published": "2026-12-24",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
       "attribution": ""
     },
     {
@@ -68048,23 +68118,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 44,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "found": 45,
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 88,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "found": 91,
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "futurism",
@@ -68072,7 +68142,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 60,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "bbc",
@@ -68080,14 +68150,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "addmeto",
@@ -68095,7 +68165,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "xor_journal",
@@ -68103,7 +68173,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "alfa_trends",
@@ -68111,7 +68181,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "antiinfosec",
@@ -68119,7 +68189,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "antidigital",
@@ -68127,7 +68197,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "anti_agi",
@@ -68135,7 +68205,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -68143,7 +68213,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -68151,22 +68221,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "checked_at": "2026-12-26T20:55:15+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 14,
-      "checked_at": "2026-12-26T16:26:54+00:00"
+      "found": 11,
+      "checked_at": "2026-12-26T20:55:15+00:00"
     }
   ]
 }
