@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-25T22:57:17+00:00",
+  "updated_at": "2026-12-26T03:03:00+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1059361/its-not-your-tv-the-odyssey-4k-blu-ray-you-got-as-a-gift-is-supposed-to-look-like-that",
+      "title": "It’s not your TV, the Odyssey 4K Blu-ray you got as a gift is supposed to look like that.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1062751/hot-dog-keyboard",
+      "title": "Hot dog keyboard.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "title": "A look back at the European unicorns of 2026",
+      "published": "2026-12-25T23:45:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "published": "2026-12-25T23:25:29+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/gadgets/1060910/your-fitness-tracker-could-help-you-do-less",
       "title": "Your fitness tracker could help you do less.",
@@ -67668,23 +67728,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 43,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "found": 44,
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 90,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "found": 91,
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "futurism",
@@ -67692,7 +67752,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "bbc",
@@ -67700,14 +67760,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "addmeto",
@@ -67715,7 +67775,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "xor_journal",
@@ -67723,7 +67783,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "alfa_trends",
@@ -67731,7 +67791,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "antiinfosec",
@@ -67739,7 +67799,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "antidigital",
@@ -67747,7 +67807,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "anti_agi",
@@ -67755,7 +67815,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -67763,7 +67823,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -67771,14 +67831,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     },
     {
       "id": "rozetked",
@@ -67786,7 +67846,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 15,
-      "checked_at": "2026-12-25T22:57:17+00:00"
+      "checked_at": "2026-12-26T03:03:00+00:00"
     }
   ]
 }
