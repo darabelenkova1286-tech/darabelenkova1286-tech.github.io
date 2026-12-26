@@ -1,6 +1,156 @@
 {
-  "updated_at": "2026-12-26T10:02:24+00:00",
+  "updated_at": "2026-12-26T16:26:54+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1059547/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock",
+      "title": "This West Virginia city is close to forcing a vote to block Flock.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1062081/heres-what-you-should-do-with-your-old-windows-laptop-if-you-just-got-a-new-one-for-the-holidays",
+      "title": "Here’s what you should do with your old Windows laptop if you just got a new one for the holidays.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/799098/microsoft-windows-10-end-of-life-notepad",
+      "title": "stuck on Windows 10",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/905946/windows-11-forced-obsolescence-linux-thinkpad",
+      "title": "Linux helped me revive a 10-year-old ThinkPad",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1059584/holiday-return-policy-amazon-best-buy",
+      "title": "Here’s how long you have to return those unwanted gifts.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/49916-top-10-videoigr-2026-goda",
+      "title": "Топ-10 видеоигр 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50285-tcl-i-polaris-otkryli-pervyy-sovmestnyy-magazin-v-moskovskom-regione",
+      "title": "TCL и Polaris открыли первый совместный магазин в московском регионе",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50284-v-spotify-rabotayut-nad-funkciey-sortirovki-neispol-zuemyh-pleylistov",
+      "title": "В Spotify работают над функцией сортировки неиспользуемых плейлистов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50283-ii-aksessuar-rabbit-r1-poluchil-krupnoe-obnovlenie-prizvannoe-vozrodit-ustroystvo",
+      "title": "ИИ-аксессуар Rabbit R1 получил крупное обновление, призванное «возродить» устройство",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "published": "2026-12-26T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "published": "2026-12-26T15:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/389",
+      "title": "Пока поезд мчит в Великий Устюг, ровер времени зря не теряет. Он уже успел заглянуть в вагон-ресторан и угостить попутчиков мандаринами и конфетами. Новогоднее настроение повысилось у всех! Путешествие продолжается 🎄 Чем роверу заняться в дороге? 🎄 — Попить чай с проводницей ☺️ — Сделать фото с пассажирами на память ☃️ — Полюбоваться зимними пейзаж",
+      "published": "2026-12-26T11:00:46+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/advanced-transport/private-jets-wealthy-famous-tech-executives-deadly",
+      "title": "It Turns Out That the Private Jets Beloved by the Wealthy and Famous Are Extremely Deadly",
+      "published": "2026-12-26T10:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cw777x781363o",
       "title": "Council pulled web pages after cyber agency alert",
@@ -102,6 +252,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/amazon-dropped-artificial-trash-business-partners-openai",
+      "title": "It Turns Out That Amazon Dropped “Artificial” Because It Didn’t Want to Trash Its Business Partners at OpenAI",
+      "published": "2026-12-26T09:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/alfa_trends/1784",
       "title": "Лазерная резка в открытом космосе, съедобная батарейка и наноёлка к Новому году — в регулярной подборке новостей 🧘 Напоминаем о самых интересных технологичных событиях за неделю. 🔴 Китай впервые испытал лазерную резку в открытом космосе . Тайконавты проверили технологию во время работ за пределами станции. 🔴 Альфа-Банк создал фундаментальную ИИ-мод",
       "published": "2026-12-26T09:38:01+00:00",
@@ -112,6 +272,26 @@
       "attribution": "Новости из ТГ Альфы"
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents",
+      "title": "Cursed New App Creates Fake Edit History for AI-Generated Documents by Typing Them in Over Several Days, Complete With Edits and Backspaces",
+      "published": "2026-12-26T08:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/lab-monkeys-ai-generated-biological-drug-research",
+      "title": "Price of Live Monkeys Spikes as AI Generates Biological Hypotheses",
+      "published": "2026-12-26T07:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/antidigital/13226",
       "title": "VK Видео снова на iPhone Но конечно же партизанским способом, так что качайте сейчас, а то будет поздно! Новое приложение для IOS с обновлённым дизайном доступно в App Store под названием WatchFlow. Директор по продукту ВКонтакте и VK Видео Евгений Васильев так комментирует изменение дизайна: «Мы пересмотрели элементы оформления: типографику, цвето",
       "published": "2026-12-26T07:31:25+00:00",
@@ -119,6 +299,16 @@
       "source_name": "antidigital",
       "tier": "russia",
       "first_seen": "2026-12-26T10:02:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings",
+      "title": "Harvard Researcher Says Anthropic’s AI-Generated Biological Hypotheses Contain “Obvious Biological and Chemical Constraints That Claude Has Overlooked”",
+      "published": "2026-12-26T06:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T16:26:54+00:00",
       "attribution": ""
     },
     {
@@ -1452,42 +1642,12 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
-      "title": "Why tech made us feel insane this year",
-      "published": "2026-12-24T16:01:28+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13210",
       "title": "Сколько может потерять российская экономика из-за сбора за обучение ИИ на контенте Продолжается обсуждение обязательных выплат правообладателям за использование их произведений при обучении нейросетей. Изучили свежий отчёт Ассоциации больших данных (АБД ) о возможных экономических последствиях такого сбора. ℹ️ С весны представители креативных индус",
       "published": "2026-12-24T15:40:40+00:00",
       "source_id": "antidigital",
       "source_name": "antidigital",
       "tier": "russia",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "published": "2026-12-24T15:40:17+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "published": "2026-12-24T15:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-24T17:45:51+00:00",
       "attribution": ""
     },
@@ -1559,16 +1719,6 @@
       "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-24T22:57:05+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "published": "2026-12-24T13:45:26+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-24T17:45:51+00:00",
       "attribution": ""
     },
     {
@@ -1919,6 +2069,46 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-24T03:16:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "title": "Why tech made us feel insane this year",
+      "published": "2026-12-24",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "published": "2026-12-24",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "published": "2026-12-24",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "published": "2026-12-24",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T17:45:51+00:00",
       "attribution": ""
     },
     {
@@ -67859,30 +68049,30 @@
       "status": "partial",
       "scope": "listing",
       "found": 44,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 91,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "found": 88,
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 59,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "found": 60,
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "bbc",
@@ -67890,14 +68080,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "addmeto",
@@ -67905,7 +68095,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "xor_journal",
@@ -67913,7 +68103,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "alfa_trends",
@@ -67921,7 +68111,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "antiinfosec",
@@ -67929,7 +68119,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "antidigital",
@@ -67937,7 +68127,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "anti_agi",
@@ -67945,7 +68135,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -67953,7 +68143,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -67961,22 +68151,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "checked_at": "2026-12-26T16:26:54+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-26T10:02:24+00:00"
+      "found": 14,
+      "checked_at": "2026-12-26T16:26:54+00:00"
     }
   ]
 }
