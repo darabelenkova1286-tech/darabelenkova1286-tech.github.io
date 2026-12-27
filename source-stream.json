@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-27T00:50:57+00:00",
+  "updated_at": "2026-12-27T07:16:48+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo",
+      "title": "Can putting away digital screens make for a happier life?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-27T07:16:48+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10867",
+      "title": "Альтман хоронит привычный геймдев: OpenAI показала возможности закрытой GPT-Ada, которую пока дают только избранным 😳 Нейронка генерирует практически всё: от 3D-персонажей, текстур и анимаций до целых игровых миров с реалистичной физикой. На первом видео… Исследователи из NVIDIA прокачали GPT-6.3 Astra до уровня GPT-Ada с помощью обвязки 😳 Модель п",
+      "published": "2026-12-27T07:15:24+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-27T07:16:48+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/policy/1060364/ice-dhs-mass-deportations-minneapolis",
       "title": "The deportation machine grinds on.",
@@ -68169,7 +68189,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 44,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "theverge",
@@ -68177,14 +68197,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 91,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "futurism",
@@ -68192,7 +68212,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 60,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "bbc",
@@ -68200,14 +68220,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "addmeto",
@@ -68215,7 +68235,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "xor_journal",
@@ -68223,7 +68243,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "alfa_trends",
@@ -68231,7 +68251,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "antiinfosec",
@@ -68239,7 +68259,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "antidigital",
@@ -68247,7 +68267,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "anti_agi",
@@ -68255,7 +68275,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -68263,7 +68283,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -68271,14 +68291,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     },
     {
       "id": "rozetked",
@@ -68286,7 +68306,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 11,
-      "checked_at": "2026-12-27T00:50:57+00:00"
+      "checked_at": "2026-12-27T07:16:48+00:00"
     }
   ]
 }
