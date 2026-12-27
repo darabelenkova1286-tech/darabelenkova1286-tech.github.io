@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-27T19:49:20+00:00",
+  "updated_at": "2026-12-27T23:56:44+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/games/1061684/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try",
+      "title": "A cool (and free) PC game streaming app on Apple TV and Roku to try.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058640/2026-the-year-of-tech-price-hikes",
+      "title": "2026: the year of tech price hikes.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/922572/apple-mac-mini-256-model",
+      "title": "$599 Mac Mini",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "published": "2026-12-27T22:15:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "published": "2026-12-27T22:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10868",
+      "title": "Ого, Telegram выложил свою крошечную нейронку для расшифровки речи — она весит около 30МБ и работает прямо в браузере 😳 TinyASR превращает речь в текст на 75 языках, включая русский. Можно говорить в микрофон или закинуть аудио и видео: нейронка сама расставит знаки препинания и заглавные буквы. Всё при этом бесплатно и обрабатывается локально. При",
+      "published": "2026-12-27T21:02:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+      "title": "Elizabeth Holmes has a new legal team",
+      "published": "2026-12-27T20:46:37+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/science/1061317/promise-me-you-wont-do-roids-in-2027",
       "title": "Promise me you won’t do ‘roids in 2027.",
@@ -68,6 +138,16 @@
       "source_id": "rozetked",
       "source_name": "Rozetked",
       "tier": "backup",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "published": "2026-12-27T19:32:22+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
       "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
@@ -339,16 +419,6 @@
       "source_name": "The Verge",
       "tier": "main",
       "first_seen": "2026-12-27T00:50:57+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "published": "2026-12-27",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
     {
@@ -815,16 +885,6 @@
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
       "title": "A look back at the European unicorns of 2026",
       "published": "2026-12-25T23:45:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-26T03:03:00+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "published": "2026-12-25T23:25:29+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -1509,6 +1569,16 @@
       "source_name": "The Verge",
       "tier": "main",
       "first_seen": "2026-12-25T03:09:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "published": "2026-12-25",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
       "attribution": ""
     },
     {
@@ -68499,22 +68569,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 41,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 91,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "found": 93,
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "futurism",
@@ -68522,7 +68592,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "bbc",
@@ -68530,14 +68600,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "addmeto",
@@ -68545,15 +68615,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "found": 17,
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "alfa_trends",
@@ -68561,7 +68631,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "antiinfosec",
@@ -68569,7 +68639,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "antidigital",
@@ -68577,7 +68647,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "anti_agi",
@@ -68585,7 +68655,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -68593,7 +68663,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -68601,14 +68671,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     },
     {
       "id": "rozetked",
@@ -68616,7 +68686,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-27T19:49:20+00:00"
+      "checked_at": "2026-12-27T23:56:44+00:00"
     }
   ]
 }
