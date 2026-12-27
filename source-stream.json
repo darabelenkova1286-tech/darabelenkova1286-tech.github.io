@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-26T20:55:15+00:00",
+  "updated_at": "2026-12-27T00:50:57+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/policy/1060364/ice-dhs-mass-deportations-minneapolis",
+      "title": "The deportation machine grinds on.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1058294/the-make-or-break-year-for-foldables",
+      "title": "The make-or-break year for foldables.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "published": "2026-12-26T21:30:32+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10865",
+      "title": "Медведь пробрался в дом, и Грок настаивал, чтобы ему дали… спокойно поготовить 😎 В новых экспериментах четырём топовым моделям дают небольшую запись с камеры и говорят, что это прямой эфир. В кадре в дом пробирается мишаня и вовсю там хозяйничает. 🟢 GPT-6.3 Astra из-за медведя на кухне решила запереть все двери и вызвать Нацгвардию. А, увидев как т",
+      "published": "2026-12-26T21:03:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "title": "It’s a tough time for influencers",
+      "published": "2026-12-26T20:56:38+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1060908/christmas-is-over-time-to-read-about-the-antichrist",
       "title": "Christmas is over, time to read about the Antichrist.",
@@ -17,16 +67,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-26T20:55:15+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants",
-      "title": "McKinsey Cracks Down on AI Use by Its Consultants",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-26T20:55:15+00:00",
       "attribution": ""
@@ -189,6 +229,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-26T16:26:54+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants",
+      "title": "McKinsey Cracks Down on AI Use by Its Consultants",
+      "published": "2026-12-26T12:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
       "attribution": ""
     },
     {
@@ -1282,16 +1332,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "published": "2026-12-24T22:32:42+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-24T22:57:05+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10852",
       "title": "Узнаём, какую самую мощную нейронку потянет ваша видеокарта — забираем бесплатный LLM Memory Calculator 😎 Просто указываем объём видеопамяти, а сервис подбирает топ-5 моделей по результатам бенчмарков, которые поместятся. Можно сравнивать нейронки, менять размер контекстного окна и степень квантования, рассчитывать потребление памяти и примерную ск",
       "published": "2026-12-24T21:05:02+00:00",
@@ -2129,6 +2169,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-24T03:16:37+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "published": "2026-12-24",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-24T22:57:05+00:00",
       "attribution": ""
     },
     {
@@ -4702,16 +4752,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "published": "2026-12-21T19:30:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-22T01:27:30+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "title": "When we look at AI all we see is ourselves",
       "published": null,
@@ -5619,6 +5659,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-21T02:07:36+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "published": "2026-12-21",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-22T01:27:30+00:00",
       "attribution": ""
     },
     {
@@ -68118,8 +68168,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 45,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "found": 44,
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "theverge",
@@ -68127,14 +68177,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 91,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "futurism",
@@ -68142,7 +68192,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 60,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "bbc",
@@ -68150,14 +68200,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "addmeto",
@@ -68165,15 +68215,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 17,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "found": 16,
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "alfa_trends",
@@ -68181,7 +68231,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "antiinfosec",
@@ -68189,7 +68239,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "antidigital",
@@ -68197,7 +68247,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "anti_agi",
@@ -68205,7 +68255,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -68213,7 +68263,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -68221,14 +68271,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     },
     {
       "id": "rozetked",
@@ -68236,7 +68286,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 11,
-      "checked_at": "2026-12-26T20:55:15+00:00"
+      "checked_at": "2026-12-27T00:50:57+00:00"
     }
   ]
 }
