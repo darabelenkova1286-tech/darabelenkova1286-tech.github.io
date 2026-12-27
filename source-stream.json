@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-27T14:40:51+00:00",
+  "updated_at": "2026-12-27T19:49:20+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/science/1061317/promise-me-you-wont-do-roids-in-2027",
+      "title": "Promise me you won’t do ‘roids in 2027.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/column/897715/optimizer-protein-proteinmaxxing-proteinwashing-wellness",
+      "title": "proteinmaxxing",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/features/937620/enhanced-games-performance-enhancing-drugs-science-health-sports",
+      "title": "Roids were all the rage at the Enhanced Games",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059456/if-youre-worried-your-tv-is-spying-on-you-get-it-off-your-network",
+      "title": "If you’re worried your TV is spying on you, get it off your network.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/997682/every-tv-company-is-spying",
+      "title": "There are ways to protect yourself from your spying TV",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1059593/data-centers-defined-2026-but-they-defined-one-county-for-much-longer",
+      "title": "Data centers defined 2026, but they defined one county for much longer.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50292-samye-vazhnye-sobytiya-2026-goda-v-mire-tehnologiy",
+      "title": "Самые важные события 2026 года в мире технологий",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "published": "2026-12-27T17:18:49+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "published": "2026-12-27T17:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "published": "2026-12-27T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "published": "2026-12-27T15:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1061679/a-deep-dive-into-the-big-changes-to-my-favorite-recipe-app",
       "title": "A deep dive into the big changes to my favorite recipe app.",
@@ -112,6 +222,26 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/science-energy/pull-carbon-air-useful-plastic",
+      "title": "Scientists Found a Way to Pull Carbon Out of the Air and Make It Into Recyclable Plastic",
+      "published": "2026-12-27T12:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/physicist-says-the-universe-may-have-created-natural-time-machines",
+      "title": "Physicist Says the Universe May Have Created Natural Time Machines",
+      "published": "2026-12-27T11:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/autonomy_yandex/390",
       "title": "Вы когда-нибудь видели сауну в поезде? Под Новый год чего только не бывает! 👀 В пути наш ровер не забыл и о своих главных навыках. Он помог проводнику доставить продукты и фирменные сувениры пассажирам в разные купе. За такими делами время пролетело незаметно. Вот мы и прибыли на станцию Великий Устюг ❄️ Куда отправиться роверу? ☃️ — Погулять по го",
       "published": "2026-12-27T11:00:01+00:00",
@@ -119,6 +249,26 @@
       "source_name": "Яндекс Автономность · Telegram",
       "tier": "russia",
       "first_seen": "2026-12-27T14:40:51+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/astronomer-dark-matter-scientific-establishment-mond",
+      "title": "Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter",
+      "published": "2026-12-27T10:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/space/nasa-moon-base-military-protection",
+      "title": "NASA Says Its Moon Base Will Need Military Protection",
+      "published": "2026-12-27T09:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
     {
@@ -189,6 +339,16 @@
       "source_name": "The Verge",
       "tier": "main",
       "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
     {
@@ -68338,31 +68498,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 44,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "found": 41,
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 87,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "found": 91,
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 60,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "found": 59,
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "bbc",
@@ -68370,14 +68530,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "addmeto",
@@ -68385,7 +68545,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "xor_journal",
@@ -68393,7 +68553,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "alfa_trends",
@@ -68401,7 +68561,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "antiinfosec",
@@ -68409,7 +68569,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "antidigital",
@@ -68417,7 +68577,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "anti_agi",
@@ -68425,7 +68585,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -68433,7 +68593,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -68441,14 +68601,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     },
     {
       "id": "rozetked",
@@ -68456,7 +68616,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2026-12-27T14:40:51+00:00"
+      "checked_at": "2026-12-27T19:49:20+00:00"
     }
   ]
 }
