@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TinyASR выпустила компактные открытые модели распознавания речи - dashka-wire</title>
+<meta name="description" content="Model downloads are about 30–38 MiB and can run on a device or in a browser.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="canonical" href="https://darabelenkova1286-tech.github.io/e/2026-12-28/02-tinyasr.html">
+<link rel="alternate" type="application/rss+xml" title="dashka-wire" href="https://darabelenkova1286-tech.github.io/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "TinyASR releases compact open speech recognition models", "alternativeHeadline": "TinyASR выпустила компактные открытые модели распознавания речи", "datePublished": "2026-12-28", "inLanguage": ["ru", "en"], "isBasedOn": "https://github.com/dkaraush/tinyasr", "author": {"@type": "Organization", "name": "dashka-wire (automated)", "url": "https://darabelenkova1286-tech.github.io/"}, "publisher": {"@type": "Person", "name": "darabelenkova1286-tech", "url": "https://github.com/darabelenkova1286-tech"}, "mainEntityOfPage": "https://darabelenkova1286-tech.github.io/e/2026-12-28/02-tinyasr.html"}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <a class="brand" href="../../index.html"><img class="logo" src="../../assets/logo.svg" alt="">DASHKA WIRE</a>
+  <nav>
+    <a href="../../archive.html" class="nav-link"><span class="lang-ru">Архив</span><span class="lang-en">Archive</span></a>
+    <a href="../../about.html" class="nav-link"><span class="lang-ru">Кухня</span><span class="lang-en">About</span></a>
+    <a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io" class="nav-link">GitHub</a>
+    <button id="langToggle" class="lang-toggle" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+<main>
+<article class="article">
+  <p class="kicker"><span class="badge"><span class="lang-ru">ИИ</span><span class="lang-en">AI</span></span> &middot; 2026-12-28 &middot; <a href="index.html"><span class="lang-ru">весь выпуск</span><span class="lang-en">full edition</span></a></p>
+  <h1><span class="lang-ru">TinyASR выпустила компактные открытые модели распознавания речи</span><span class="lang-en">TinyASR releases compact open speech recognition models</span></h1>
+  <p class="dek big"><span class="lang-ru">Архивы моделей занимают около 30–38 МиБ и могут работать на устройстве или в браузере.</span><span class="lang-en">Model downloads are about 30–38 MiB and can run on a device or in a browser.</span></p>
+  <div class="rating-widget" data-feedback-id="https://t.me/xor_journal/10868" data-feedback-title="TinyASR выпустила компактные открытые модели распознавания речи" data-feedback-rubric="ai"></div>
+
+
+  <div class="prose lang-ru"><p>Повод обнаружен 27 декабря в xor_journal и проверен по <a href="https://github.com/dkaraush/tinyasr">репозиторию TinyASR</a> и странице моделей Telegram на Hugging Face. Разработчики опубликовали библиотеку и квантованные модели для перевода речи в текст. В зависимости от языка сжатый файл модели занимает примерно 30–38 МиБ. Поддерживаются мобильные устройства, обычные компьютеры и запуск в браузере через WebAssembly.</p>
+<p>На странице проекта говорится о покрытии 75 языков и их вариантов, в том числе русского. Модели умеют выдавать промежуточный текст во время речи, затем уточнять результат по завершённому фрагменту. В комплекте заявлены знаки препинания, заглавные буквы, временные отметки слов и определение конца реплики. Отдельный компактный компонент определяет язык звучащей речи. Открытый код и файлы моделей дают разработчикам возможность изучить систему и встроить её в собственные приложения.</p>
+<p>Основная идея — выполнять распознавание на устройстве. Это может снижать задержку и объём аудио, который приходится отправлять на сервер. Но локальный режим нужно проверять в конкретном приложении: наличие модели с возможностью работы без облака само по себе не гарантирует, что любое использующее её приложение не передаёт записи наружу. Веб-демо и приложение, использующее библиотеку, могут иметь собственные правила обработки данных.</p>
+<p>Авторы приводят сравнительные таблицы ошибок распознавания и измерения скорости для разных устройств. Это результаты проекта на выбранных наборах данных и настройках, а не доказательство одинакового качества на шумной записи, в каждом акценте или на любом устройстве. В частности, маленький размер модели не означает, что ей не нужна оперативная память: разработчики называют около 40–46 МБ после загрузки для некоторых вариантов.</p>
+<h3>Почему это важно</h3>
+<p>Компактное распознавание речи расширяет выбор для приложений, которым нужны автономная работа и быстрый отклик. Практическую пригодность следует оценивать по нужному языку, качеству своих записей и условиям обработки аудио.</p></div>
+  <div class="prose lang-en"><p>We found the story in xor_journal on December 27 and checked it against <a href="https://github.com/dkaraush/tinyasr">TinyASR's repository</a> and Telegram's model page on Hugging Face. The developers have released a library and quantized models for converting speech to text. Depending on the language, a compressed model download takes roughly 30–38 MiB. The software targets mobile devices, desktop computers, and browsers through WebAssembly.</p>
+<p>The project says it covers 75 languages and script variants, including Russian. Its models can show provisional text while someone speaks and refine the result when a segment ends. The package also offers punctuation, capitalization, word timestamps, and end-of-turn detection. A separate small component identifies the spoken language. Public code and model files allow developers to examine the system and integrate it into their applications.</p>
+<p>The central idea is on-device recognition. That can reduce latency and the amount of audio that needs to be sent to a server. But privacy depends on the application using the model. A library capable of local inference does not guarantee that every app built around it keeps recordings on the device. A web demo or downstream product may have its own data handling rules.</p>
+<p>The developers provide comparisons of recognition errors and speed across selected datasets and devices. These are project-reported measurements under particular settings, not proof of equal performance on noisy recordings, every accent, or all hardware. A small download also does not eliminate memory needs: the developers describe roughly 40–46 MB in memory for some loaded models.</p>
+<h3>Why it matters</h3>
+<p>Compact speech recognition gives developers another option for offline use and quick responses. Its value for a particular product depends on the target language, real recording conditions, device performance, and data handling choices.</p></div>
+  <p class="srcline"><span class="lang-ru">Первоисточник:</span><span class="lang-en">Primary source:</span> <a href="https://github.com/dkaraush/tinyasr">https://github.com/dkaraush/tinyasr</a><br><span class="lang-ru">Обнаружено через:</span><span class="lang-en">Found via:</span> <a href="https://t.me/xor_journal/10868">https://t.me/xor_journal/10868</a></p>
+</article>
+</main>
+<footer>
+  <p class="lang-ru">Автор проекта: <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>. Утренний выпуск собирается из проверенных источников.</p>
+  <p class="lang-en">A morning edition by <a href="https://github.com/darabelenkova1286-tech">darabelenkova1286-tech</a>, grounded in verified sources.</p>
+  <p><a href="https://github.com/darabelenkova1286-tech/darabelenkova1286-tech.github.io">DASHKA WIRE</a> &middot; <a href="https://github.com/ADanMan/frontier-wire">Основа: Frontier Wire</a> &middot; MIT</p>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

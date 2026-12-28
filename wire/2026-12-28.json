@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "pectin-macos-raspberry-pi-2026-12-15",
+      "published": "2026-12-15",
+      "rubric": "hardware",
+      "title_ru": "Pectin запускает macOS на Raspberry Pi 5 без виртуальной машины",
+      "title_en": "Pectin runs macOS on a Raspberry Pi 5 without a virtual machine",
+      "summary_ru": "Повод обнаружен в «Альфа Тренды» 28 декабря и сверен с репозиторием Pectin. Проект существовал как минимум 15 декабря, поэтому это поздняя находка, а не премьера сегодняшнего дня. Разработчики описывают работу macOS 27.2.1 на Pi 5 и некоторых других платах; графика Metal и Safari поддерживаются частично. Для подготовки носителя нужен Mac с Apple Silicon.",
+      "summary_en": "Spotted via Alfa Trends on December 28 and checked against Pectin's repository. The project existed by at least December 15, making this a late discovery rather than a launch today. Its developers document macOS 27.2.1 on the Pi 5 and select other boards; Metal graphics and Safari support are partial. Preparing the boot drive requires an Apple silicon Mac.",
+      "source": "https://t.me/alfa_trends/1786",
+      "primary_source": "https://github.com/Cosmo/pectin",
+      "primary_verified": true,
+      "via": "Новости из ТГ Альфы"
+    }
+  ]
+}

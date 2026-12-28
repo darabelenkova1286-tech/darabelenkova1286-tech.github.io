@@ -2,6 +2,89 @@
 
 
 
+===== EDITION 19 — 2026-12-28 =====
+
+## От редакции
+
+В выпуске две проверенные истории об ИИ: Google DeepMind вводит ограничения на использование Gemini для подрыва распространённой криптографии, а разработчики TinyASR открыли компактные модели распознавания речи для локальной работы. В обоих случаях приводим исходные публикации и границы заявленных возможностей.
+
+## Editorial
+
+This edition covers two verified AI developments: Google DeepMind is introducing safeguards against using Gemini to weaken widely used cryptography, and TinyASR's developers have released compact speech recognition models for local use. Both stories link to original sources and explain the limits of the claims.
+
+
+----- 01-gemini-cryptography (security) — primary: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ -----
+
+## Русская версия
+
+Повод обнаружен в TechCrunch и сверён с [сообщением Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) от 27 декабря. Компания начала вводить специальные ограничения для своих новых моделей Gemini Carbon и Neon. Их цель — затруднить применение моделей для подрыва широко используемых криптографических схем. Это объявление о настройке продукта и правил использования, а не свидетельство, что какая-то конкретная схема уже взломана Gemini.
+
+DeepMind собирается дополнить политику запрещённого использования: в ней будет яснее сказано, что нельзя применять модели для снижения безопасности распространённой криптографии. Одновременно компания разворачивает технические фильтры для запросов о взломе таких схем, ослаблении математических предположений, на которых они основаны, и некоторых результатах теории сложности, влияющих на криптографию. Насколько эффективно фильтры будут отличать опасный запрос от научного, пока не показано в независимой оценке.
+
+Разработчик подчёркивает, что специалисты по защите должны сохранить возможность переводить системы на постквантовые алгоритмы, проверять код и применять криптографические библиотеки. Учебные вопросы и работа над математическими доказательствами, по словам компании, тоже остаются допустимыми. Это существенно, потому что одни и те же знания могут понадобиться и для поиска слабостей, и для их устранения. DeepMind признаёт риск излишних отказов и обещает дорабатывать систему.
+
+Контекст решения — обсуждение перехода на постквантовую криптографию и потенциальной роли ИИ в криптоанализе. Однако публикация не раскрывает технических деталей новых фильтров, конкретных результатов их испытаний или перечня алгоритмов, на которые они распространяются. Пользователи и исследователи смогут судить о практическом эффекте лишь по поведению моделей и последующим проверкам.
+
+### Почему это важно
+
+Когда ИИ помогает исследовать математические основы защиты данных, граница между полезным и вредным запросом становится особенно трудной. Объявление Google задаёт направление защиты, но реальную точность новых ограничений ещё предстоит проверить.
+
+## English version
+
+We found the story at TechCrunch and checked it against [Google DeepMind's December 27 announcement](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/). The company has started rolling out dedicated safeguards for its newer Gemini Carbon and Neon models. It wants to make the models harder to use for undermining widely deployed cryptographic schemes. This is a product and policy change, not evidence that Gemini has already broken a particular scheme.
+
+DeepMind plans to clarify its prohibited-use policy so that using its models to reduce the security of common cryptography is explicitly forbidden. At the same time, it is deploying technical controls against requests to break those schemes, weaken the mathematical assumptions behind them, or produce certain complexity-theory results with cryptographic consequences. No independent assessment of how well the new controls distinguish harmful requests from legitimate research is included in the announcement.
+
+The company says defenders should still be able to use Gemini to migrate software to post-quantum cryptography, review code, and work with cryptographic libraries. Educational questions and assistance with mathematical proofs should also remain supported. That distinction matters because the same knowledge can be used both to discover weaknesses and to repair them. DeepMind acknowledges the possibility of unnecessary refusals and says it will refine the safeguards.
+
+The broader context is a push toward post-quantum encryption and concern about AI-assisted cryptanalysis. But the post gives no detailed design of the filters, independent test results, or list of affected algorithms. Their practical effect will become clearer only through model behavior and subsequent evaluation.
+
+### Why it matters
+
+As AI helps investigate the mathematics that protects digital systems, deciding which requests are defensive becomes harder. Google's announcement establishes its intended boundary; the precision of the safeguards still needs to be demonstrated.
+
+
+----- 02-tinyasr (ai) — primary: https://github.com/dkaraush/tinyasr -----
+
+## Русская версия
+
+Повод обнаружен 27 декабря в xor_journal и проверен по [репозиторию TinyASR](https://github.com/dkaraush/tinyasr) и странице моделей Telegram на Hugging Face. Разработчики опубликовали библиотеку и квантованные модели для перевода речи в текст. В зависимости от языка сжатый файл модели занимает примерно 30–38 МиБ. Поддерживаются мобильные устройства, обычные компьютеры и запуск в браузере через WebAssembly.
+
+На странице проекта говорится о покрытии 75 языков и их вариантов, в том числе русского. Модели умеют выдавать промежуточный текст во время речи, затем уточнять результат по завершённому фрагменту. В комплекте заявлены знаки препинания, заглавные буквы, временные отметки слов и определение конца реплики. Отдельный компактный компонент определяет язык звучащей речи. Открытый код и файлы моделей дают разработчикам возможность изучить систему и встроить её в собственные приложения.
+
+Основная идея — выполнять распознавание на устройстве. Это может снижать задержку и объём аудио, который приходится отправлять на сервер. Но локальный режим нужно проверять в конкретном приложении: наличие модели с возможностью работы без облака само по себе не гарантирует, что любое использующее её приложение не передаёт записи наружу. Веб-демо и приложение, использующее библиотеку, могут иметь собственные правила обработки данных.
+
+Авторы приводят сравнительные таблицы ошибок распознавания и измерения скорости для разных устройств. Это результаты проекта на выбранных наборах данных и настройках, а не доказательство одинакового качества на шумной записи, в каждом акценте или на любом устройстве. В частности, маленький размер модели не означает, что ей не нужна оперативная память: разработчики называют около 40–46 МБ после загрузки для некоторых вариантов.
+
+### Почему это важно
+
+Компактное распознавание речи расширяет выбор для приложений, которым нужны автономная работа и быстрый отклик. Практическую пригодность следует оценивать по нужному языку, качеству своих записей и условиям обработки аудио.
+
+## English version
+
+We found the story in xor_journal on December 27 and checked it against [TinyASR's repository](https://github.com/dkaraush/tinyasr) and Telegram's model page on Hugging Face. The developers have released a library and quantized models for converting speech to text. Depending on the language, a compressed model download takes roughly 30–38 MiB. The software targets mobile devices, desktop computers, and browsers through WebAssembly.
+
+The project says it covers 75 languages and script variants, including Russian. Its models can show provisional text while someone speaks and refine the result when a segment ends. The package also offers punctuation, capitalization, word timestamps, and end-of-turn detection. A separate small component identifies the spoken language. Public code and model files allow developers to examine the system and integrate it into their applications.
+
+The central idea is on-device recognition. That can reduce latency and the amount of audio that needs to be sent to a server. But privacy depends on the application using the model. A library capable of local inference does not guarantee that every app built around it keeps recordings on the device. A web demo or downstream product may have its own data handling rules.
+
+The developers provide comparisons of recognition errors and speed across selected datasets and devices. These are project-reported measurements under particular settings, not proof of equal performance on noisy recordings, every accent, or all hardware. A small download also does not eliminate memory needs: the developers describe roughly 40–46 MB in memory for some loaded models.
+
+### Why it matters
+
+Compact speech recognition gives developers another option for offline use and quick responses. Its value for a particular product depends on the target language, real recording conditions, device performance, and data handling choices.
+
+
+----- pectin-macos-raspberry-pi-2026-12-15 (hardware) — primary: https://github.com/Cosmo/pectin -----
+
+Pectin запускает macOS на Raspberry Pi 5 без виртуальной машины
+
+Повод обнаружен в «Альфа Тренды» 28 декабря и сверен с репозиторием Pectin. Проект существовал как минимум 15 декабря, поэтому это поздняя находка, а не премьера сегодняшнего дня. Разработчики описывают работу macOS 27.2.1 на Pi 5 и некоторых других платах; графика Metal и Safari поддерживаются частично. Для подготовки носителя нужен Mac с Apple Silicon.
+Pectin runs macOS on a Raspberry Pi 5 without a virtual machine
+
+Spotted via Alfa Trends on December 28 and checked against Pectin's repository. The project existed by at least December 15, making this a late discovery rather than a launch today. Its developers document macOS 27.2.1 on the Pi 5 and select other boards; Metal graphics and Safari support are partial. Preparing the boot drive requires an Apple silicon Mac.
+
+
 ===== EDITION 18 — 2026-12-25 =====
 
 ## От редакции
