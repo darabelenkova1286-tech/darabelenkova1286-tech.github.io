@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-27T23:56:44+00:00",
+  "updated_at": "2026-12-28T06:39:13+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/policy/1060366/trump-dhs-border-wall-national-park",
+      "title": "Trump will destroy anything getting in the way of his border wall.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/report/980933/trump-border-wall-big-bend-arizona-cottonwood-tree-sit",
+      "title": "hundred-year-old trees",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50298-anthropic-priznala-chto-claude-tayno-proveryal-komp-yutery-pol-zovateley",
+      "title": "Anthropic признала, что Claude тайно проверял компьютеры пользователей",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50297-analitiki-v-2026-godu-prodazhi-steam-deck-upali-v-chetyre-raza",
+      "title": "Аналитики: в 2026 году продажи Steam Deck упали в четыре раза",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50296-na-redmi-k90-s-ios-26-zarabotal-podekrannyy-touch-id-s-takim-skanerom-net-ni-odnogo-iphone",
+      "title": "На Redmi K90 с iOS 26 заработал подэкранный Touch ID — с таким сканером нет ни одного iPhone",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50295-utechka-galaxy-s27-ultra-vyydet-v-pyati-cvetah-a-prezentaciya-sostoitsya-v-fevrale",
+      "title": "Утечка: Galaxy S27 Ultra выйдет в пяти цветах, а презентация состоится в феврале",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50294-sbory-mstiteley-doktor-dum-prevysili-1-5-mlrd-dollarov-cherez-12-dney-posle-prem-ery",
+      "title": "Сборы «Мстителей: Доктор Дум» превысили 1,5 млрд долларов — через 12 дней после премьеры",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50293-v-cifre-vyshel-skrudzh-s-dzhonni-deppom",
+      "title": "В «цифре» вышел «Скрудж» с Джонни Деппом",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10869",
+      "title": "IT-ипотека в России — ВСЁ: с 1 января 2027 года выдачу новых кредитов по федеральной программе прекратят. Информацию РБК подтвердили в Минфине и Минцифры. Программу сворачивают на четыре года раньше запланированного срока. При этом Минцифры предложило сохранить… Так мы и думали: ни один из регионов не готов платить за IT-ипотеку под 6% 😬 Напомним, ",
+      "published": "2026-12-28T06:08:44+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/games/1061684/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try",
       "title": "A cool (and free) PC game streaming app on Apple TV and Roku to try.",
@@ -882,16 +992,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
-      "title": "A look back at the European unicorns of 2026",
-      "published": "2026-12-25T23:45:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-26T03:03:00+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/gadgets/1060910/your-fitness-tracker-could-help-you-do-less",
       "title": "Your fitness tracker could help you do less.",
       "published": null,
@@ -1569,6 +1669,16 @@
       "source_name": "The Verge",
       "tier": "main",
       "first_seen": "2026-12-25T03:09:17+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "title": "A look back at the European unicorns of 2026",
+      "published": "2026-12-25",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T03:03:00+00:00",
       "attribution": ""
     },
     {
@@ -68568,8 +68678,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 41,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "found": 40,
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "theverge",
@@ -68577,14 +68687,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 93,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "futurism",
@@ -68592,22 +68702,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 22,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "found": 23,
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "addmeto",
@@ -68615,15 +68725,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 17,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "found": 18,
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "alfa_trends",
@@ -68631,7 +68741,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "antiinfosec",
@@ -68639,7 +68749,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "antidigital",
@@ -68647,7 +68757,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "anti_agi",
@@ -68655,7 +68765,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -68663,7 +68773,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -68671,22 +68781,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "checked_at": "2026-12-28T06:39:13+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 12,
-      "checked_at": "2026-12-27T23:56:44+00:00"
+      "found": 14,
+      "checked_at": "2026-12-28T06:39:13+00:00"
     }
   ]
 }
