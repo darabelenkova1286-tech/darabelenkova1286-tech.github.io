@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-29T01:55:49+00:00",
+  "updated_at": "2026-12-29T09:38:42+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063161/satya-nadella-is-wondering-if-ai-is-actually-benefitting-people",
+      "title": "Satya Nadella is wondering if AI is actually benefitting people.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5epdpynzo",
+      "title": "The AI socks inspired by a great grandmother",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50247-odin-pylesos-vmesto-shkafa-uborochnoy-tehniki-znakomimsya-s-roborock-f25-lite-combo",
+      "title": "Знакомимся с Roborock F25 Lite Combo. Один пылесос вместо шкафа уборочной техники",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50321-airpods-pro-3-s-edayut-svobodnoe-mesto-v-pamyati-iphone-iz-za-baga-do-137-gb",
+      "title": "AirPods Pro 3 «съедают» свободное место в памяти iPhone из-за бага — до 137 ГБ",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50320-prem-era-garri-pottera-postavila-rekord-na-hbo-i-hbo-max-po-prosmotram",
+      "title": "Премьера «Гарри Поттера» поставила рекорд на HBO и HBO Max по просмотрам",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50319-utechka-samsung-planiruet-vernut-podderzhku-s-pen-v-galaxy-z-fold-9",
+      "title": "Утечка: Samsung планирует вернуть поддержку S Pen в Galaxy Z Fold 9",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50318-openai-esche-raz-sbrosit-limity-codex-29-dekabrya",
+      "title": "OpenAI ещё раз сбросит лимиты Codex — 29 декабря",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50317-anthropic-priznala-chto-claude-proveryal-ne-tol-ko-komp-yutery-no-i-smartfony-pol-zovateley",
+      "title": "Anthropic: Claude проверял не только компьютеры, но и смартфоны пользователей",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50316-samsung-predstavila-isocell-hpu-svoy-samyy-krupnyy-200-mp-sensor-dlya-smartfonov",
+      "title": "Samsung представила ISOCELL HPU — свой самый крупный 200-Мп сенсор для смартфонов",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2456",
+      "title": "Сдаётся диктатура. Недорого Пока правительства по всему миру озабочены созданием суверенного ИИ, тот самый интеллект вскоре может озаботиться поиском подходящего оффшора. Такой сценарий развития событий нарисовал в интервью журналистке Каре Свишер глава Microsoft AI и сооснователь DeepMind Мустафа Сулейман. Причём случиться это, по его мнению, може",
+      "published": "2026-12-29T07:14:05+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10874",
+      "title": "Теперь в Codex можно навайбкодить приложение для iPhone прямо на самом iPhone 😎 Выбираем облачную среду и описываем, что хотим собрать. Прямо в чате появляется интерактивное превью, так что можно потыкать кнопки, потестить и попросить ИИ что-то поправить. Настраивать Xcode при этом не придётся, ПК не нужен. Поддерживаются приложения для iPhone и iP",
+      "published": "2026-12-29T05:30:04+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1063131/trumps-cuban-drone-evidence-hasnt-convinced-these-experts",
       "title": "Trump’s Cuban drone evidence hasn’t convinced these experts.",
@@ -69399,7 +69509,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 44,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "theverge",
@@ -69407,14 +69517,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 84,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "futurism",
@@ -69422,7 +69532,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 58,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "bbc",
@@ -69430,14 +69540,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "addmeto",
@@ -69445,7 +69555,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "xor_journal",
@@ -69453,7 +69563,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "alfa_trends",
@@ -69461,7 +69571,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "antiinfosec",
@@ -69469,7 +69579,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "antidigital",
@@ -69477,7 +69587,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "anti_agi",
@@ -69485,7 +69595,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -69493,7 +69603,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -69501,22 +69611,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "checked_at": "2026-12-29T09:38:42+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 16,
-      "checked_at": "2026-12-29T01:55:49+00:00"
+      "found": 14,
+      "checked_at": "2026-12-29T09:38:42+00:00"
     }
   ]
 }
