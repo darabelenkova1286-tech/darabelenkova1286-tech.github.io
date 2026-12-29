@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-28T17:51:45+00:00",
+  "updated_at": "2026-12-29T01:55:49+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1063131/trumps-cuban-drone-evidence-hasnt-convinced-these-experts",
+      "title": "Trump’s Cuban drone evidence hasn’t convinced these experts.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063119/megaspeed-charges-singapore",
+      "title": "Singapore files criminal charges against Megaspeed for allegedly conspiring to illegally transfer hundreds of servers.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50315-v-chatgpt-teper-mozhno-sozdavat-ios-prilozheniya-pryamo-s-iphone",
+      "title": "В ChatGPT теперь можно создавать iOS-приложения прямо с iPhone",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50313-motorola-vysmeyala-gabarity-iphone-duo-v-ramkah-promokampanii-raskladushki-razr-flex",
+      "title": "Motorola высмеяла габариты iPhone Duo в рамках промокампании «раскладушки» razr flex",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "title": "Can a word-guessing game keep AI under control?",
+      "published": "2026-12-28T21:27:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "published": "2026-12-28T21:24:37+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10873",
+      "title": "Геймдев-клад: разрабы выкатили бесплатную библиотеку из 15 тыс референсов для игровых интерфейсов 😎 В OpenGame GUI собрали 1574 сета по мотивам известных игр: от главного меню и инвентаря до деревьев навыков и экранов загрузки. Для каждого комплекта даже сгенерировали видео с геймплеем. А ещё там есть база с 2300+ оригинальных 3D-персонажей и 160+ ",
+      "published": "2026-12-28T21:02:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "published": "2026-12-28T20:33:01+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "published": "2026-12-28T19:41:10+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "published": "2026-12-28T19:08:14+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
       "title": "The AI race to where?",
@@ -332,6 +452,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/future-society/polymarket-bets-preceded-cuba-strikes-report-says",
+      "title": "Dozens of Suspicious Polymarket Bets Preceded Cuba Strikes, Report Says",
+      "published": "2026-12-28T16:01:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield",
       "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
       "published": "2026-12-28T16:00:00+00:00",
@@ -359,6 +489,16 @@
       "source_name": "anti_agi",
       "tier": "russia",
       "first_seen": "2026-12-28T17:51:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/robots-and-machines/cuba-drones-us-security-trump-strikes",
+      "title": "Experts Say Cuba’s Drones Pose No Threat to the United States",
+      "published": "2026-12-28T15:04:15-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
       "attribution": ""
     },
     {
@@ -422,6 +562,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers",
+      "title": "Claude Desktop Caught Gathering Information About Users’ Computers",
+      "published": "2026-12-28T13:59:55-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2453",
       "title": "В Claude обнаружили скрытый модуль слежки за пользователями В списке компаний, которым небезразлично, активирована ли у вас Windows, неожиданно обнаружилась Anthropic. Китайские разработчики нашли в десктопном приложении Claude зашифрованный модуль Umber Finch, способный провести довольно увлекательную экскурсию по вашему компьютеру. В Anthropic уж",
       "published": "2026-12-28T13:32:01+00:00",
@@ -429,6 +579,16 @@
       "source_name": "anti_agi",
       "tier": "russia",
       "first_seen": "2026-12-28T17:51:45+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/sam-altman-doomsday-prepping-disgraceful",
+      "title": "It’s Absolutely Disgraceful That Sam Altman Is a Doomsday Prepper at the Same Time That He’s Building AI He Says Threatens Humankind",
+      "published": "2026-12-28T13:09:14-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T01:55:49+00:00",
       "attribution": ""
     },
     {
@@ -1092,31 +1252,11 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "published": "2026-12-26T21:30:32+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T00:50:57+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10865",
       "title": "Медведь пробрался в дом, и Грок настаивал, чтобы ему дали… спокойно поготовить 😎 В новых экспериментах четырём топовым моделям дают небольшую запись с камеры и говорят, что это прямой эфир. В кадре в дом пробирается мишаня и вовсю там хозяйничает. 🟢 GPT-6.3 Astra из-за медведя на кухне решила запереть все двери и вызвать Нацгвардию. А, увидев как т",
       "published": "2026-12-26T21:03:01+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-27T00:50:57+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-      "title": "It’s a tough time for influencers",
-      "published": "2026-12-26T20:56:38+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-27T00:50:57+00:00",
       "attribution": ""
@@ -1148,16 +1288,6 @@
       "source_id": "rozetked",
       "source_name": "Rozetked",
       "tier": "backup",
-      "first_seen": "2026-12-26T20:55:15+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "published": "2026-12-26T18:25:12+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-26T20:55:15+00:00",
       "attribution": ""
     },
@@ -1539,6 +1669,36 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-26T03:03:00+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "published": "2026-12-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "title": "It’s a tough time for influencers",
+      "published": "2026-12-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "published": "2026-12-26",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-26T20:55:15+00:00",
       "attribution": ""
     },
     {
@@ -69238,31 +69398,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 42,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "found": 44,
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 86,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "found": 84,
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 59,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "found": 58,
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "bbc",
@@ -69270,14 +69430,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "addmeto",
@@ -69285,7 +69445,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "xor_journal",
@@ -69293,7 +69453,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "alfa_trends",
@@ -69301,7 +69461,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "antiinfosec",
@@ -69309,7 +69469,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "antidigital",
@@ -69317,7 +69477,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 13,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "anti_agi",
@@ -69325,7 +69485,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -69333,7 +69493,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -69341,14 +69501,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     },
     {
       "id": "rozetked",
@@ -69356,7 +69516,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 16,
-      "checked_at": "2026-12-28T17:51:45+00:00"
+      "checked_at": "2026-12-29T01:55:49+00:00"
     }
   ]
 }
