@@ -1,6 +1,526 @@
 {
-  "updated_at": "2026-12-29T09:38:42+00:00",
+  "updated_at": "2026-12-29T18:03:14+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1063323/xbox-lunar-new-year-controller",
+      "title": "Xbox adds a splash of red and gold to its latest controller.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063281/ai-execs-will-testify-in-front-of-congress-on-february-9th",
+      "title": "AI execs will testify in front of Congress on February 9th.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063230/schneider-electric-apple-homeview-wall-mount-power-over-ethernet",
+      "title": "Schneider’s wall mount that powers Apple’s HomeView over ethernet launches mid-January.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
+      "title": "Google says a hacker stole code from its AI testing environment.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063206/leica-archive-prototype-maestro-project-mirrorless-camera-system",
+      "title": "Leica developed the world’s first mirrorless camera system 25 years ago.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063197/apple-could-bring-the-camera-control-button-to-the-cheaper-iphone-18e",
+      "title": "Apple could bring the Camera Control button to the cheaper iPhone 18E.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/891164/apple-iphone-17e-review",
+      "title": "a feature the iPhone 17E lacks",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1025748/apple-iphone-18-rumors-price-hike-battery",
+      "title": "arrive next year with a price hike",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063183/weta-workshop-wetabot-robot-animatronic",
+      "title": "Weta Workshop’s new animatronic is eerily lifelike.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063181/samsungs-first-humanoid-robot-could-stand-5-feet-9-inches-tall-and-weigh-165-pounds",
+      "title": "Samsung’s first humanoid robot could stand 5 feet 9 inches tall and weigh 165 pounds.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063177/google-adds-gemini-guardrails-to-protect-cryptography",
+      "title": "Google adds Gemini guardrails to protect cryptography.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1063173/ultrahumans-ring-air-loses-blood-oxygen-tracking",
+      "title": "Ultrahuman’s Ring Air loses blood oxygen tracking.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1063170/3-7-million-teslas-are-now-being-probed-over-dangerous-door-handles",
+      "title": "3.7 million Tesla’s are now being probed over dangerous door handles.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/778980/tesla-nhtsa-investigation-door-handles-trap",
+      "title": "launched in September 2025",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063164/citrix-warns-users-to-update-credentials-following-security-breach",
+      "title": "Citrix warns users to update credentials following security breach.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/sec-crypto-regulatons-cite-study-nonexistent-authors",
+      "title": "The SEC’s Proposed Crypto Regulations Cite a “Study” by Two Nonexistent Authors With Fraudulent Academic Credentials",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://autonomy.yandex.ru/blog/komandirovka-k-dedu-morozu-i-prazdnichnye-naryady-kak-rovery-gotovyatsya-k-novomu-godu",
+      "title": "Командировка к Деду Морозу и праздничные «наряды» — как роверы готовятся к Новому году",
+      "published": null,
+      "source_id": "autonomy_yandex",
+      "source_name": "Яндекс Автономность",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50327-gemini-nauchitsya-polnocennoy-rabote-bez-interneta",
+      "title": "Gemini научится работе без интернета",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50330-v-bete-ios-27-nashli-neskol-ko-uluchsheniy-pri-kastomizacii-domashnego-ekrana",
+      "title": "В бете iOS 27 нашли несколько улучшений при кастомизации домашнего экрана",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50328-akter-ozvuchivshiy-bubi-v-gta-vi-podal-v-sud-na-rockstar-iz-za-vneshnego-shodstva-s-igrovym-personazhem",
+      "title": "Актёр озвучки GTA VI подал в суд на Rockstar из-за внешнего сходства с персонажем Буби",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50329-google-soobschila-ob-utechke-koda-ii-modeley-gemini-4-hydrogen-i-gemini-4-carbon",
+      "title": "Google сообщила об утечке кода ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50117-luchshie-igrovye-aksessuary-2026-goda",
+      "title": "Лучшие игровые аксессуары 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50326-xiaomi-predstavila-universal-nuyu-elektricheskuyu-schetku-dlya-chistki-chego-ugodno",
+      "title": "Xiaomi представила универсальную электрическую щётку для чистки чего угодно",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50325-lenovo-gotovit-unikal-nyy-noutbuk-6-v-1",
+      "title": "Lenovo готовит уникальный ноутбук 6 в 1",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50323-the-witcher-4-ne-ostanetsya-bez-russkoy-ozvuchki",
+      "title": "The Witcher 4 не останется без русской озвучки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2459",
+      "title": "Китайская VRAM-щедрость ​Moore Threads на конференции разработчиков MUSA Developer Conference в Пекине представила две новые видеокарты на базе своих чипов Lushan: десктопную MTT S180 с 96 ГБ памяти и профессиональную MTT X500 на 192 ГБ. На фоне дефицита видеопамяти компания сделала ставку не на гонку пиковых частот, а на объем VRAM. То есть на тех",
+      "published": "2026-12-29T17:31:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13237",
+      "title": "Google Gemini «утекли», или среда тестовая, ущерб настоящий Пока одни компании тратят миллиарды долларов на разработку собственных моделей искусственного интеллекта, другие способы обзавестись чужими разработками по-прежнему пользуются спросом. 29 декабря Alphabet уведомила американскую Комиссию по ценным бумагам и биржам о хищении программного код",
+      "published": "2026-12-29T16:40:57+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "published": "2026-12-29T16:17:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2458",
+      "title": "⚡️ Google идёт в принудительный опенсорс Кажется, кто-то очень хотел получить на Рождество Gemini с открытыми весами. Google отчиталась о краже кода сразу двух своих больших языковых моделей — Gemini 4 Hydrogen и Gemini 4 Carbon. Неизвестный хакер 24-25 декабря воспользовался уязвимостью, связанной с учётными данными одного из сотрудников корпораци",
+      "published": "2026-12-29T16:14:57+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "published": "2026-12-29T16:05:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "published": "2026-12-29T16:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "published": "2026-12-29T15:45:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10875",
+      "title": "⚡️ Google взломали — неизвестные хакеры украли код сразу двух нейронок : Gemini 4 Hydrogen и Gemini 4 Carbon . Гринч освоил вайбхакинг и устроил себе подарок на Рождество — 24 и 25 декабря он воспользовался уязвимостью, связанной с учёткой сотрудника, и проник в тестовую облачную среду Google. В компании уверяют, что пользовательские данные в безоп",
+      "published": "2026-12-29T15:37:19+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antiinfosec/353",
+      "title": "Google Gemini «утекли», или среда тестовая, ущерб настоящий Пока одни компании тратят миллиарды долларов на разработку собственных моделей искусственного интеллекта, другие способы обзавестись чужими разработками по-прежнему пользуются спросом. 29 декабря Alphabet уведомила американскую Комиссию по ценным бумагам и биржам о хищении программного код",
+      "published": "2026-12-29T15:33:39+00:00",
+      "source_id": "antiinfosec",
+      "source_name": "antiinfosec",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1790",
+      "title": "Nintendo Switch 2 научили запускать игры из Steam 🎮 Энтузиасты представили неофициальный клиент Steamgrator. С его помощью можно скачивать и запускать ПК-игры прямо на консоли — без компьютера и облачной трансляции. В основе программы — модифицированная версия Wine, которая адаптирует Windows-игры для запуска на других операционных система х. Через",
+      "published": "2026-12-29T15:05:22+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "published": "2026-12-29T15:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2457",
+      "title": "Верните мне мой 2026-й В индустрии искусственного интеллекта время течёт настолько быстро, что у инженеров DeepSeek уже началась ностальгия по временам, когда ИИ был откровенно туповат, новые модели выходили раз в месяц с небольшим, а на работе можно было целую неделю писать код своими руками. Речь о минувшем лете. Весьма трогательные итоги уходяще",
+      "published": "2026-12-29T13:48:01+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/394",
+      "title": "Публикация с медиа без подписи",
+      "published": "2026-12-29T12:55:07+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1789",
+      "title": "Телескоп «Хаббл» нашел звезду, которая поглотила атмосферу планеты 🌟 Астрономы заметили , как водород из атмосферы экзопланеты движется к её звезде со скоростью до 400 км/с . Космическая драма развернулась в 140 световых годах от Земли. Обычно газ из атмосферы планеты просто рассеивается в космосе. Но здесь, согласно модели учёных, магнитное поле з",
+      "published": "2026-12-29T12:13:19+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/393",
+      "title": "Миссия выполнена! Дед Мороз наконец познакомился с ровером и сам распаковал свой подарок. Какой, не расскажем, всё показали в видео 🤭 А ещё зимний волшебник написал своё первое письмо. Конечно же, нашему роверу. Правда, что в нём, не знаем даже мы! Вот так завершилось это большое сказочное приключение. Спасибо, что следили за путешествием вместе с ",
+      "published": "2026-12-29T11:01:09+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/bad-ai-health-advice-chatbot-engagement",
+      "title": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain",
+      "published": "2026-12-29T10:31:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13236",
+      "title": "« Т-Технологии» становятся в стойки «Т-Технологии» купили с одобрения ФАС 58% Selectel за 46,4 млрд руб ., доведя с учётом доли «Каталитик Пипл» контроль до 82,93% голосов. На бумаге оценка бизнеса выросла с прошлой сделки на четверть — с 64 млрд ₽ до 80 млрд ₽ , или около 6× форвардной EV/EBITDA 2027 года. Но за вычетом стандартной премии за контр",
+      "published": "2026-12-29T10:22:37+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1788",
+      "title": "Запущена Freenet 1.0 — децентрализованная альтернатива привычному интернету 🌐 Ирландский программист Ян Кларк представил Freenet 1.0 — платформу, в которой сайты, мессенджеры и другие сервисы работают без опоры на серверы крупных технологических компаний . Вместо центральных серверов сеть использует ресурсы компьютеров самих пользователей. Каждый у",
+      "published": "2026-12-29T09:54:36+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063161/satya-nadella-is-wondering-if-ai-is-actually-benefitting-people",
       "title": "Satya Nadella is wondering if AI is actually benefitting people.",
@@ -89,6 +609,26 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-29T09:38:42+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/robots-and-machines/microsoft-cd-90s-trump-sex-life",
+      "title": "Microsoft CD From 1990s Contains Bizarre Text About Donald Trump’s Sex Life",
+      "published": "2026-12-29T09:31:11-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/truth-social-running-out-of-cash",
+      "title": "Truth Social Appears to Be Running out of Cash",
+      "published": "2026-12-29T08:32:21-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
       "attribution": ""
     },
     {
@@ -1092,36 +1632,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "published": "2026-12-27T17:18:49+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T19:49:20+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "published": "2026-12-27T17:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T19:49:20+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "published": "2026-12-27T16:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T19:49:20+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
       "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
       "published": "2026-12-27T15:00:00+00:00",
@@ -1359,6 +1869,36 @@
       "source_name": "The Verge",
       "tier": "main",
       "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
     {
@@ -69508,31 +70048,31 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 44,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "found": 47,
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 84,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "found": 73,
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "futurism",
       "name": "Futurism",
       "status": "partial",
       "scope": "listing",
-      "found": 58,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "found": 59,
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "bbc",
@@ -69540,14 +70080,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "addmeto",
@@ -69555,7 +70095,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "xor_journal",
@@ -69563,7 +70103,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "alfa_trends",
@@ -69571,7 +70111,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "antiinfosec",
@@ -69579,23 +70119,23 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 13,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "found": 15,
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "anti_agi",
       "name": "anti_agi",
       "status": "ok",
       "scope": "known_post",
-      "found": 18,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "found": 17,
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -69603,7 +70143,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -69611,22 +70151,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "checked_at": "2026-12-29T18:03:14+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 14,
-      "checked_at": "2026-12-29T09:38:42+00:00"
+      "found": 15,
+      "checked_at": "2026-12-29T18:03:14+00:00"
     }
   ]
 }
