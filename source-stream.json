@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-29T18:03:14+00:00",
+  "updated_at": "2026-12-29T23:40:55+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1063380/trump-probably-cant-sell-access-to-his-truth-social-posts",
+      "title": "Trump probably can’t sell access to his Truth Social posts.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/967020/trump-truth-social-api-wall-street-traders",
+      "title": "a subscription-only real-time feed",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063366/natures-research-papers-are-back-online-after-a-cyberattack-and-days-long-outage",
+      "title": "Nature’s research papers are back online after a cyberattack and days-long outage.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crx277q3d048o",
+      "title": "Cyber attacks are a question of 'when, not if', expert warns",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50332-insayd-iphone-20-budet-osnaschen-oled-matricami-novogo-pokoleniya-ot-samsung",
+      "title": "Инсайд: iPhone 20 будет оснащён OLED-матрицами нового поколения от Samsung",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50331-insayd-apple-rabotaet-nad-uluchshennoy-podekrannoy-kameroy-dlya-buduschih-iphone",
+      "title": "Инсайд: Apple работает над улучшенной подэкранной камерой для будущих iPhone",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "published": "2026-12-29T23:23:56+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10876",
+      "title": "Делаем своего агента с нуля — Microsoft обновила курс и собрала 18 бесплатных уроков для тех, кто хочет сделать своего первого нейропомощника 😎 Начинаем с азов, учим агента планировать задачи и пользоваться инструментами, а потом создаем команду из нескольких помощников. Всё это с заданиями, примерами на Python и .NET и понятной документацией. А ещ",
+      "published": "2026-12-29T21:10:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "published": "2026-12-29T20:15:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "published": "2026-12-29T19:44:30+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "title": "A guide to Congress’ big plans for Big Tech",
@@ -242,16 +362,6 @@
       "attribution": ""
     },
     {
-      "url": "https://futurism.com/artificial-intelligence/sec-crypto-regulatons-cite-study-nonexistent-authors",
-      "title": "The SEC’s Proposed Crypto Regulations Cite a “Study” by Two Nonexistent Authors With Fraudulent Academic Credentials",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
-      "tier": "main",
-      "first_seen": "2026-12-29T18:03:14+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://autonomy.yandex.ru/blog/komandirovka-k-dedu-morozu-i-prazdnichnye-naryady-kak-rovery-gotovyatsya-k-novomu-godu",
       "title": "Командировка к Деду Морозу и праздничные «наряды» — как роверы готовятся к Новому году",
       "published": null,
@@ -452,6 +562,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models",
+      "title": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab",
+      "published": "2026-12-29T14:28:39-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/anti_agi/2457",
       "title": "Верните мне мой 2026-й В индустрии искусственного интеллекта время течёт настолько быстро, что у инженеров DeepSeek уже началась ностальгия по временам, когда ИИ был откровенно туповат, новые модели выходили раз в месяц с небольшим, а на работе можно было целую неделю писать код своими руками. Речь о минувшем лете. Весьма трогательные итоги уходяще",
       "published": "2026-12-29T13:48:01+00:00",
@@ -468,6 +588,16 @@
       "source_id": "autonomy_yandex_tg",
       "source_name": "Яндекс Автономность · Telegram",
       "tier": "russia",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/sec-crypto-regulatons-cite-study-nonexistent-authors",
+      "title": "The SEC’s Proposed Crypto Regulations Cite a “Study” by Two Nonexistent Authors With Fraudulent Academic Credentials",
+      "published": "2026-12-29T12:21:35-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
       "first_seen": "2026-12-29T18:03:14+00:00",
       "attribution": ""
     },
@@ -1512,41 +1642,11 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "published": "2026-12-27T22:15:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T23:56:44+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "published": "2026-12-27T22:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-27T23:56:44+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10868",
       "title": "Ого, Telegram выложил свою крошечную нейронку для расшифровки речи — она весит около 30МБ и работает прямо в браузере 😳 TinyASR превращает речь в текст на 75 языках, включая русский. Можно говорить в микрофон или закинуть аудио и видео: нейронка сама расставит знаки препинания и заглавные буквы. Всё при этом бесплатно и обрабатывается локально. При",
       "published": "2026-12-27T21:02:01+00:00",
       "source_id": "xor_journal",
       "source_name": "xor_journal",
-      "tier": "main",
-      "first_seen": "2026-12-27T23:56:44+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
-      "title": "Elizabeth Holmes has a new legal team",
-      "published": "2026-12-27T20:46:37+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-27T23:56:44+00:00",
       "attribution": ""
@@ -1618,16 +1718,6 @@
       "source_id": "rozetked",
       "source_name": "Rozetked",
       "tier": "backup",
-      "first_seen": "2026-12-27T19:49:20+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "published": "2026-12-27T19:32:22+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
@@ -1869,6 +1959,46 @@
       "source_name": "The Verge",
       "tier": "main",
       "first_seen": "2026-12-27T00:50:57+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+      "title": "Elizabeth Holmes has a new legal team",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T23:56:44+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "published": "2026-12-27",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-27T19:49:20+00:00",
       "attribution": ""
     },
     {
@@ -70048,23 +70178,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 47,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "found": 46,
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 73,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "found": 64,
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "futurism",
@@ -70072,7 +70202,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "bbc",
@@ -70080,14 +70210,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 22,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "addmeto",
@@ -70095,7 +70225,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "xor_journal",
@@ -70103,7 +70233,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "alfa_trends",
@@ -70111,7 +70241,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "antiinfosec",
@@ -70119,7 +70249,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "antidigital",
@@ -70127,7 +70257,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "anti_agi",
@@ -70135,7 +70265,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -70143,7 +70273,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -70151,22 +70281,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "checked_at": "2026-12-29T23:40:55+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 15,
-      "checked_at": "2026-12-29T18:03:14+00:00"
+      "found": 14,
+      "checked_at": "2026-12-29T23:40:55+00:00"
     }
   ]
 }
