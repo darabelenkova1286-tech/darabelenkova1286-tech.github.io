@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-29T23:40:55+00:00",
+  "updated_at": "2026-12-30T06:32:22+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwlyl5dz5zr8o",
+      "title": "The orchestra bringing video games to life",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmx281yl5pxlo",
+      "title": "The Anti-Clickbait Society fighting 'terrible news'",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c920x27re746o",
+      "title": "New video games and industry trends to watch in 2027",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50337-insayd-v-iphone-18e-postavyat-camera-control-i-6-3-dyuymovyy-ekran-kak-v-iphone-18",
+      "title": "Инсайд: в iPhone 18e поставят Camera Control и 6,3-дюймовый экран, как в iPhone 18",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50336-ubisoft-otkryla-registraciyu-na-vtoroy-beta-test-remeyka-heroes-of-might-and-magic-iii",
+      "title": "Ubisoft открыла регистрацию на второй бета-тест ремейка Heroes of Might and Magic III",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50335-telegram-testiruet-oflayn-perevod-video-tekstovyh-i-golosovyh-soobscheniy",
+      "title": "Telegram тестирует офлайн-перевод видео, текстовых и голосовых сообщений",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50334-yura-borisov-sovest-i-serdce-fil-ma-iskusstvennyy-intellekt",
+      "title": "Юра Борисов — «совесть и сердце» фильма «Искусственный интеллект»",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50333-google-uberet-camera-coach-iz-pixel-10-i-11-uzhe-v-yanvare-2027-goda",
+      "title": "Google уберёт Camera Coach из Pixel 10 и 11 — уже в январе 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10877",
+      "title": "ИИ-агенты нашли в Linux серьезную уязвимость, которая скрывалась целых 26 лет 🫨 Агенты команды Wakefield проверяли , как утилита su выводит сообщение об ошибке в другой кодировке, и в итоге получили права root . До запроса пароля дело даже не дошло, а сам баг сидел в системной библиотеке glibc ещё с 2000 года. Исследователи воспроизвели баг на шест",
+      "published": "2026-12-30T06:25:08+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "published": "2026-12-30T00:02:26+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -70178,8 +70288,8 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 46,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "found": 45,
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "theverge",
@@ -70187,14 +70297,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 64,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "futurism",
@@ -70202,22 +70312,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 22,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "found": 23,
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "addmeto",
@@ -70225,15 +70335,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 19,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "found": 18,
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "alfa_trends",
@@ -70241,7 +70351,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "antiinfosec",
@@ -70249,7 +70359,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "antidigital",
@@ -70257,7 +70367,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 15,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "anti_agi",
@@ -70265,7 +70375,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -70273,7 +70383,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -70281,22 +70391,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "checked_at": "2026-12-30T06:32:22+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 14,
-      "checked_at": "2026-12-29T23:40:55+00:00"
+      "found": 15,
+      "checked_at": "2026-12-30T06:32:22+00:00"
     }
   ]
 }
