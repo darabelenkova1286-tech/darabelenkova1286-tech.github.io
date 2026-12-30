@@ -1,6 +1,386 @@
 {
-  "updated_at": "2026-12-30T06:32:22+00:00",
+  "updated_at": "2026-12-30T15:12:56+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "title": "The year AI hacked it all",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1063540/vws-first-ev-with-rivian-tech-will-be-the-id-up",
+      "title": "VW’s first EV with Rivian tech will be the ID.Up.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/624676/vw-id-every1-ev-price-range-specs-2027",
+      "title": "the ID.EVERY1",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063502/t-mobile-starlink-t-satellite-service-eastern-us-winter-storms",
+      "title": "T‑Mobile opened its satellite service to customers affected by winter storm outages.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/691521/t-mobile-satellite-service-starlink-launch-date",
+      "title": "Starlink-powered T-Satellite service",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1063498/sharks-led-face-masks-are-under-investigation-for-burn-risks",
+      "title": "Shark’s LED face masks are under investigation for burn risks.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1063494/marvel-studios-is-building-a-canon-map-to-keep-track-of-its-own-lore",
+      "title": "Marvel Studios is building a “Canon Map” to keep track of its own lore.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1063490/asus-says-you-should-retire-laptops-impacted-by-driver-vulnerability",
+      "title": "Asus says you should retire laptops impacted by driver vulnerability.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1063481/mkbhd-got-his-cybercab",
+      "title": "MKBHD got his Cybercab.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/robots-and-machines/trump-evidence-cuba-drone-amazon",
+      "title": "Trump’s “Evidence” for Attacking Cuba Includes a Cheapo Drone You Can Buy on Amazon for $60",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwm22j2128qzo",
+      "title": "Concerns over data centre's electricity and water use",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwe88v9pj0plo",
+      "title": "Security issue hits recycling centre bookings",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/reviews/50302-siyanie-chistogo-cveta-kak-na-praktike-rabotaet-lg-micro-rgb-evo",
+      "title": "Сияние чистого цвета: как на практике работает LG Micro RGB evo",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50345-vice-prezident-meta-po-ii-nazval-chelovechestvo-debilami-i-ponadeyalsya-chto-ih-zamenit-ii",
+      "title": "Вице-президент Meta* по ИИ назвал человечество «дебилами» и понадеялся, что людей заменит ИИ",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50344-u-smartfonov-pixel-11-uzhe-neskol-ko-mesyacev-glyuchit-prokrutka-displeya",
+      "title": "У смартфонов Pixel 11 уже несколько месяцев глючит прокрутка дисплея",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50343-utechka-dizayn-i-harakteristiki-honor-800",
+      "title": "Утечка: дизайн и характеристики Honor 800",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50341-realme-stala-oficial-nym-partnerom-kibersportivnoy-komandy-team-spirit",
+      "title": "realme стала официальным партнёром киберспортивной команды Team Spirit",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50342-trendforce-asus-acer-i-msi-stolknulis-s-ogromnymi-skladami-nerasprodannyh-komp-yuterov",
+      "title": "TrendForce: Asus, Acer и MSI столкнулись с огромными складами нераспроданных компьютеров",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50339-po-genshin-impact-vypustili-pesnyu-padaet-sneg-s-marinoy-aleksandrovoy-v-klipe",
+      "title": "По Genshin Impact выпустили песню «Падает снег» — с Мариной Александровой в клипе",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50338-sem-al-tman-ilon-mask-i-drugie-glavy-ii-kompaniy-vystupyat-pered-kongressom-ssha",
+      "title": "Сэм Альтман, Илон Маск и другие главы ИИ-компаний выступят перед Конгрессом США",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1796",
+      "title": "Зачем они это придумали? Собрали самые БЕЗУМНЫЕ ИЗОБРЕТЕНИЯ 2026 года 🤯 В этом году инженеры окончательно перестали спрашивать себя: «А зачем нам это нужно?» И просто начали воплощать самые удивительные идеи. 🔴 Водонагреватель, который майнит биткоины. Зачем просто греть воду, если заодно можно добывать криптовалюту? Устройство H1 использует видеок",
+      "published": "2026-12-30T15:08:55+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "published": "2026-12-30T15:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10880",
+      "title": "Alibaba выпустила Qwen-Image-3.5 — модель, которая сохраняет детали изображения даже после 100 правок подряд 😎 Нейронка может точечно раз за разом менять только то, на что ты указал, не галлюцинируя и не разрушая при этом всё остальное. А ещё ей можно скормить до 10 референсов и собрать из них одну сцену. Также завезли нативную генерацию RGBA с про",
+      "published": "2026-12-30T14:30:19+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1795",
+      "title": "В 2027 СОЙДУТСЯ ЗВЁЗДЫ ✨ ❤️ Загадали, чтобы в новом году у вас получилось даже то, на что вы никогда не решались. Звёзды поддержали идею — и сразу выстроились в вашу пользу. А Баста собрал созвездия в личные финансовые гороскопы 🔮 Заглядывайте в будущее: прогнозы на 2027 уже ждут вас в Альфа-Шоу — прямо в приложении банка. Удачу проверяйте сразу по",
+      "published": "2026-12-30T14:04:21+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/xor_journal/10879",
+      "title": "Российские предприниматели узнали, что будет, если делегировать работу ИИ-агентам 😨 Сбер провел эксперимент и предложил бизнес-блогерам проверить GigaCowork на реальных задачах. Через две недели Дмитрий Бескромный, CEO bQ Group, одним из первых поделился результатом. Он собрал команду агентов, которые читают многостраничные отчёты, сами вылавливают",
+      "published": "2026-12-30T13:30:02+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2462",
+      "title": "ОИИ-ВЭЙ: ЦАХАЛ создал четвертый род войск для роботов и нейросетей ​Армия обороны Израиля (ЦАХАЛ) официально создала четвертый вид войск наряду с сухопутными силами, ВВС и ВМС. Новая структура получила название Robotics, Autonomous Systems and Depth Operations Force, а ее главная цель до конца 2028 года выглядит масштабно: закупить 1 млн дронов, 10",
+      "published": "2026-12-30T13:26:43+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1793",
+      "title": "Учёные составили карту навигационной системы мозга с помощью видеоигры 🧠 Нейробиологи создали симулятор вождения по виртуальному городу. Добровольцы управляли автомобилем прямо внутри аппарата МРТ с помощью специально разработанных руля и педалей. Исследователи фиксировали активность мозга каждые две секунды и выявили 11 областей коры, задействован",
+      "published": "2026-12-30T12:55:31+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/addmeto/6250",
+      "title": "WSJ: в конце лета Россия предупредила Маска, что спутники SpaceX станут законными целями, если Украина продолжит использовать Starlink для ударов по тылам российских войск. Что ж, это многое объясняет, если это правда. В июле на саммите НАТО в Анкаре Зеленский предложил Трампу разрешить удары дронов по пусковым установкам ракет в России. Трамп подд",
+      "published": "2026-12-30T11:27:24+00:00",
+      "source_id": "addmeto",
+      "source_name": "addmeto",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/396",
+      "title": "Ровера можно собрать не только из электроники и алюминиевой рамы, но и из других подручных средств ❄️ Правда, ездить такой робот не будет, зато точно порадует глаз, как это сейчас делает ледяная скульптура ровера в парке Маяковского в Екатеринбурге. Фигуру вырезал изо льда иркутский художник Алексей Крылов. Ради этого ровер специально позировал для",
+      "published": "2026-12-30T10:31:53+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2461",
+      "title": "Слово живое и слово нагенерённое « Девушка улыбнулась, как рассвет над раковиной ». Вот вы бы такое написали? Многие читатели в уходящем году сошлись во мнении, что подобную метафору могла породить только большая языковая модель. Её автору, вышедшему на пенсию госслужащему из карибского государства Тринидад и Тобаго, Джамиру Назиру, пришлось объясн",
+      "published": "2026-12-30T10:15:32+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1791",
+      "title": "Энтузиасты научились активировать отключённые ядра в Nvidia RTX 40 📈 Утилита активирует вычислительные ядра видеокарты, которые Nvidia отключает в более дешёвых моделях. Физически модифицировать видеокарту не нужно. Количество доступных ядер CUDA увеличивается на 2,6–5,9%. Также можно снять ограничения тензорных ядер — специальных вычислительных бл",
+      "published": "2026-12-30T10:10:11+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
+    {
+      "url": "https://t.me/addmeto/6249",
+      "title": "У гугла украли веса и исходники моделей Hydrogen и Carbon. Увели банально через утечку данных сотрудника. Ждем 4-6 месяцев и смотрим, как эти модели под другим названием резко стартуют на дешевом китайском инференсе. https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "published": "2026-12-30T09:25:58+00:00",
+      "source_id": "addmeto",
+      "source_name": "addmeto",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/395",
+      "title": "📚 Ровер проложил литературный маршрут в усадьбу «Хамовники» В Москве стартовал фестиваль «Усадьбы Москвы» с программой «Зима в доме Толстых», приуроченной к 200-летию со дня рождения Льва Николаевича Толстого. 🤖 Наш ровер не мог пропустить это событие, поэтому в тематической оклейке заглянул на открытие и побывал сразу на двух постановках: камерном",
+      "published": "2026-12-30T09:04:07+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/antidigital/13238",
+      "title": "ВТБ купил таки долю в финтехе RWB и WB Банка. ​Сделку не могли согласовать с мая, но в итоге госбанк направил туда почти всю свою допэмиссию, ради которой заметно изменилась структура его собственных акционеров. Во сколько ВТБ обходится каждый дополнительный клиент Wildberries, почему за миноритарную долю заплатили как за контроль и как после сделк",
+      "published": "2026-12-30T07:18:45+00:00",
+      "source_id": "antidigital",
+      "source_name": "antidigital",
+      "tier": "russia",
+      "first_seen": "2026-12-30T15:12:56+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cwlyl5dz5zr8o",
       "title": "The orchestra bringing video games to life",
@@ -1432,16 +1812,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
-      "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "published": "2026-12-28T14:04:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-28T17:51:45+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13230",
       "title": "Чужой агент Американские банки начали пересматривать условия обслуживания клиентов на фоне распространения ИИ-агентов, способных самостоятельно распоряжаться их деньгами. В ноябре Citi внесла в пользовательское соглашение положение, согласно которому любые действия стороннего ИИ-агента, получившего доступ к счету, считаются санкционированными самим",
       "published": "2026-12-28T14:01:34+00:00",
@@ -1719,6 +2089,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-28T06:39:13+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "published": "2026-12-28",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-28T17:51:45+00:00",
       "attribution": ""
     },
     {
@@ -70289,22 +70669,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 45,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 64,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "found": 68,
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "futurism",
@@ -70312,22 +70692,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 23,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "found": 21,
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "addmeto",
@@ -70335,7 +70715,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "xor_journal",
@@ -70343,7 +70723,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "alfa_trends",
@@ -70351,7 +70731,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "antiinfosec",
@@ -70359,23 +70739,23 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "antidigital",
       "name": "antidigital",
       "status": "ok",
       "scope": "known_post",
-      "found": 15,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "found": 16,
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "anti_agi",
       "name": "anti_agi",
       "status": "ok",
       "scope": "known_post",
-      "found": 17,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "found": 19,
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -70383,7 +70763,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -70391,14 +70771,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     },
     {
       "id": "rozetked",
@@ -70406,7 +70786,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 15,
-      "checked_at": "2026-12-30T06:32:22+00:00"
+      "checked_at": "2026-12-30T15:12:56+00:00"
     }
   ]
 }
