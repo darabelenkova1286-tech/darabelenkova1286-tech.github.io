@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-31T02:44:03+00:00",
+  "updated_at": "2026-12-31T10:58:24+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50357-jerryrigeverything-nazval-samye-nadezhnye-i-remontoprigodnye-smartfony-2026-goda",
+      "title": "JerryRigEverything назвал самые надёжные и ремонтопригодные смартфоны 2026 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50358-gubka-bob-oficial-no-propal-s-rossiyskogo-televideniya",
+      "title": "«Губка Боб» официально пропал с российского телевидения",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50356-entuziasty-nauchilis-zapuskat-windows-10-mobile-na-android-smartfonah",
+      "title": "Энтузиасты научились запускать Windows 10 Mobile на Android-смартфонах",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50355-mstiteli-doktor-dum-oboshli-voynu-beskonechnosti-po-kassovym-sboram-v-ssha",
+      "title": "«Мстители: Доктор Дум» обошли «Войну бесконечности» по кассовым сборам в США",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50354-openai-anonsirovala-shestoy-sbros-limitov-codex-za-nedelyu-v-noch-na-1-yanvarya",
+      "title": "OpenAI анонсировала шестой сброс лимитов Codex за неделю — в ночь на 1 января",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50353-prezentaciya-galaxy-s27-mozhet-sostoyat-sya-17-fevralya",
+      "title": "Презентация Galaxy S27 может состояться 17 февраля",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50352-entuziast-zapustil-googlebook-os-na-macbook-air-m5-bez-virtual-noy-mashiny",
+      "title": "Энтузиаст запустил Googlebook OS на MacBook Air M5 без виртуальной машины",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/397",
+      "title": "Пока Москва наряжается к Новому году, наши роверы тоже решили не отставать и сменили привычный образ на праздничные костюмы ✨ На днях на улицах столицы можно было встретить очаровательного оленёнка и самый настоящий новогодний подарок на колёсах. Они собирали улыбки и восхищённые взгляды детей и взрослых и добавили немного волшебства в предновогодн",
+      "published": "2026-12-31T09:00:41+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10882",
+      "title": "Агентство национальной безопасности США призвало компании ускорить переход на постквантовую криптографию из-за ИИ 👻 Вчера они выпустили совместное заявление с CISA и другими ведомствами США, где перечислили, кому стоит беспокоиться в первую очередь уже сейчас (всем). В списке те, кто использует: — DSA; — устаревшие группы Диффи — Хеллмана; — некото",
+      "published": "2026-12-31T07:15:51+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2464",
+      "title": "Маск показал дистилляцию по-американски « Как они смеют красть то, что Anthropic украла у живых программистов?? » — возмущался в феврале Илон Маск, когда разработчики Claude обвинили китайские DeepSeek, Moonshot и MiniMax в промышленной дистилляции своих моделей. Как выяснила The New York Times , ремарка была неспроста: за месяц до этого Anthropic ",
+      "published": "2026-12-31T07:15:20+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/alfa_trends/1797",
+      "title": "В 2027 сбудется САМОЕ-САМОЕ 😂 ❤️ Переносим в 2027 все дела, кроме салатных — и начинаем строить грандиозные планы на год . Скажем по секрету: все они обязательно сбудутся . У каждого, кто перешлёт близким наши волшебные открытки 😂 Какую отправите первой? 🔥 — Бе-бе-безумных козочек. 🥰 — Шоколадный спа. ❤️ — Пуша в овечьей шкуре. 👍🏻 — Ёлочный авангар",
+      "published": "2026-12-31T07:01:56+00:00",
+      "source_id": "alfa_trends",
+      "source_name": "Альфа Тренды",
+      "tier": "main",
+      "first_seen": "2026-12-31T10:58:24+00:00",
+      "attribution": "Новости из ТГ Альфы"
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
       "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -70929,7 +71049,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 43,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "theverge",
@@ -70937,14 +71057,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 67,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "futurism",
@@ -70952,22 +71072,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 20,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "found": 19,
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "addmeto",
@@ -70975,7 +71095,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "xor_journal",
@@ -70983,15 +71103,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "alfa_trends",
       "name": "Альфа Тренды",
       "status": "ok",
       "scope": "known_post",
-      "found": 19,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "found": 11,
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "antiinfosec",
@@ -70999,7 +71119,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "antidigital",
@@ -71007,7 +71127,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "anti_agi",
@@ -71015,15 +71135,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
       "name": "Яндекс Автономность · Telegram",
       "status": "ok",
       "scope": "known_post",
-      "found": 16,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "found": 15,
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71031,22 +71151,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "checked_at": "2026-12-31T10:58:24+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 13,
-      "checked_at": "2026-12-31T02:44:03+00:00"
+      "found": 14,
+      "checked_at": "2026-12-31T10:58:24+00:00"
     }
   ]
 }
