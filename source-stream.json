@@ -1,6 +1,206 @@
 {
-  "updated_at": "2026-12-31T10:58:24+00:00",
+  "updated_at": "2026-12-31T18:47:08+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "2026’s biggest power play",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "title": "The Mercedes-AMG GT 55 is fake V8 done right",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/games/952765/steam-machine-review",
+      "title": "The Steam Machine is the most ambitious game console I’ve ever played",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1024978/bambu-h3c-color-mixing-toolchanger-3d-printer-trend",
+      "title": "Bambu’s nine-nozzle H3C foretells the future of 3D printing",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "title": "2026: a year in art on The Verge",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/908476/jon-prosser-apple-liquid-glass",
+      "title": "The heist of iOS 26",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/science-energy/police-blast-protestors-mining-company-toxic-waste-dump-chile",
+      "title": "Police Blast Environmental Protestors With Water Canons After Mining Company Caught Dumping Gobs of Toxic Slag Into Major Waterway",
+      "published": null,
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6rmm38eek9wo",
+      "title": "Hospital and clinic hit by cyber attack",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqlyy2dg2jwwo",
+      "title": "Council rapped over £2,000 YouTube video request",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50351-itogi-2026-goda-po-versii-chitateley-rozetked",
+      "title": "Итоги 2026 года по версии читателей Rozetked",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50360-v-claude-obnaruzhili-esche-dva-mehanizma-sbora-dannyh-o-pol-zovatelyah-ne-tol-ko-umber-finch",
+      "title": "В Claude обнаружили ещё два механизма сбора данных о пользователях — не только Umber Finch",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50359-novogodnee-obnovlenie-telegram-dobralos-do-iphone",
+      "title": "Новогоднее обновление Telegram добралось до iPhone",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "published": "2026-12-31T18:30:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "published": "2026-12-31T18:13:23+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/6-kitchen-gadgets-that-make-adulting-feel-easier",
+      "title": "New year, new sous-chef: 8 smart kitchen gadgets that can make adulting feel easier",
+      "published": "2026-12-31T17:30:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "published": "2026-12-31T16:10:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2466",
+      "title": "В грядущем году пожелаем нам всем не остаться без работы из-за бездушных машин и заиметь побольше мощностей в свои руки. Любите китайские модели, и помните — неважно, какой чип, главное, чтобы с CUDA. С праздником! @anti_agi",
+      "published": "2026-12-31T14:22:11+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2465",
+      "title": "За взлом пятёрка, за дружбу двойка Один из простейших способов публично унизиться в интернете — попробовать предсказать будущее. С этих слов журналисты TIME начали разбор собственных прогнозов относительно развития искусственного интеллекта в 2026 году. И даже выставили себе оценки за каждый из пяти пунктов. Лучше всего коллегам удалось предсказать",
+      "published": "2026-12-31T13:15:39+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/autonomy_yandex/401",
+      "title": "С наступающим Новым годом! 🎄 Спасибо, что весь год были с нами: доверяли заказы роверам, верили в автономные технологии и следили за новостями в блоге. Ваша поддержка вдохновляет нас двигаться дальше. Пусть 2027-й подарит вам крепкое здоровье, душевное тепло, смелые идеи и побольше поводов для искренних улыбок. До встречи в новом году! ✨",
+      "published": "2026-12-31T12:00:17+00:00",
+      "source_id": "autonomy_yandex_tg",
+      "source_name": "Яндекс Автономность · Telegram",
+      "tier": "russia",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -92,6 +292,26 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/artificial-intelligence/ohio-state-president-university-ai-students-guinea-pigs",
+      "title": "Ohio State President Remakes University Around AI, Says Students Are “Guinea Pigs of Our Time”",
+      "published": "2026-12-31T08:51:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/christmas-holiday-mangled-ai-slop-gifts",
+      "title": "It Seems Like Everyone’s Aunt Got Them Mangled AI Slop Gifts for Christmas",
+      "published": "2026-12-31T07:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/xor_journal/10882",
       "title": "Агентство национальной безопасности США призвало компании ускорить переход на постквантовую криптографию из-за ИИ 👻 Вчера они выпустили совместное заявление с CISA и другими ведомствами США, где перечислили, кому стоит беспокоиться в первую очередь уже сейчас (всем). В списке те, кто использует: — DSA; — устаревшие группы Диффи — Хеллмана; — некото",
       "published": "2026-12-31T07:15:51+00:00",
@@ -129,6 +349,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-31T02:44:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "published": "2026-12-31",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
       "attribution": ""
     },
     {
@@ -1342,42 +1572,12 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "published": "2026-12-29T16:17:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-29T18:03:14+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/anti_agi/2458",
       "title": "⚡️ Google идёт в принудительный опенсорс Кажется, кто-то очень хотел получить на Рождество Gemini с открытыми весами. Google отчиталась о краже кода сразу двух своих больших языковых моделей — Gemini 4 Hydrogen и Gemini 4 Carbon. Неизвестный хакер 24-25 декабря воспользовался уязвимостью, связанной с учётными данными одного из сотрудников корпораци",
       "published": "2026-12-29T16:14:57+00:00",
       "source_id": "anti_agi",
       "source_name": "anti_agi",
       "tier": "russia",
-      "first_seen": "2026-12-29T18:03:14+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "published": "2026-12-29T16:05:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-29T18:03:14+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "published": "2026-12-29T16:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-29T18:03:14+00:00",
       "attribution": ""
     },
@@ -1699,6 +1899,36 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T18:03:14+00:00",
       "attribution": ""
     },
     {
@@ -71048,23 +71278,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 43,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "found": 46,
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 67,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "found": 65,
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "futurism",
@@ -71072,7 +71302,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "bbc",
@@ -71080,14 +71310,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "addmeto",
@@ -71095,7 +71325,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "xor_journal",
@@ -71103,7 +71333,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "alfa_trends",
@@ -71111,7 +71341,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "antiinfosec",
@@ -71119,7 +71349,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "antidigital",
@@ -71127,7 +71357,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "anti_agi",
@@ -71135,15 +71365,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
       "name": "Яндекс Автономность · Telegram",
       "status": "ok",
       "scope": "known_post",
-      "found": 15,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "found": 16,
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71151,22 +71381,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "checked_at": "2026-12-31T18:47:08+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 14,
-      "checked_at": "2026-12-31T10:58:24+00:00"
+      "found": 13,
+      "checked_at": "2026-12-31T18:47:08+00:00"
     }
   ]
 }
