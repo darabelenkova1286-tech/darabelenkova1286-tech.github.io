@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-30T23:32:58+00:00",
+  "updated_at": "2026-12-31T02:44:03+00:00",
   "items": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2026-12-31T02:44:03+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/882891/ai-pdf-parsing-failure",
       "title": "Why is AI so bad at reading PDFs?",
@@ -70919,7 +70929,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 43,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "theverge",
@@ -70927,14 +70937,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 67,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "futurism",
@@ -70942,22 +70952,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 21,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "found": 20,
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "addmeto",
@@ -70965,7 +70975,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "xor_journal",
@@ -70973,7 +70983,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 18,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "alfa_trends",
@@ -70981,7 +70991,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "antiinfosec",
@@ -70989,7 +70999,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "antidigital",
@@ -70997,7 +71007,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "anti_agi",
@@ -71005,7 +71015,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -71013,7 +71023,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71021,14 +71031,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     },
     {
       "id": "rozetked",
@@ -71036,7 +71046,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 13,
-      "checked_at": "2026-12-30T23:32:58+00:00"
+      "checked_at": "2026-12-31T02:44:03+00:00"
     }
   ]
 }
