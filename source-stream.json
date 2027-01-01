@@ -1,6 +1,156 @@
 {
-  "updated_at": "2027-01-01T08:22:29+00:00",
+  "updated_at": "2027-01-01T17:27:02+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "title": "What to expect at CES 2027",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "Meet the new tech laws of 2027",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063977/china-drafts-rules-to-address-extreme-risks-posed-by-ai",
+      "title": "China drafts rules to address “extreme risks” posed by AI.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/policy/1063960/the-law-banning-chinese-vehicles-through-at-least-2042-goes-into-effect-today",
+      "title": "The law banning the sale of Chinese vehicles through at least 2042 goes into effect today.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50361-spacex-predstavila-grok-5-flagmanskuyu-neyroset-s-1-8-trln-parametrov",
+      "title": "SpaceX представила Grok 5 — флагманскую нейросеть с 1,8 трлн параметров",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/articles/50202-luchshie-horrory-2026-goda-fil-my-serialy-i-videoigry",
+      "title": "Лучшие хорроры 2026 года: фильмы, сериалы и видеоигры",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50363-chto-izmenitsya-v-rossii-s-1-yanvarya-2027-goda-novye-zakony-i-popravki",
+      "title": "Что изменится в России с 1 января 2027 года: новые законы и поправки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/news/50366-apple-priznala-15-dyuymovyy-macbook-pro-2019-goda-ustarevshim-ustroystvom",
+      "title": "Apple признала 15-дюймовый MacBook Pro 2019 года устаревшим устройством",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50365-v-kitae-vypustili-remeyk-angry-birds-2-igra-stala-hitom-regional-nyh-magazinov-prilozheniy",
+      "title": "В Китае выпустили ремейк Angry Birds 2 — игра стала хитом региональных магазинов приложений",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50364-dom-s-alisoy-ostaetsya-v-tope-rossiyskogo-app-store-chetyre-goda-podryad",
+      "title": "«Дом с Алисой» остаётся в топе российского App Store",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50362-skyblivion-fanatskiy-remeyk-oblivion-vyydet-20-marta-2027-goda",
+      "title": "Skyblivion, фанатский ремейк Oblivion, выйдет 20 марта 2027 года",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "published": "2027-01-01T17:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/future-society/brutal-cyberattack-hits-coinbase-stealing-86-million",
+      "title": "Brutal Cyberattack Hits Coinbase, Stealing $86 Million",
+      "published": "2027-01-01T08:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/entertainment/1063941/star-wars-ahsoka-season-two-trailer-premiere-january-20",
       "title": "The final Star Wars: Ahsoka season two trailer arrives ahead of its premiere on January 20th.",
@@ -39,6 +189,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2027-01-01T08:22:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/ai-hurting-job-market-junior-staff-research",
+      "title": "AI Is Specifically Hurting Job Prospects for More Junior Staff",
+      "published": "2027-01-01T07:50:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2027-01-01T17:27:02+00:00",
       "attribution": ""
     },
     {
@@ -682,26 +842,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "published": "2026-12-30T17:05:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-30T23:32:58+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "published": "2026-12-30T16:45:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-30T23:32:58+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13239",
       "title": "Роботов припаяют к работе Если в начале года роботы китайской компании Unitree на глазах у нескольких сотен миллионов телезрителей новогоднего шоу Центрального телевидения Китая демонстрировали приемы кунг-фу, то к концу года компания с гордостью сообщила, что научила их перекладывать детали автомобильных кресел и подголовников. Причем им еще предс",
       "published": "2026-12-30T16:38:40+00:00",
@@ -712,32 +852,12 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "published": "2026-12-30T15:43:18+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-30T23:32:58+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/anti_agi/2463",
       "title": "Лопаты в рассрочку Oracle договорилась с Broadcom о кредитной линии до $15,7 млрд под 5,5% годовых на закупку ИИ-чипов Jalapeño , которые Broadcom создала вместе с OpenAI . В отчётности для SEC обе компании не назвали друг друга, но условия совпали до дня: транши до марта 2029 года, пятилетнее погашение и залог первой очереди на оборудование. По су",
       "published": "2026-12-30T15:30:59+00:00",
       "source_id": "anti_agi",
       "source_name": "anti_agi",
       "tier": "russia",
-      "first_seen": "2026-12-30T23:32:58+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "published": "2026-12-30T15:27:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
       "first_seen": "2026-12-30T23:32:58+00:00",
       "attribution": ""
     },
@@ -980,16 +1100,6 @@
       "tier": "main",
       "first_seen": "2026-12-30T15:12:56+00:00",
       "attribution": "Новости из ТГ Альфы"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "published": "2026-12-30T15:00:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-30T15:12:56+00:00",
-      "attribution": ""
     },
     {
       "url": "https://t.me/xor_journal/10880",
@@ -1239,6 +1349,56 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "published": "2026-12-30",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T23:32:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "published": "2026-12-30",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T23:32:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "published": "2026-12-30",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T23:32:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "published": "2026-12-30",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T23:32:58+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "published": "2026-12-30",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T15:12:56+00:00",
       "attribution": ""
     },
     {
@@ -71428,23 +71588,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 47,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "found": 46,
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 70,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "found": 68,
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "futurism",
@@ -71452,7 +71612,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "bbc",
@@ -71460,14 +71620,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "addmeto",
@@ -71475,7 +71635,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "xor_journal",
@@ -71483,7 +71643,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "alfa_trends",
@@ -71491,7 +71651,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "antiinfosec",
@@ -71499,7 +71659,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "antidigital",
@@ -71507,7 +71667,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "anti_agi",
@@ -71515,7 +71675,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -71523,7 +71683,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71531,14 +71691,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     },
     {
       "id": "rozetked",
@@ -71546,7 +71706,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2027-01-01T08:22:29+00:00"
+      "checked_at": "2027-01-01T17:27:02+00:00"
     }
   ]
 }
