@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-31T18:47:08+00:00",
+  "updated_at": "2027-01-01T00:38:28+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch",
+      "title": "SpaceX launched Grok 5 in beta.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/855832/grok-undressing-children-csam-law-x-elon-musk",
+      "title": "child sexual abuse material",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/859715/x-grok-ai-deepfakes",
+      "title": "nonconsensual sexualized deepfakes",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video",
+      "title": "Tesla showed off its new robots playing soccer.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/science/1063893/the-fcc-authorized-88000-more-data-centers-in-space",
+      "title": "The FCC authorized 88,000 more data centers in space.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/845453/space-data-centers-astronomers",
+      "title": "attempting to operate data centers in space",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10883",
+      "title": "Начинаем Новый год с новой модели — команда Маска зашла с ноги в 2027 и выкатила Grok 5 😽 По бенчам модель почти во всем обошла GPT-6.3 и Gemini 4 Neon , даже в кодинге. Причем на CodeBench задача с Grok 5 стоила в среднем $4,27 против $15,62 у Claude Opus 5.6 — то есть почти в 4 раза дешевле. Вообще Grok 5 дистиллировали с Claude прокачали в созда",
+      "published": "2026-12-31T22:07:27+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "title": "AI is coming up with math that even experts find strange",
+      "published": "2026-12-31T19:27:58+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/anti_agi/2467",
+      "title": "Опубликован первый проект ИИ-регулирования в Поднебесной В последний день уходящего года китайский парламент опубликовал проект закона об искусственном интеллекте. В отличие от временных правил 2023 года, регулировавших работу общедоступных генеративных сервисов, новый закон охватит разработку, предоставление и использование ИИ в целом. Под его дей",
+      "published": "2026-12-31T18:50:56+00:00",
+      "source_id": "anti_agi",
+      "source_name": "anti_agi",
+      "tier": "russia",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "title": "2026’s biggest power play",
@@ -57,16 +157,6 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
-      "tier": "main",
-      "first_seen": "2026-12-31T18:47:08+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://futurism.com/science-energy/police-blast-protestors-mining-company-toxic-waste-dump-chile",
-      "title": "Police Blast Environmental Protestors With Water Canons After Mining Company Caught Dumping Gobs of Toxic Slag Into Major Waterway",
-      "published": null,
-      "source_id": "futurism",
-      "source_name": "Futurism",
       "tier": "main",
       "first_seen": "2026-12-31T18:47:08+00:00",
       "attribution": ""
@@ -282,6 +372,16 @@
       "attribution": ""
     },
     {
+      "url": "https://futurism.com/science-energy/police-blast-protestors-mining-company-toxic-waste-dump-chile",
+      "title": "Police Blast Environmental Protestors With Water Canons After Mining Company Caught Dumping Gobs of Toxic Slag Into Major Waterway",
+      "published": "2026-12-31T09:49:00-05:00",
+      "source_id": "futurism",
+      "source_name": "Futurism",
+      "tier": "main",
+      "first_seen": "2026-12-31T18:47:08+00:00",
+      "attribution": ""
+    },
+    {
       "url": "https://t.me/autonomy_yandex/397",
       "title": "Пока Москва наряжается к Новому году, наши роверы тоже решили не отставать и сменили привычный образ на праздничные костюмы ✨ На днях на улицах столицы можно было встретить очаровательного оленёнка и самый настоящий новогодний подарок на колёсах. Они собирали улыбки и восхищённые взгляды детей и взрослых и добавили немного волшебства в предновогодн",
       "published": "2026-12-31T09:00:41+00:00",
@@ -349,6 +449,16 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-31T02:44:03+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "published": "2026-12-31",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
       "attribution": ""
     },
     {
@@ -1092,16 +1202,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "published": "2026-12-30T00:02:26+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-30T06:32:22+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "published": null,
@@ -1182,16 +1282,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "published": "2026-12-29T23:23:56+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-29T23:40:55+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/xor_journal/10876",
       "title": "Делаем своего агента с нуля — Microsoft обновила курс и собрала 18 бесплатных уроков для тех, кто хочет сделать своего первого нейропомощника 😎 Начинаем с азов, учим агента планировать задачи и пользоваться инструментами, а потом создаем команду из нескольких помощников. Всё это с заданиями, примерами на Python и .NET и понятной документацией. А ещ",
       "published": "2026-12-29T21:10:02+00:00",
@@ -1205,16 +1295,6 @@
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "published": "2026-12-29T20:15:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-29T23:40:55+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "published": "2026-12-29T19:44:30+00:00",
       "source_id": "techcrunch",
       "source_name": "TechCrunch",
       "tier": "main",
@@ -1899,6 +1979,36 @@
       "source_name": "Rozetked",
       "tier": "backup",
       "first_seen": "2026-12-29T01:55:49+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
       "attribution": ""
     },
     {
@@ -71278,23 +71388,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 46,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "found": 47,
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 65,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "found": 69,
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "futurism",
@@ -71302,7 +71412,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "bbc",
@@ -71310,14 +71420,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 19,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "addmeto",
@@ -71325,15 +71435,15 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "xor_journal",
       "name": "xor_journal",
       "status": "ok",
       "scope": "known_post",
-      "found": 18,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "found": 17,
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "alfa_trends",
@@ -71341,7 +71451,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "antiinfosec",
@@ -71349,7 +71459,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "antidigital",
@@ -71357,7 +71467,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "anti_agi",
@@ -71365,7 +71475,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -71373,7 +71483,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71381,22 +71491,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "checked_at": "2027-01-01T00:38:28+00:00"
     },
     {
       "id": "rozetked",
       "name": "Rozetked",
       "status": "partial",
       "scope": "listing",
-      "found": 13,
-      "checked_at": "2026-12-31T18:47:08+00:00"
+      "found": 12,
+      "checked_at": "2027-01-01T00:38:28+00:00"
     }
   ]
 }
