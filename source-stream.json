@@ -1,6 +1,136 @@
 {
-  "updated_at": "2027-01-01T17:27:02+00:00",
+  "updated_at": "2027-01-01T23:40:11+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1064152/you-can-now-fix-your-old-asus-laptops-hackable-touchpad-instead-of-trashing-it",
+      "title": "You can now fix your old Asus laptop’s hackable touchpad instead of trashing it.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1064147/jeff-geerling-windfall-egpu-gpu-driver-arm-mac",
+      "title": "‘Who said you can’t plug an eGPU into an Apple Silicon Mac?’",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/907003/apple-approves-driver-that-lets-nvidia-egpus-work-with-arm-macs",
+      "title": "It’s not the first such driver",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1064131/frankenstein-del-toro-directors-cut-netflix",
+      "title": "Speaking of adapting Frankenstein… Guillermo del Toro’s Oscar-winning version just dropped a director’s cut.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1064110/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1",
+      "title": "The Lenovo Legion Go Beam is looking weak with Snapdragon G2 Gen 1.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/1064051/frore-airjet-mini-g3-double-piezo-cooling-performance-laptops-at-ces",
+      "title": "Are we about to get the first vibro-cooled laptop?",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/tech/988882/lenovo-project-aeroblade-concept-frore-airjet-silent-cooling",
+      "title": "Lenovo already prototyped a laptop",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://rozetked.me/posts/50367-v-telegram-poyavilis-dvoynye-videosoobscheniya-kruzhki",
+      "title": "В Telegram появились двойные видеосообщения-кружки",
+      "published": null,
+      "source_id": "rozetked",
+      "source_name": "Rozetked",
+      "tier": "backup",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://t.me/xor_journal/10886",
+      "title": "Залипательное на ночь: теперь по Библии можно гулять — вайбкодеры собрали свой Street View для библейских сюжетов 🤔 На спутниковой карте расположили всего 79 локаций. Тыкаешь в точку и оказываешься рядом с Моисеем на дне Красного моря, на ковчеге или в Вавилоне. А ещё тут есть библейский GeoGuessr, если хотите проверить себя. По словам автора, всё ",
+      "published": "2027-01-01T21:02:01+00:00",
+      "source_id": "xor_journal",
+      "source_name": "xor_journal",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "published": "2027-01-01T18:00:00+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2027-01-01T23:40:11+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "title": "What to expect at CES 2027",
@@ -832,16 +962,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
-      "title": "Is Kalshi stacked against the little guy?",
-      "published": "2026-12-30T18:49:46+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-30T23:32:58+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://t.me/antidigital/13239",
       "title": "Роботов припаяют к работе Если в начале года роботы китайской компании Unitree на глазах у нескольких сотен миллионов телезрителей новогоднего шоу Центрального телевидения Китая демонстрировали приемы кунг-фу, то к концу года компания с гордостью сообщила, что научила их перекладывать детали автомобильных кресел и подголовников. Причем им еще предс",
       "published": "2026-12-30T16:38:40+00:00",
@@ -1349,6 +1469,16 @@
       "source_name": "xor_journal",
       "tier": "main",
       "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "title": "Is Kalshi stacked against the little guy?",
+      "published": "2026-12-30",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-30T23:32:58+00:00",
       "attribution": ""
     },
     {
@@ -71588,23 +71718,23 @@
       "name": "TechCrunch",
       "status": "partial",
       "scope": "listing",
-      "found": 46,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "found": 44,
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 68,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "found": 69,
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "futurism",
@@ -71612,7 +71742,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "bbc",
@@ -71620,14 +71750,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 20,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "addmeto",
@@ -71635,7 +71765,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "xor_journal",
@@ -71643,7 +71773,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "alfa_trends",
@@ -71651,7 +71781,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "antiinfosec",
@@ -71659,7 +71789,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "antidigital",
@@ -71667,7 +71797,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "anti_agi",
@@ -71675,7 +71805,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -71683,7 +71813,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71691,14 +71821,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     },
     {
       "id": "rozetked",
@@ -71706,7 +71836,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2027-01-01T17:27:02+00:00"
+      "checked_at": "2027-01-01T23:40:11+00:00"
     }
   ]
 }
