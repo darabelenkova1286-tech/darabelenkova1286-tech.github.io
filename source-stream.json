@@ -1,6 +1,46 @@
 {
-  "updated_at": "2027-01-01T00:38:28+00:00",
+  "updated_at": "2027-01-01T08:22:29+00:00",
   "items": [
+    {
+      "url": "https://www.theverge.com/entertainment/1063941/star-wars-ahsoka-season-two-trailer-premiere-january-20",
+      "title": "The final Star Wars: Ahsoka season two trailer arrives ahead of its premiere on January 20th.",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T08:22:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.theverge.com/news/652311/here-are-some-details-about-ahsoka-season-2",
+      "title": "second season",
+      "published": null,
+      "source_id": "theverge",
+      "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T08:22:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/crgjjlz8ey61o",
+      "title": "Warning over sextortion scams targeting teenage boys",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2027-01-01T08:22:29+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "published": null,
+      "source_id": "bbc",
+      "source_name": "BBC Technology",
+      "tier": "main",
+      "first_seen": "2027-01-01T08:22:29+00:00",
+      "attribution": ""
+    },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch",
       "title": "SpaceX launched Grok 5 in beta.",
@@ -67,6 +107,16 @@
       "published": null,
       "source_id": "theverge",
       "source_name": "The Verge",
+      "tier": "main",
+      "first_seen": "2027-01-01T00:38:28+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "published": "2027-01-01T00:27:13+00:00",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2027-01-01T00:38:28+00:00",
       "attribution": ""
@@ -449,16 +499,6 @@
       "source_name": "BBC Technology",
       "tier": "main",
       "first_seen": "2026-12-31T02:44:03+00:00",
-      "attribution": ""
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
-      "title": "The government squeezes in one more startup stake before 2027",
-      "published": "2026-12-31",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2027-01-01T00:38:28+00:00",
       "attribution": ""
     },
     {
@@ -1292,16 +1332,6 @@
       "attribution": ""
     },
     {
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "published": "2026-12-29T20:15:00+00:00",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "tier": "main",
-      "first_seen": "2026-12-29T23:40:55+00:00",
-      "attribution": ""
-    },
-    {
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "title": "A guide to Congress’ big plans for Big Tech",
       "published": null,
@@ -1989,6 +2019,16 @@
       "source_name": "TechCrunch",
       "tier": "main",
       "first_seen": "2026-12-30T06:32:22+00:00",
+      "attribution": ""
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "published": "2026-12-29",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "tier": "main",
+      "first_seen": "2026-12-29T23:40:55+00:00",
       "attribution": ""
     },
     {
@@ -71389,22 +71429,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 47,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "theverge",
       "name": "The Verge",
       "status": "partial",
       "scope": "listing",
-      "found": 69,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "found": 70,
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "theinformation",
       "name": "The Information · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "futurism",
@@ -71412,22 +71452,22 @@
       "status": "partial",
       "scope": "listing",
       "found": 59,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "bbc",
       "name": "BBC Technology",
       "status": "partial",
       "scope": "listing",
-      "found": 19,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "found": 20,
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "nytimes",
       "name": "The New York Times · Technology",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "addmeto",
@@ -71435,7 +71475,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "xor_journal",
@@ -71443,7 +71483,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "alfa_trends",
@@ -71451,7 +71491,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 11,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "antiinfosec",
@@ -71459,7 +71499,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 20,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "antidigital",
@@ -71467,7 +71507,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 17,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "anti_agi",
@@ -71475,7 +71515,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 19,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "autonomy_yandex_tg",
@@ -71483,7 +71523,7 @@
       "status": "ok",
       "scope": "known_post",
       "found": 16,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "autonomy_yandex",
@@ -71491,14 +71531,14 @@
       "status": "partial",
       "scope": "listing",
       "found": 7,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "wiley_advanced",
       "name": "Advanced Materials · Wiley",
       "status": "unavailable",
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     },
     {
       "id": "rozetked",
@@ -71506,7 +71546,7 @@
       "status": "partial",
       "scope": "listing",
       "found": 12,
-      "checked_at": "2027-01-01T00:38:28+00:00"
+      "checked_at": "2027-01-01T08:22:29+00:00"
     }
   ]
 }
